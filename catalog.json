@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-28T04:55:26.930378+00:00",
-  "total_movies": 170,
-  "total_scenes": 705,
+  "updated_at": "2026-11-29T05:04:12.270469+00:00",
+  "total_movies": 173,
+  "total_scenes": 714,
   "genre": "film noir",
   "source": "Internet Archive",
   "category": "feature_films",
@@ -1711,6 +1711,36 @@
       "video_url": "https://archive.org/download/borderline1950_202002/Borderline (1950, USA) Featuring Fred MacMurray and Claire Trevor - Film Noir Full Movie.mp4",
       "license": "Open Archive",
       "description": "Borderline is a 1950 American film noir crime film directed by William A. Seiter starring Fred MacMurray, Raymond Burr and Claire Trevor. Wikipedia: https://en.wikipedia.org/wiki/Borderline_(1950_film) Suggested Film Noirs: http://bit.ly/2tLevkl The Internet Archive is an excellent choice for entire full length Netflix & YouTube style uploads of drama, mystery, thriller & crime noir movies from the UK & USA for free. Download complete online British & American classic black & white films from the 1940s & 1950s."
+    },
+    {
+      "title": "Fallen Angel 1945 colorized (Dana Andrews, Alice Faye, Linda Darnell)",
+      "year": 1945,
+      "director": "Twentieth Century Fox",
+      "archive_id": "fallen-angel-1945-colorized",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/fallen-angel-1945-colorized/Fallen Angel 1945.mp4",
+      "license": "Open Archive",
+      "description": "A wealthy woman in a small town (Alice Faye) falls in love with a slick con man (Dana Andrews) and marries him, even though his plan is to take her money and run off with a pretty waitress (Linda Darnell). When the waitress is mysteriously murdered, she nevertheless helps him in his effort to avoid the police and find out who's responsible. Alice Faye as June Mills Dana Andrews as Eric Stanton Linda Darnell as Stella Charles Bickford as Mark Judd Anne Revere as Clara Mills Percy Kilbride as Pop Bruce Cabot as Dave Atkins If you have a request or a comment for me, please go to the Colorized Movies Forum at https://archive.org/details/colorized-movies?tab=forum I colorized this using AI software that doesn't always get the colors right, but I think it looks fairly natural. Hopefully a more professional job will be done someday."
+    },
+    {
+      "title": "Society Smugglers 1939 Restored",
+      "year": 1950,
+      "director": "Unknown Director",
+      "archive_id": "SocietySmugglers1939",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/SocietySmugglers1939/Society Smugglers 1939.mp4",
+      "license": "Open Archive",
+      "description": "This public domain film is a film noir involving a female undercover detective who is gathering evidence about some wealthy smugglers.\u00a0 It has some suspense and the obligatory fight scene.\u00a0 Restoration was by J. Clement.\u00a0 Unfortunately the original transfer was botched so it was not possible to restore the result to the original 24 frames/sec.\u00a0 This results in some judder and flashing during pans. The cast includes: Preston Foster Irene Hervey Walter Woolf King Frank Jenks Fred Keating Regis Toomey Clay Clement Frances Robinson Raymond Parker Milburn Stone Doris Rankin Harry Hayden"
+    },
+    {
+      "title": "The Upturned Glass (1947, UK) James Mason, Pamela Kellino - Film Noir",
+      "year": 1947,
+      "director": "Unknown Director",
+      "archive_id": "theupturnedglass1947_202002",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/theupturnedglass1947_202002/The Upturned Glass (1947, UK) Featuring James Mason, Pamela Kellino  - Film Noir Full Movie.mp4",
+      "license": "Open Archive",
+      "description": "The Upturned Glass is a 1947 British film noir psychological thriller directed by Lawrence Huntington and starring James Mason, Rosamund John and Pamela Kellino. It was made at Gainsborough Pictures' Islington Studios, with sets designed by the art director Andrew Mazzei. Wikipedia: https://en.wikipedia.org/wiki/The_Upturned_Glass Suggested British Film Noirs: http://bit.ly/3aMND3W The Internet Archive is an excellent choice for entire full length Netflix & YouTube style uploads of drama, mystery, thriller & crime noir movies from the UK & USA for free. Download complete online British & American classic black & white films from the 1940s & 1950s."
     }
   ],
   "scenes": [
@@ -21619,6 +21649,276 @@
         "fedora & trenchcoat",
         "femme fatale",
         "interrogation / standoff",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "fallen-angel-1945-colorized_scene_1",
+      "movie_id": "fallen-angel-1945-colorized",
+      "scene_number": 1,
+      "start_timecode": "00:31:22",
+      "end_timecode": "00:31:32",
+      "start_seconds": 1882.375,
+      "end_seconds": 1892.875,
+      "duration_seconds": 10.5,
+      "video_filename": "fallen-angel-1945-colorized_scene_1_10s_1080p.mp4",
+      "keyframe_filename": "fallen-angel-1945-colorized_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/fallen-angel-1945-colorized_scene_1_10s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/fallen-angel-1945-colorized_scene_1_thumb.jpg",
+      "transcription": "Not the way I'll get it. I'm not even telling you how. You'll just sit tight and wait for me. That's the deal. You'll keep it.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, interrogation / standoff.",
+      "synopsis": "In a paranoid exchange from 'Fallen Angel 1945 colorized (Dana Andrews, Alice Faye, Linda Darnell)' (1945), dialogue centers on \"Not the way I'll get it. I'm not even telling you how. You'll just sit tight and wait for me. That's the deal. You'll keep it.\" framed against fedora & trenchcoat, interrogation / standoff.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "femme fatale"
+      ],
+      "tags": [
+        "film noir",
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "femme fatale",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "fallen-angel-1945-colorized_scene_2",
+      "movie_id": "fallen-angel-1945-colorized",
+      "scene_number": 2,
+      "start_timecode": "00:31:55",
+      "end_timecode": "00:32:32",
+      "start_seconds": 1915.5,
+      "end_seconds": 1952.167042,
+      "duration_seconds": 36.66704199999998,
+      "video_filename": "fallen-angel-1945-colorized_scene_2_36s_1080p.mp4",
+      "keyframe_filename": "fallen-angel-1945-colorized_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/fallen-angel-1945-colorized_scene_2_36s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/fallen-angel-1945-colorized_scene_2_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a wide atmospheric establishing shot showing deep architectural shadows, accented by fedora & trenchcoat, interrogation / standoff.",
+      "synopsis": "An atmospheric 37-second sequence from 'Fallen Angel 1945 colorized (Dana Andrews, Alice Faye, Linda Darnell)' (1945) driven by fedora & trenchcoat, interrogation / standoff and a paranoid tone.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "fallen-angel-1945-colorized_scene_3",
+      "movie_id": "fallen-angel-1945-colorized",
+      "scene_number": 3,
+      "start_timecode": "00:37:21",
+      "end_timecode": "00:37:40",
+      "start_seconds": 2241.042,
+      "end_seconds": 2260.042,
+      "duration_seconds": 19.0,
+      "video_filename": "fallen-angel-1945-colorized_scene_3_19s_1080p.mp4",
+      "keyframe_filename": "fallen-angel-1945-colorized_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/fallen-angel-1945-colorized_scene_3_19s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/fallen-angel-1945-colorized_scene_3_thumb.jpg",
+      "transcription": "But I don't think you enjoy it, Eva. Because you don't. But I want to. That's why I came. Frankly, why did you ask me? No special reason. You happen to interest me. In what way? You can't define it. Maybe it's your charm. Maybe it's your talent.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'Fallen Angel 1945 colorized (Dana Andrews, Alice Faye, Linda Darnell)' (1945), dialogue centers on \"But I don't think you enjoy it, Eva. Because you don't. But I want to. That's why I came. Frankly, why did you ask me? No special...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "nightclub / jazz bar"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "nightclub / jazz bar",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "SocietySmugglers1939_scene_1",
+      "movie_id": "SocietySmugglers1939",
+      "scene_number": 1,
+      "start_timecode": "00:20:11",
+      "end_timecode": "00:20:57",
+      "start_seconds": 1211.5534,
+      "end_seconds": 1257.3992,
+      "duration_seconds": 45.8458,
+      "video_filename": "SocietySmugglers1939_scene_1_45s_1080p.mp4",
+      "keyframe_filename": "SocietySmugglers1939_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/SocietySmugglers1939_scene_1_45s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/SocietySmugglers1939_scene_1_thumb.jpg",
+      "transcription": "Here's a wire from our San Francisco office. Out of Christ's victim and hospital here claims to be Peter M. Garfield of Gibson, New York. Stop, ascertain policy number and coverage of hold it. I ran up to get to see to make a routine check. Garfield's boss told me that he was in Europe with the oil party of contest winners. Yes. Are you sure? Well, I know the man who said his name was Peter Garfield's oil party. Of course he can't. Keep with him. There's a man right there. Mind if I take this with me? Not at all. All right, thanks. Let me know what you plan on, will you? Yes, I will. Good day. OK.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, telephone / late-night call.",
+      "synopsis": "In a melancholic exchange from 'Society Smugglers 1939 Restored' (1950), dialogue centers on \"Here's a wire from our San Francisco office. Out of Christ's victim and hospital here claims to be Peter M. Garfield of Gibson, New...\" framed against interrogation / standoff, telephone / late-night call.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "femme fatale"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "femme fatale",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "SocietySmugglers1939_scene_2",
+      "movie_id": "SocietySmugglers1939",
+      "scene_number": 2,
+      "start_timecode": "00:21:36",
+      "end_timecode": "00:21:45",
+      "start_seconds": 1296.6384,
+      "end_seconds": 1305.1469,
+      "duration_seconds": 8.508499999999998,
+      "video_filename": "SocietySmugglers1939_scene_2_8s_1080p.mp4",
+      "keyframe_filename": "SocietySmugglers1939_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/SocietySmugglers1939_scene_2_8s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/SocietySmugglers1939_scene_2_thumb.jpg",
+      "transcription": "Who selected those winners? The girl who's working in secretary thought. He said you thought she was alright. Weren't you sure?",
+      "visual_description": "Features a stark silhouette framed against a bright doorway or window, accented by low-key chiaroscuro, femme fatale.",
+      "synopsis": "In a melancholic exchange from 'Society Smugglers 1939 Restored' (1950), dialogue centers on \"Who selected those winners? The girl who's working in secretary thought. He said you thought she was alright. Weren't you sure?\" framed against low-key chiaroscuro, femme fatale.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "low-key chiaroscuro",
+        "femme fatale",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "low-key chiaroscuro",
+        "femme fatale",
+        "telephone / late-night call",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "SocietySmugglers1939_scene_3",
+      "movie_id": "SocietySmugglers1939",
+      "scene_number": 3,
+      "start_timecode": "00:22:11",
+      "end_timecode": "00:22:48",
+      "start_seconds": 1331.9737,
+      "end_seconds": 1368.5102,
+      "duration_seconds": 36.53649999999999,
+      "video_filename": "SocietySmugglers1939_scene_3_36s_1080p.mp4",
+      "keyframe_filename": "SocietySmugglers1939_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/SocietySmugglers1939_scene_3_36s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/SocietySmugglers1939_scene_3_thumb.jpg",
+      "transcription": "Yes, yes. Oh, you did, huh? Well, it's a very interesting thing. You see, you don't use any soil. You grow things. All you need is water and a lot of chemicals here. Well, there's a professor in California raises potatoes, tomatoes. He gets watermelons at grapes, like that. Onion makes the best soup here. But anyway, I mean, you don't need a bit of land. All you need is water and a whole lot of air. You see? Yes? You come in, please. Right away. Will you excuse me? Oh, it's all right.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, femme fatale.",
+      "synopsis": "In a paranoid exchange from 'Society Smugglers 1939 Restored' (1950), dialogue centers on \"Yes, yes. Oh, you did, huh? Well, it's a very interesting thing. You see, you don't use any soil. You grow things. All you need is water...\" framed against interrogation / standoff, femme fatale.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "femme fatale",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "femme fatale",
+        "telephone / late-night call",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "theupturnedglass1947_202002_scene_1",
+      "movie_id": "theupturnedglass1947_202002",
+      "scene_number": 1,
+      "start_timecode": "00:17:33",
+      "end_timecode": "00:18:14",
+      "start_seconds": 1053.16,
+      "end_seconds": 1094.92,
+      "duration_seconds": 41.75999999999999,
+      "video_filename": "theupturnedglass1947_202002_scene_1_41s_1080p.mp4",
+      "keyframe_filename": "theupturnedglass1947_202002_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/theupturnedglass1947_202002_scene_1_41s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/theupturnedglass1947_202002_scene_1_thumb.jpg",
+      "transcription": "She used to play very well. After the accident of course she had to play from memory. I made her go on practicing. Emma, do you love your husband? Well, do you? I do not know how to answer that question. But you know why I asked. Yes. Well, Michael, I don't know what to say. I thought if and I have been together for so long. I love you, Emma.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a melancholic exchange from 'The Upturned Glass (1947, UK) James Mason, Pamela Kellino - Film Noir' (1947), dialogue centers on \"She used to play very well. After the accident of course she had to play from memory. I made her go on practicing. Emma, do you love...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "theupturnedglass1947_202002_scene_2",
+      "movie_id": "theupturnedglass1947_202002",
+      "scene_number": 2,
+      "start_timecode": "00:18:14",
+      "end_timecode": "00:18:32",
+      "start_seconds": 1094.92,
+      "end_seconds": 1112.92,
+      "duration_seconds": 18.0,
+      "video_filename": "theupturnedglass1947_202002_scene_2_18s_1080p.mp4",
+      "keyframe_filename": "theupturnedglass1947_202002_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/theupturnedglass1947_202002_scene_2_18s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/theupturnedglass1947_202002_scene_2_thumb.jpg",
+      "transcription": "You shouldn't have told me if we'd kept quiet about it. We might have gone on seeing each other He wouldn't have worked. I suppose not. I wanted you to know",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a melancholic exchange from 'The Upturned Glass (1947, UK) James Mason, Pamela Kellino - Film Noir' (1947), dialogue centers on \"You shouldn't have told me if we'd kept quiet about it. We might have gone on seeing each other He wouldn't have worked. I suppose not....\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "theupturnedglass1947_202002_scene_3",
+      "movie_id": "theupturnedglass1947_202002",
+      "scene_number": 3,
+      "start_timecode": "00:23:58",
+      "end_timecode": "00:24:47",
+      "start_seconds": 1438.48,
+      "end_seconds": 1487.92,
+      "duration_seconds": 49.43999999999994,
+      "video_filename": "theupturnedglass1947_202002_scene_3_49s_1080p.mp4",
+      "keyframe_filename": "theupturnedglass1947_202002_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/theupturnedglass1947_202002_scene_3_49s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/theupturnedglass1947_202002_scene_3_thumb.jpg",
+      "transcription": "Why did you mention it just now? Well, it seemed to me the only possible explanation for her falling out of the window. I see. What was Mrs. Wright doing when you left her? She was in her room. I think she was going to turn out her stocking drawer. Thank you, Mrs. Hart. That will be all. Come over here by me. You understand what is meant by telling the truth, don't you? Yes. It's very important that you do because I'm going to ask you a few questions and I want you to answer them truthfully.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, femme fatale.",
+      "synopsis": "In a paranoid exchange from 'The Upturned Glass (1947, UK) James Mason, Pamela Kellino - Film Noir' (1947), dialogue centers on \"Why did you mention it just now? Well, it seemed to me the only possible explanation for her falling out of the window. I see. What was...\" framed against interrogation / standoff, femme fatale.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "femme fatale",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "femme fatale",
+        "fedora & trenchcoat",
         "paranoid"
       ]
     }
