@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-30T05:06:44.700383+00:00",
-  "total_movies": 176,
-  "total_scenes": 723,
-  "genre": "film noir",
+  "updated_at": "2026-11-30T15:02:50.953749+00:00",
+  "total_movies": 186,
+  "total_scenes": 773,
+  "genre": "western",
   "source": "Internet Archive",
   "category": "feature_films",
   "movies": [
@@ -1771,6 +1771,106 @@
       "video_url": "https://archive.org/download/BlondeIce/BlondeIce.mp4",
       "license": "Open Archive",
       "description": "A society reporter (Leslie Brooks) keeps herself in the headlines by marrying a series of wealthy men, all of whom die under mysterious circumstances"
+    },
+    {
+      "title": "Caryl of the Mountains",
+      "year": 1936,
+      "director": "Bernard B. Ray",
+      "archive_id": "caryl_of_the_mountains_ipod",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/caryl_of_the_mountains_ipod/caryl_of_the_mountains.mp4",
+      "license": "Open Archive",
+      "description": "Rin Tin Tin, Jr. helps mounties find the killer of a fur trapper."
+    },
+    {
+      "title": "Colorado",
+      "year": 1940,
+      "director": "Joseph Kane",
+      "archive_id": "Colorado_",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/Colorado_/Colorado.mp4",
+      "license": "Open Archive",
+      "description": "U. S. Army Intelligence Service Lieutenant Jerry Burke (Roy Rogers) is sent to Denver to investigate Indian uprisings and internal trouble which threaten the success of the Union cause. He is accompanied by his sidekick Gabby Whittaker (George Hayes). On the westward-bound stagecoach, they meet Lylah Stanford (Pauline Moore) and Etta Mae (Maude Eburne). Lylah is on her way to Denver to be married."
+    },
+    {
+      "title": "Haunted Ranch",
+      "year": 1943,
+      "director": "Geroge W. Weeks",
+      "archive_id": "haunted_ranch_ipod",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/haunted_ranch_ipod/haunted_ranch.mp4",
+      "license": "Open Archive",
+      "description": "Archival video feature."
+    },
+    {
+      "title": "Stagecoach to Denver",
+      "year": 1946,
+      "director": "Sidney Picker",
+      "archive_id": "StageCoachtoDenver",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/StageCoachtoDenver/StagecoachtoDenver.mp4",
+      "license": "Open Archive",
+      "description": "Allan Lane is Red Ryder and Robert Blake is Little Beaver in this outing which revolves around a double-crossing stagecoach owner in Elkhorn, Colorado and Dickie (Robert Hyatt), an injured orphan who needs a risky back operation."
+    },
+    {
+      "title": "Gangster's Den",
+      "year": 1945,
+      "director": "Sigmund Neufeld",
+      "archive_id": "GangstersDan",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/GangstersDan/GangstersDan.mp4",
+      "license": "Open Archive",
+      "description": "Black (George Chesebro) is after both Taylor's (Karl Hackett) saloon and the Lane (Sydney Logan) ranch. Fuzzy (Al St. John) takes the gold from his and Billy's (Buster Crabbe) mine and buys Taylor's saloon. This puts him and Billy in conflict with Black and his gang."
+    },
+    {
+      "title": "Texas to Bataan",
+      "year": 1942,
+      "director": "Unknown Director",
+      "archive_id": "texas_to_bataan",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/texas_to_bataan/texas_to_bataan.mp4",
+      "license": "Open Archive",
+      "description": "You can find more information regarding this film on its IMDb page ."
+    },
+    {
+      "title": "Gold",
+      "year": 1932,
+      "director": "Henry L. Goldstone",
+      "archive_id": "Gold-1932",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/Gold-1932/Gold.mp4",
+      "license": "Open Archive",
+      "description": "Kramer (Hooper Atchley) is working the gold fields by buying up a miner's claim and then having his men kill the miner and retrieve both the money and his gold. His latest victim is Jack Tarrant's (Jack Hoxie) partner Sellers (Lafe McKee). Jack suspects Kramer is behind the killings and he has a plan that will catch him and his men in the act."
+    },
+    {
+      "title": "The Buckskin Lady",
+      "year": 1957,
+      "director": "Carl K. Hittleman",
+      "archive_id": "TheBuckskinLady",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/TheBuckskinLady/TheBuckskinLady.mp4",
+      "license": "Open Archive",
+      "description": "Gambler Angela (Patricia Medina) supports her drunken father, 'Doc' Medley (Henry Hull), and runs around with the gunslinger Slinger (Gerald Mohr). But she really loves the new doctor in town Dr. Bruce Merritt (Richard Denning)\u2013and the inevitable showdown looms."
+    },
+    {
+      "title": "Desert Gold",
+      "year": 1936,
+      "director": "Harold Hurley",
+      "archive_id": "DesertGold",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/DesertGold/DesertGold.mp4",
+      "license": "Open Archive",
+      "description": "Chet Kasedon (Monte Blue) is after the Indians hidden gold mine but Chief Moya (Buster Crabbe) will not reveal it's location. He has also hired mining engineers Gale (Tom Keene) and Mortimer (Robert Cummings) to locate the mine. When Gale sees Kasedon's cruelty to Moya, he switches sides."
+    },
+    {
+      "title": "Rim of the Canyon",
+      "year": 1949,
+      "director": "Armand Schaefer",
+      "archive_id": "RimOfTheCanyon",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/RimOfTheCanyon/RimOfTheCanyon.mp4",
+      "license": "Open Archive",
+      "description": "Gene Autry plays a double role, incorporating flashbacks as his sheriff father Steve who, 20 years prior, had arrested a trio of stagecoach bandits that are now prison escapees and have returned to their former hunting grounds, in the area where Gene owns a spread, to regain their secreted loot."
     }
   ],
   "scenes": [
@@ -22220,6 +22320,1506 @@
         "interrogation / standoff",
         "telephone / late-night call",
         "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "caryl_of_the_mountains_ipod_scene_1",
+      "movie_id": "caryl_of_the_mountains_ipod",
+      "scene_number": 1,
+      "start_timecode": "00:21:57",
+      "end_timecode": "00:22:08",
+      "start_seconds": 1317.268268,
+      "end_seconds": 1328.97998,
+      "duration_seconds": 11.711711999999991,
+      "video_filename": "caryl_of_the_mountains_ipod_scene_1_11s_1080p.mp4",
+      "keyframe_filename": "caryl_of_the_mountains_ipod_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/caryl_of_the_mountains_ipod_scene_1_11s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/caryl_of_the_mountains_ipod_scene_1_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a wide atmospheric establishing shot showing deep architectural shadows, accented by dutch angle framing, low-key chiaroscuro.",
+      "synopsis": "An atmospheric 12-second sequence from 'Caryl of the Mountains' (1936) driven by dutch angle framing, low-key chiaroscuro and a melancholic tone.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "dutch angle framing",
+        "low-key chiaroscuro",
+        "femme fatale"
+      ],
+      "tags": [
+        "western",
+        "dutch angle framing",
+        "low-key chiaroscuro",
+        "femme fatale",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "caryl_of_the_mountains_ipod_scene_2",
+      "movie_id": "caryl_of_the_mountains_ipod",
+      "scene_number": 2,
+      "start_timecode": "00:33:50",
+      "end_timecode": "00:34:09",
+      "start_seconds": 2030.181181,
+      "end_seconds": 2049.1001,
+      "duration_seconds": 18.91891899999996,
+      "video_filename": "caryl_of_the_mountains_ipod_scene_2_18s_1080p.mp4",
+      "keyframe_filename": "caryl_of_the_mountains_ipod_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/caryl_of_the_mountains_ipod_scene_2_18s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/caryl_of_the_mountains_ipod_scene_2_thumb.jpg",
+      "transcription": "You made it a gem that in some way this letter is connected with the murder? No, I wouldn't say that Brad, because how could a man way down in the States have anything to do with it? But still, why does the dog hate the man's smell on this letter?",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, fedora & trenchcoat.",
+      "synopsis": "In a fatalistic exchange from 'Caryl of the Mountains' (1936), dialogue centers on \"You made it a gem that in some way this letter is connected with the murder? No, I wouldn't say that Brad, because how could a man way...\" framed against interrogation / standoff, fedora & trenchcoat.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "femme fatale"
+      ],
+      "tags": [
+        "western",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "femme fatale",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "caryl_of_the_mountains_ipod_scene_3",
+      "movie_id": "caryl_of_the_mountains_ipod",
+      "scene_number": 3,
+      "start_timecode": "00:34:09",
+      "end_timecode": "00:34:21",
+      "start_seconds": 2049.1001,
+      "end_seconds": 2061.112112,
+      "duration_seconds": 12.012012000000027,
+      "video_filename": "caryl_of_the_mountains_ipod_scene_3_12s_1080p.mp4",
+      "keyframe_filename": "caryl_of_the_mountains_ipod_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/caryl_of_the_mountains_ipod_scene_3_12s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/caryl_of_the_mountains_ipod_scene_3_thumb.jpg",
+      "transcription": "He knows Colin, that's the man Carl said was robbing his company. He would certainly be interested in those securities that were stolen from Fred's cabin.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, fedora & trenchcoat.",
+      "synopsis": "In a fatalistic exchange from 'Caryl of the Mountains' (1936), dialogue centers on \"He knows Colin, that's the man Carl said was robbing his company. He would certainly be interested in those securities that were stolen...\" framed against interrogation / standoff, fedora & trenchcoat.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "femme fatale"
+      ],
+      "tags": [
+        "western",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "femme fatale",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "caryl_of_the_mountains_ipod_scene_4",
+      "movie_id": "caryl_of_the_mountains_ipod",
+      "scene_number": 4,
+      "start_timecode": "00:34:29",
+      "end_timecode": "00:34:44",
+      "start_seconds": 2069.02002,
+      "end_seconds": 2084.835836,
+      "duration_seconds": 15.815815999999927,
+      "video_filename": "caryl_of_the_mountains_ipod_scene_4_15s_1080p.mp4",
+      "keyframe_filename": "caryl_of_the_mountains_ipod_scene_4_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/caryl_of_the_mountains_ipod_scene_4_15s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/caryl_of_the_mountains_ipod_scene_4_thumb.jpg",
+      "transcription": "This letter went through many hands before it reached the inspector. And he wanted them to have been the man. Well, I'll tell you all about it when I come back, Jim.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, fedora & trenchcoat.",
+      "synopsis": "In a fatalistic exchange from 'Caryl of the Mountains' (1936), dialogue centers on \"This letter went through many hands before it reached the inspector. And he wanted them to have been the man. Well, I'll tell you all...\" framed against interrogation / standoff, fedora & trenchcoat.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "western",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "telephone / late-night call",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "caryl_of_the_mountains_ipod_scene_5",
+      "movie_id": "caryl_of_the_mountains_ipod",
+      "scene_number": 5,
+      "start_timecode": "00:34:44",
+      "end_timecode": "00:34:54",
+      "start_seconds": 2084.835836,
+      "end_seconds": 2094.845846,
+      "duration_seconds": 10.01001000000008,
+      "video_filename": "caryl_of_the_mountains_ipod_scene_5_10s_1080p.mp4",
+      "keyframe_filename": "caryl_of_the_mountains_ipod_scene_5_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/caryl_of_the_mountains_ipod_scene_5_10s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/caryl_of_the_mountains_ipod_scene_5_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a wide atmospheric establishing shot showing deep architectural shadows, accented by femme fatale, fedora & trenchcoat.",
+      "synopsis": "An atmospheric 10-second sequence from 'Caryl of the Mountains' (1936) driven by femme fatale, fedora & trenchcoat and a melancholic tone.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "fedora & trenchcoat",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "western",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "dutch angle framing",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "Colorado__scene_1",
+      "movie_id": "Colorado_",
+      "scene_number": 1,
+      "start_timecode": "00:12:35",
+      "end_timecode": "00:13:12",
+      "start_seconds": 755.4724719999999,
+      "end_seconds": 792.50951,
+      "duration_seconds": 37.037037999999995,
+      "video_filename": "Colorado__scene_1_37s_1080p.mp4",
+      "keyframe_filename": "Colorado__scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/Colorado__scene_1_37s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/Colorado__scene_1_thumb.jpg",
+      "transcription": "I wonder if you'll ever change. Well, give me a hand with this, will ya? Untie it, take it all. You know, if you'd shot for my heart instead of my arm, they'd be blowing that bugle over me tonight, maybe. You gonna turn me in? No. I guess there is something that I will solve and that blood being thicker than water? I've got something for you, Don. Another one of you to have it, if I ever saw you again.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'Colorado' (1940), dialogue centers on \"I wonder if you'll ever change. Well, give me a hand with this, will ya? Untie it, take it all. You know, if you'd shot for my heart...\" framed against fedora & trenchcoat, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "femme fatale"
+      ],
+      "tags": [
+        "western",
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "femme fatale",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "Colorado__scene_2",
+      "movie_id": "Colorado_",
+      "scene_number": 2,
+      "start_timecode": "00:16:14",
+      "end_timecode": "00:16:24",
+      "start_seconds": 974.491491,
+      "end_seconds": 984.2012010000001,
+      "duration_seconds": 9.70971000000003,
+      "video_filename": "Colorado__scene_2_9s_1080p.mp4",
+      "keyframe_filename": "Colorado__scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/Colorado__scene_2_9s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/Colorado__scene_2_thumb.jpg",
+      "transcription": "The Barrow Lieutenant Jerry Burke is a government man, and any glue messing around with him is going to find out that",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a melancholic exchange from 'Colorado' (1940), dialogue centers on \"The Barrow Lieutenant Jerry Burke is a government man, and any glue messing around with him is going to find out that\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "western",
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "Colorado__scene_3",
+      "movie_id": "Colorado_",
+      "scene_number": 3,
+      "start_timecode": "00:18:32",
+      "end_timecode": "00:18:47",
+      "start_seconds": 1112.92993,
+      "end_seconds": 1127.944945,
+      "duration_seconds": 15.015014999999948,
+      "video_filename": "Colorado__scene_3_15s_1080p.mp4",
+      "keyframe_filename": "Colorado__scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/Colorado__scene_3_15s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/Colorado__scene_3_thumb.jpg",
+      "transcription": "Now let's see all that correspondence. Hey, Jerry, here's something that looks like mighty important evidence. Well, this is gonna be planned for a fort or something.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, telephone / late-night call.",
+      "synopsis": "In a paranoid exchange from 'Colorado' (1940), dialogue centers on \"Now let's see all that correspondence. Hey, Jerry, here's something that looks like mighty important evidence. Well, this is gonna be...\" framed against fedora & trenchcoat, telephone / late-night call.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "telephone / late-night call",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "western",
+        "fedora & trenchcoat",
+        "telephone / late-night call",
+        "interrogation / standoff",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "Colorado__scene_4",
+      "movie_id": "Colorado_",
+      "scene_number": 4,
+      "start_timecode": "00:20:47",
+      "end_timecode": "00:21:06",
+      "start_seconds": 1247.264264,
+      "end_seconds": 1266.8838839999999,
+      "duration_seconds": 19.61961999999994,
+      "video_filename": "Colorado__scene_4_19s_1080p.mp4",
+      "keyframe_filename": "Colorado__scene_4_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/Colorado__scene_4_19s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/Colorado__scene_4_thumb.jpg",
+      "transcription": "Lyla, what's, what's the trouble, sir? How do you explain this letter? This way, say where you are all of it.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, femme fatale.",
+      "synopsis": "In a fatalistic exchange from 'Colorado' (1940), dialogue centers on \"Lyla, what's, what's the trouble, sir? How do you explain this letter? This way, say where you are all of it.\" framed against fedora & trenchcoat, femme fatale.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "femme fatale",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "western",
+        "fedora & trenchcoat",
+        "femme fatale",
+        "interrogation / standoff",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "Colorado__scene_5",
+      "movie_id": "Colorado_",
+      "scene_number": 5,
+      "start_timecode": "00:21:08",
+      "end_timecode": "00:21:17",
+      "start_seconds": 1268.885886,
+      "end_seconds": 1277.994995,
+      "duration_seconds": 9.10910899999999,
+      "video_filename": "Colorado__scene_5_9s_1080p.mp4",
+      "keyframe_filename": "Colorado__scene_5_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/Colorado__scene_5_9s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/Colorado__scene_5_thumb.jpg",
+      "transcription": "Just believe in me and wait for me, Jerry!",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by nightclub / jazz bar, fedora & trenchcoat.",
+      "synopsis": "In a fatalistic exchange from 'Colorado' (1940), dialogue centers on \"Just believe in me and wait for me, Jerry!\" framed against nightclub / jazz bar, fedora & trenchcoat.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "nightclub / jazz bar",
+        "fedora & trenchcoat",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "western",
+        "nightclub / jazz bar",
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "haunted_ranch_ipod_scene_1",
+      "movie_id": "haunted_ranch_ipod",
+      "scene_number": 1,
+      "start_timecode": "00:10:01",
+      "end_timecode": "00:10:12",
+      "start_seconds": 601.03003,
+      "end_seconds": 612.241241,
+      "duration_seconds": 11.211211000000002,
+      "video_filename": "haunted_ranch_ipod_scene_1_11s_1080p.mp4",
+      "keyframe_filename": "haunted_ranch_ipod_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/haunted_ranch_ipod_scene_1_11s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/haunted_ranch_ipod_scene_1_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, femme fatale.",
+      "synopsis": "An atmospheric 11-second sequence from 'Haunted Ranch' (1943) driven by fedora & trenchcoat, femme fatale and a fatalistic tone.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "femme fatale",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "western",
+        "fedora & trenchcoat",
+        "femme fatale",
+        "telephone / late-night call",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "haunted_ranch_ipod_scene_2",
+      "movie_id": "haunted_ranch_ipod",
+      "scene_number": 2,
+      "start_timecode": "00:16:51",
+      "end_timecode": "00:17:16",
+      "start_seconds": 1011.4404400000001,
+      "end_seconds": 1036.465465,
+      "duration_seconds": 25.02502499999997,
+      "video_filename": "haunted_ranch_ipod_scene_2_25s_1080p.mp4",
+      "keyframe_filename": "haunted_ranch_ipod_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/haunted_ranch_ipod_scene_2_25s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/haunted_ranch_ipod_scene_2_thumb.jpg",
+      "transcription": "one by one. I did. Sam says they were scared off my ghost. I don't believe in it, but according to Sam, queer things have been going on here. Like what? Oh, things sounds at night. The organ playing with no one around. Lookering lights near the barn. Sounds like glass. I don't know what it is, but Sam's really scared.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'Haunted Ranch' (1943), dialogue centers on \"one by one. I did. Sam says they were scared off my ghost. I don't believe in it, but according to Sam, queer things have been going on...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "western",
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "haunted_ranch_ipod_scene_3",
+      "movie_id": "haunted_ranch_ipod",
+      "scene_number": 3,
+      "start_timecode": "00:20:21",
+      "end_timecode": "00:20:31",
+      "start_seconds": 1221.650651,
+      "end_seconds": 1231.46046,
+      "duration_seconds": 9.809808999999973,
+      "video_filename": "haunted_ranch_ipod_scene_3_9s_1080p.mp4",
+      "keyframe_filename": "haunted_ranch_ipod_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/haunted_ranch_ipod_scene_3_9s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/haunted_ranch_ipod_scene_3_thumb.jpg",
+      "transcription": "If you live through it, I'll take a chance on stuffers.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by telephone / late-night call, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'Haunted Ranch' (1943), dialogue centers on \"If you live through it, I'll take a chance on stuffers.\" framed against telephone / late-night call, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "telephone / late-night call",
+        "interrogation / standoff",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "western",
+        "telephone / late-night call",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "haunted_ranch_ipod_scene_4",
+      "movie_id": "haunted_ranch_ipod",
+      "scene_number": 4,
+      "start_timecode": "00:21:02",
+      "end_timecode": "00:21:11",
+      "start_seconds": 1262.291291,
+      "end_seconds": 1271.0,
+      "duration_seconds": 8.708708999999999,
+      "video_filename": "haunted_ranch_ipod_scene_4_8s_1080p.mp4",
+      "keyframe_filename": "haunted_ranch_ipod_scene_4_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/haunted_ranch_ipod_scene_4_8s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/haunted_ranch_ipod_scene_4_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a wide atmospheric establishing shot showing deep architectural shadows, accented by fedora & trenchcoat, telephone / late-night call.",
+      "synopsis": "An atmospheric 9-second sequence from 'Haunted Ranch' (1943) driven by fedora & trenchcoat, telephone / late-night call and a melancholic tone.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "telephone / late-night call",
+        "femme fatale"
+      ],
+      "tags": [
+        "western",
+        "fedora & trenchcoat",
+        "telephone / late-night call",
+        "femme fatale",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "haunted_ranch_ipod_scene_5",
+      "movie_id": "haunted_ranch_ipod",
+      "scene_number": 5,
+      "start_timecode": "00:23:26",
+      "end_timecode": "00:23:46",
+      "start_seconds": 1406.835836,
+      "end_seconds": 1426.8558560000001,
+      "duration_seconds": 20.020020000000045,
+      "video_filename": "haunted_ranch_ipod_scene_5_20s_1080p.mp4",
+      "keyframe_filename": "haunted_ranch_ipod_scene_5_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/haunted_ranch_ipod_scene_5_20s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/haunted_ranch_ipod_scene_5_thumb.jpg",
+      "transcription": "beautiful girl all a beautiful girl and you were in love with her",
+      "visual_description": "Features a wide atmospheric establishing shot showing deep architectural shadows, accented by fedora & trenchcoat, femme fatale.",
+      "synopsis": "In a fatalistic exchange from 'Haunted Ranch' (1943), dialogue centers on \"beautiful girl all a beautiful girl and you were in love with her\" framed against fedora & trenchcoat, femme fatale.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "femme fatale",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "western",
+        "fedora & trenchcoat",
+        "femme fatale",
+        "interrogation / standoff",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "StageCoachtoDenver_scene_1",
+      "movie_id": "StageCoachtoDenver",
+      "scene_number": 1,
+      "start_timecode": "00:20:21",
+      "end_timecode": "00:20:45",
+      "start_seconds": 1221.662663,
+      "end_seconds": 1245.486486,
+      "duration_seconds": 23.823823000000004,
+      "video_filename": "StageCoachtoDenver_scene_1_23s_1080p.mp4",
+      "keyframe_filename": "StageCoachtoDenver_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/StageCoachtoDenver_scene_1_23s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/StageCoachtoDenver_scene_1_thumb.jpg",
+      "transcription": "holdings would have to move right along with it is a good idea. I only knew what you were talking about a simple you may have to start back here 10 miles and pair a little off each section but there's really nothing to it",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, interrogation / standoff.",
+      "synopsis": "In a paranoid exchange from 'Stagecoach to Denver' (1946), dialogue centers on \"holdings would have to move right along with it is a good idea. I only knew what you were talking about a simple you may have to start...\" framed against fedora & trenchcoat, interrogation / standoff.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "femme fatale"
+      ],
+      "tags": [
+        "western",
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "femme fatale",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "StageCoachtoDenver_scene_2",
+      "movie_id": "StageCoachtoDenver",
+      "scene_number": 2,
+      "start_timecode": "00:21:09",
+      "end_timecode": "00:21:17",
+      "start_seconds": 1269.41041,
+      "end_seconds": 1277.518519,
+      "duration_seconds": 8.108109000000013,
+      "video_filename": "StageCoachtoDenver_scene_2_8s_1080p.mp4",
+      "keyframe_filename": "StageCoachtoDenver_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/StageCoachtoDenver_scene_2_8s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/StageCoachtoDenver_scene_2_thumb.jpg",
+      "transcription": "This is the Duchess and Doc Kimball. I've been looking after Dickie.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'Stagecoach to Denver' (1946), dialogue centers on \"This is the Duchess and Doc Kimball. I've been looking after Dickie.\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "western",
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "StageCoachtoDenver_scene_3",
+      "movie_id": "StageCoachtoDenver",
+      "scene_number": 3,
+      "start_timecode": "00:22:11",
+      "end_timecode": "00:22:29",
+      "start_seconds": 1331.872873,
+      "end_seconds": 1349.890891,
+      "duration_seconds": 18.018017999999984,
+      "video_filename": "StageCoachtoDenver_scene_3_18s_1080p.mp4",
+      "keyframe_filename": "StageCoachtoDenver_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/StageCoachtoDenver_scene_3_18s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/StageCoachtoDenver_scene_3_thumb.jpg",
+      "transcription": "Yes, yes, that must be it. Well, what would happen if I don't get my consent? You'll never be able to walk again. Well, we will. We may, if he wants to live under such a handicap, being a wheelchair patient all the ones life-wise. Mr. Liker.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'Stagecoach to Denver' (1946), dialogue centers on \"Yes, yes, that must be it. Well, what would happen if I don't get my consent? You'll never be able to walk again. Well, we will. We may,...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "western",
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "StageCoachtoDenver_scene_4",
+      "movie_id": "StageCoachtoDenver",
+      "scene_number": 4,
+      "start_timecode": "00:24:33",
+      "end_timecode": "00:25:17",
+      "start_seconds": 1473.314314,
+      "end_seconds": 1517.758759,
+      "duration_seconds": 44.44444500000009,
+      "video_filename": "StageCoachtoDenver_scene_4_44s_1080p.mp4",
+      "keyframe_filename": "StageCoachtoDenver_scene_4_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/StageCoachtoDenver_scene_4_44s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/StageCoachtoDenver_scene_4_thumb.jpg",
+      "transcription": "If you want to blow off steam, c'mon inside. Certainly, madam, your nephew was hurt on my stage, and it's my responsibility to do everything I can. So please come in and talk it over, won't you?",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by telephone / late-night call, interrogation / standoff.",
+      "synopsis": "In a paranoid exchange from 'Stagecoach to Denver' (1946), dialogue centers on \"If you want to blow off steam, c'mon inside. Certainly, madam, your nephew was hurt on my stage, and it's my responsibility to do...\" framed against telephone / late-night call, interrogation / standoff.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "telephone / late-night call",
+        "interrogation / standoff",
+        "femme fatale"
+      ],
+      "tags": [
+        "western",
+        "telephone / late-night call",
+        "interrogation / standoff",
+        "femme fatale",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "StageCoachtoDenver_scene_5",
+      "movie_id": "StageCoachtoDenver",
+      "scene_number": 5,
+      "start_timecode": "00:30:37",
+      "end_timecode": "00:30:59",
+      "start_seconds": 1837.278278,
+      "end_seconds": 1859.934268,
+      "duration_seconds": 22.655989999999974,
+      "video_filename": "StageCoachtoDenver_scene_5_22s_1080p.mp4",
+      "keyframe_filename": "StageCoachtoDenver_scene_5_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/StageCoachtoDenver_scene_5_22s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/StageCoachtoDenver_scene_5_thumb.jpg",
+      "transcription": "We know how you always sit for law and order, Bill, and we've stood for it with you. But if this doesn't stop, there's only one thing we can do. Organize and fight back. I realize how you boys feel mad, but I can't advise you to start trouble with the legally elected sheriff. It was our votes of the elected. We believe in him, Bill, the same as you did. But he's sold out to Braden, and he forces us to...",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, telephone / late-night call.",
+      "synopsis": "In a fatalistic exchange from 'Stagecoach to Denver' (1946), dialogue centers on \"We know how you always sit for law and order, Bill, and we've stood for it with you. But if this doesn't stop, there's only one thing we...\" framed against interrogation / standoff, telephone / late-night call.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "western",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "fedora & trenchcoat",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "GangstersDan_scene_1",
+      "movie_id": "GangstersDan",
+      "scene_number": 1,
+      "start_timecode": "00:21:07",
+      "end_timecode": "00:21:18",
+      "start_seconds": 1267.858859,
+      "end_seconds": 1278.86987,
+      "duration_seconds": 11.011011000000003,
+      "video_filename": "GangstersDan_scene_1_11s_1080p.mp4",
+      "keyframe_filename": "GangstersDan_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/GangstersDan_scene_1_11s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/GangstersDan_scene_1_thumb.jpg",
+      "transcription": "Get her out. I didn't get the boat thing on this. It's very good. Nothing. They get going.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, femme fatale.",
+      "synopsis": "In a melancholic exchange from 'Gangster's Den' (1945), dialogue centers on \"Get her out. I didn't get the boat thing on this. It's very good. Nothing. They get going.\" framed against fedora & trenchcoat, femme fatale.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "femme fatale",
+        "cigarette smoke"
+      ],
+      "tags": [
+        "western",
+        "fedora & trenchcoat",
+        "femme fatale",
+        "cigarette smoke",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "GangstersDan_scene_2",
+      "movie_id": "GangstersDan",
+      "scene_number": 2,
+      "start_timecode": "00:30:32",
+      "end_timecode": "00:30:45",
+      "start_seconds": 1832.323323,
+      "end_seconds": 1845.536537,
+      "duration_seconds": 13.213213999999994,
+      "video_filename": "GangstersDan_scene_2_13s_1080p.mp4",
+      "keyframe_filename": "GangstersDan_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/GangstersDan_scene_2_13s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/GangstersDan_scene_2_thumb.jpg",
+      "transcription": "Okay. Okay. Okay. Okay. Okay.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, fedora & trenchcoat.",
+      "synopsis": "In a fatalistic exchange from 'Gangster's Den' (1945), dialogue centers on \"Okay. Okay. Okay. Okay. Okay.\" framed against femme fatale, fedora & trenchcoat.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "fedora & trenchcoat",
+        "nightclub / jazz bar"
+      ],
+      "tags": [
+        "western",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "nightclub / jazz bar",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "GangstersDan_scene_3",
+      "movie_id": "GangstersDan",
+      "scene_number": 3,
+      "start_timecode": "00:31:41",
+      "end_timecode": "00:31:53",
+      "start_seconds": 1901.4924919999999,
+      "end_seconds": 1913.004004,
+      "duration_seconds": 11.511512000000039,
+      "video_filename": "GangstersDan_scene_3_11s_1080p.mp4",
+      "keyframe_filename": "GangstersDan_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/GangstersDan_scene_3_11s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/GangstersDan_scene_3_thumb.jpg",
+      "transcription": "Game's open, I won't get it.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'Gangster's Den' (1945), dialogue centers on \"Game's open, I won't get it.\" framed against fedora & trenchcoat, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "femme fatale"
+      ],
+      "tags": [
+        "western",
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "femme fatale",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "GangstersDan_scene_4",
+      "movie_id": "GangstersDan",
+      "scene_number": 4,
+      "start_timecode": "00:33:02",
+      "end_timecode": "00:33:19",
+      "start_seconds": 1982.973974,
+      "end_seconds": 1999.9909910000001,
+      "duration_seconds": 17.01701700000001,
+      "video_filename": "GangstersDan_scene_4_17s_1080p.mp4",
+      "keyframe_filename": "GangstersDan_scene_4_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/GangstersDan_scene_4_17s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/GangstersDan_scene_4_thumb.jpg",
+      "transcription": "All right. Good. Get in. Get in. Get in. Get in. Get in. Get in. Get in.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, nightclub / jazz bar.",
+      "synopsis": "In a melancholic exchange from 'Gangster's Den' (1945), dialogue centers on \"All right. Good. Get in. Get in. Get in. Get in. Get in. Get in. Get in.\" framed against interrogation / standoff, nightclub / jazz bar.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "nightclub / jazz bar",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "western",
+        "interrogation / standoff",
+        "nightclub / jazz bar",
+        "fedora & trenchcoat",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "GangstersDan_scene_5",
+      "movie_id": "GangstersDan",
+      "scene_number": 5,
+      "start_timecode": "00:33:24",
+      "end_timecode": "00:33:51",
+      "start_seconds": 2004.5955960000001,
+      "end_seconds": 2031.322322,
+      "duration_seconds": 26.726725999999985,
+      "video_filename": "GangstersDan_scene_5_26s_1080p.mp4",
+      "keyframe_filename": "GangstersDan_scene_5_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/GangstersDan_scene_5_26s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/GangstersDan_scene_5_thumb.jpg",
+      "transcription": "Hey, all right, here we go. Come on, talk to you, my boy. Hey, are you sure you're in a language dealer, then? Well, I certainly tailor told me the concession. I put all I went with the house. What do you do? What do you do? I draw words. I would. I would. All right. All right. I'm worried.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, fedora & trenchcoat.",
+      "synopsis": "In a fatalistic exchange from 'Gangster's Den' (1945), dialogue centers on \"Hey, all right, here we go. Come on, talk to you, my boy. Hey, are you sure you're in a language dealer, then? Well, I certainly tailor...\" framed against interrogation / standoff, fedora & trenchcoat.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "femme fatale"
+      ],
+      "tags": [
+        "western",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "femme fatale",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "texas_to_bataan_scene_1",
+      "movie_id": "texas_to_bataan",
+      "scene_number": 1,
+      "start_timecode": "00:08:34",
+      "end_timecode": "00:08:50",
+      "start_seconds": 514.7406,
+      "end_seconds": 530.2561000000001,
+      "duration_seconds": 15.515500000000003,
+      "video_filename": "texas_to_bataan_scene_1_15s_1080p.mp4",
+      "keyframe_filename": "texas_to_bataan_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/texas_to_bataan_scene_1_15s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/texas_to_bataan_scene_1_thumb.jpg",
+      "transcription": "They know attention to him. We'll get him on board. Tell us, here's where we'll probably take the boat. Where's that? Galveston. Galveston. Galveston. Yeah, he's at the long way from home. Well, do you think that's where I look at this?",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, telephone / late-night call.",
+      "synopsis": "In a fatalistic exchange from 'Texas to Bataan' (1942), dialogue centers on \"They know attention to him. We'll get him on board. Tell us, here's where we'll probably take the boat. Where's that? Galveston....\" framed against fedora & trenchcoat, telephone / late-night call.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "telephone / late-night call",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "western",
+        "fedora & trenchcoat",
+        "telephone / late-night call",
+        "interrogation / standoff",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "texas_to_bataan_scene_2",
+      "movie_id": "texas_to_bataan",
+      "scene_number": 2,
+      "start_timecode": "00:08:50",
+      "end_timecode": "00:09:00",
+      "start_seconds": 530.2561000000001,
+      "end_seconds": 540.1659999999999,
+      "duration_seconds": 9.909899999999993,
+      "video_filename": "texas_to_bataan_scene_2_9s_1080p.mp4",
+      "keyframe_filename": "texas_to_bataan_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/texas_to_bataan_scene_2_9s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/texas_to_bataan_scene_2_thumb.jpg",
+      "transcription": "About 6,000 miles of water to cross before we reach Manila. Hello. Oh, hello. I hope you boys don't be seasick all the way across to 6,000 miles.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'Texas to Bataan' (1942), dialogue centers on \"About 6,000 miles of water to cross before we reach Manila. Hello. Oh, hello. I hope you boys don't be seasick all the way across to...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "nightclub / jazz bar"
+      ],
+      "tags": [
+        "western",
+        "femme fatale",
+        "interrogation / standoff",
+        "nightclub / jazz bar",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "texas_to_bataan_scene_3",
+      "movie_id": "texas_to_bataan",
+      "scene_number": 3,
+      "start_timecode": "00:10:14",
+      "end_timecode": "00:10:25",
+      "start_seconds": 614.24,
+      "end_seconds": 625.3511,
+      "duration_seconds": 11.111099999999993,
+      "video_filename": "texas_to_bataan_scene_3_11s_1080p.mp4",
+      "keyframe_filename": "texas_to_bataan_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/texas_to_bataan_scene_3_11s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/texas_to_bataan_scene_3_thumb.jpg",
+      "transcription": "and that toughest meanest top pick in the entire outfit. My friend, Tad Kilson, the slowest and dumbest bugler in any outfit.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, telephone / late-night call.",
+      "synopsis": "In a melancholic exchange from 'Texas to Bataan' (1942), dialogue centers on \"and that toughest meanest top pick in the entire outfit. My friend, Tad Kilson, the slowest and dumbest bugler in any outfit.\" framed against interrogation / standoff, telephone / late-night call.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "western",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "dutch angle framing",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "texas_to_bataan_scene_4",
+      "movie_id": "texas_to_bataan",
+      "scene_number": 4,
+      "start_timecode": "00:16:23",
+      "end_timecode": "00:16:44",
+      "start_seconds": 983.0084,
+      "end_seconds": 1004.5299,
+      "duration_seconds": 21.521499999999946,
+      "video_filename": "texas_to_bataan_scene_4_21s_1080p.mp4",
+      "keyframe_filename": "texas_to_bataan_scene_4_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/texas_to_bataan_scene_4_21s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/texas_to_bataan_scene_4_thumb.jpg",
+      "transcription": "What you need is a printing press. I mean, I keep one fairly much. Have you saved your money and you buy yourself one. But you better get back in the kitchen there. Boy, it'll be long pretty soon and it'll be powerful hungry. Man, keep doing it.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, telephone / late-night call.",
+      "synopsis": "In a melancholic exchange from 'Texas to Bataan' (1942), dialogue centers on \"What you need is a printing press. I mean, I keep one fairly much. Have you saved your money and you buy yourself one. But you better...\" framed against interrogation / standoff, telephone / late-night call.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "western",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "fedora & trenchcoat",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "texas_to_bataan_scene_5",
+      "movie_id": "texas_to_bataan",
+      "scene_number": 5,
+      "start_timecode": "00:18:59",
+      "end_timecode": "00:19:09",
+      "start_seconds": 1139.3645999999999,
+      "end_seconds": 1149.5747999999999,
+      "duration_seconds": 10.210199999999986,
+      "video_filename": "texas_to_bataan_scene_5_10s_1080p.mp4",
+      "keyframe_filename": "texas_to_bataan_scene_5_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/texas_to_bataan_scene_5_10s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/texas_to_bataan_scene_5_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, cigarette smoke.",
+      "synopsis": "An atmospheric 10-second sequence from 'Texas to Bataan' (1942) driven by femme fatale, cigarette smoke and a melancholic tone.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "cigarette smoke",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "western",
+        "femme fatale",
+        "cigarette smoke",
+        "telephone / late-night call",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "Gold-1932_scene_1",
+      "movie_id": "Gold-1932",
+      "scene_number": 1,
+      "start_timecode": "00:24:48",
+      "end_timecode": "00:25:14",
+      "start_seconds": 1488.790791,
+      "end_seconds": 1514.516517,
+      "duration_seconds": 25.72572599999998,
+      "video_filename": "Gold-1932_scene_1_25s_1080p.mp4",
+      "keyframe_filename": "Gold-1932_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/Gold-1932_scene_1_25s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/Gold-1932_scene_1_thumb.jpg",
+      "transcription": "If you sell out to me, I'll put a man in charge of that claim who can handle this cop, aren't you? $3,000 was the figure, wasn't it? Yes, sir. That's what I'm willing to pay. Take it, Dad. Then we can leave here. I want to get away. All right. I'll take it. All right, too.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'Gold' (1932), dialogue centers on \"If you sell out to me, I'll put a man in charge of that claim who can handle this cop, aren't you? $3,000 was the figure, wasn't it?...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "western",
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "Gold-1932_scene_2",
+      "movie_id": "Gold-1932",
+      "scene_number": 2,
+      "start_timecode": "00:29:38",
+      "end_timecode": "00:29:47",
+      "start_seconds": 1778.48048,
+      "end_seconds": 1787.189189,
+      "duration_seconds": 8.708708999999999,
+      "video_filename": "Gold-1932_scene_2_8s_1080p.mp4",
+      "keyframe_filename": "Gold-1932_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/Gold-1932_scene_2_8s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/Gold-1932_scene_2_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a wide atmospheric establishing shot showing deep architectural shadows, accented by fedora & trenchcoat, femme fatale.",
+      "synopsis": "An atmospheric 9-second sequence from 'Gold' (1932) driven by fedora & trenchcoat, femme fatale and a fatalistic tone.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "femme fatale",
+        "cigarette smoke"
+      ],
+      "tags": [
+        "western",
+        "fedora & trenchcoat",
+        "femme fatale",
+        "cigarette smoke",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "Gold-1932_scene_3",
+      "movie_id": "Gold-1932",
+      "scene_number": 3,
+      "start_timecode": "00:32:40",
+      "end_timecode": "00:33:12",
+      "start_seconds": 1960.962963,
+      "end_seconds": 1992.6946950000001,
+      "duration_seconds": 31.73173200000008,
+      "video_filename": "Gold-1932_scene_3_31s_1080p.mp4",
+      "keyframe_filename": "Gold-1932_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/Gold-1932_scene_3_31s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/Gold-1932_scene_3_thumb.jpg",
+      "transcription": "That was right.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'Gold' (1932), dialogue centers on \"That was right.\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "western",
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "Gold-1932_scene_4",
+      "movie_id": "Gold-1932",
+      "scene_number": 4,
+      "start_timecode": "00:33:19",
+      "end_timecode": "00:33:28",
+      "start_seconds": 1999.401401,
+      "end_seconds": 2008.910911,
+      "duration_seconds": 9.509510000000091,
+      "video_filename": "Gold-1932_scene_4_9s_1080p.mp4",
+      "keyframe_filename": "Gold-1932_scene_4_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/Gold-1932_scene_4_9s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/Gold-1932_scene_4_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a wide atmospheric establishing shot showing deep architectural shadows, accented by cigarette smoke, femme fatale.",
+      "synopsis": "An atmospheric 10-second sequence from 'Gold' (1932) driven by cigarette smoke, femme fatale and a melancholic tone.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "cigarette smoke",
+        "femme fatale",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "western",
+        "cigarette smoke",
+        "femme fatale",
+        "dutch angle framing",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "Gold-1932_scene_5",
+      "movie_id": "Gold-1932",
+      "scene_number": 5,
+      "start_timecode": "00:33:54",
+      "end_timecode": "00:34:03",
+      "start_seconds": 2034.736737,
+      "end_seconds": 2043.145145,
+      "duration_seconds": 8.408408000000009,
+      "video_filename": "Gold-1932_scene_5_8s_1080p.mp4",
+      "keyframe_filename": "Gold-1932_scene_5_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/Gold-1932_scene_5_8s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/Gold-1932_scene_5_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a wide atmospheric establishing shot showing deep architectural shadows, accented by cigarette smoke, femme fatale.",
+      "synopsis": "An atmospheric 8-second sequence from 'Gold' (1932) driven by cigarette smoke, femme fatale and a melancholic tone.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "cigarette smoke",
+        "femme fatale",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "western",
+        "cigarette smoke",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "TheBuckskinLady_scene_1",
+      "movie_id": "TheBuckskinLady",
+      "scene_number": 1,
+      "start_timecode": "00:25:24",
+      "end_timecode": "00:25:55",
+      "start_seconds": 1524.0,
+      "end_seconds": 1555.531532,
+      "duration_seconds": 31.531532,
+      "video_filename": "TheBuckskinLady_scene_1_31s_1080p.mp4",
+      "keyframe_filename": "TheBuckskinLady_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/TheBuckskinLady_scene_1_31s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/TheBuckskinLady_scene_1_thumb.jpg",
+      "transcription": "I don't know. Tell me. Do you think it's possible for someone to change? I mean, to start all over again. I wouldn't be much of a doctor if I didn't have that much faith in human nature. I'd get in it. I really want to change.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, fedora & trenchcoat.",
+      "synopsis": "In a melancholic exchange from 'The Buckskin Lady' (1957), dialogue centers on \"I don't know. Tell me. Do you think it's possible for someone to change? I mean, to start all over again. I wouldn't be much of a doctor...\" framed against femme fatale, fedora & trenchcoat.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "fedora & trenchcoat",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "western",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "TheBuckskinLady_scene_2",
+      "movie_id": "TheBuckskinLady",
+      "scene_number": 2,
+      "start_timecode": "00:28:43",
+      "end_timecode": "00:28:51",
+      "start_seconds": 1723.5996,
+      "end_seconds": 1731.707708,
+      "duration_seconds": 8.108107999999987,
+      "video_filename": "TheBuckskinLady_scene_2_8s_1080p.mp4",
+      "keyframe_filename": "TheBuckskinLady_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/TheBuckskinLady_scene_2_8s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/TheBuckskinLady_scene_2_thumb.jpg",
+      "transcription": "How many? One. You must have gotten something good.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, femme fatale.",
+      "synopsis": "In a paranoid exchange from 'The Buckskin Lady' (1957), dialogue centers on \"How many? One. You must have gotten something good.\" framed against interrogation / standoff, femme fatale.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "femme fatale",
+        "cigarette smoke"
+      ],
+      "tags": [
+        "western",
+        "interrogation / standoff",
+        "femme fatale",
+        "cigarette smoke",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "TheBuckskinLady_scene_3",
+      "movie_id": "TheBuckskinLady",
+      "scene_number": 3,
+      "start_timecode": "00:33:45",
+      "end_timecode": "00:33:54",
+      "start_seconds": 2025.101101,
+      "end_seconds": 2034.31031,
+      "duration_seconds": 9.209208999999987,
+      "video_filename": "TheBuckskinLady_scene_3_9s_1080p.mp4",
+      "keyframe_filename": "TheBuckskinLady_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/TheBuckskinLady_scene_3_9s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/TheBuckskinLady_scene_3_thumb.jpg",
+      "transcription": "Yes, look for the atoms. The boy's sick, so it doesn't matter where they're strode.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, fedora & trenchcoat.",
+      "synopsis": "In a fatalistic exchange from 'The Buckskin Lady' (1957), dialogue centers on \"Yes, look for the atoms. The boy's sick, so it doesn't matter where they're strode.\" framed against interrogation / standoff, fedora & trenchcoat.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "nightclub / jazz bar"
+      ],
+      "tags": [
+        "western",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "nightclub / jazz bar",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "TheBuckskinLady_scene_4",
+      "movie_id": "TheBuckskinLady",
+      "scene_number": 4,
+      "start_timecode": "00:35:00",
+      "end_timecode": "00:35:09",
+      "start_seconds": 2100.076076,
+      "end_seconds": 2109.485485,
+      "duration_seconds": 9.409409000000096,
+      "video_filename": "TheBuckskinLady_scene_4_9s_1080p.mp4",
+      "keyframe_filename": "TheBuckskinLady_scene_4_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/TheBuckskinLady_scene_4_9s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/TheBuckskinLady_scene_4_thumb.jpg",
+      "transcription": "Here's a Miss Angela, I'll buy you a drink.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'The Buckskin Lady' (1957), dialogue centers on \"Here's a Miss Angela, I'll buy you a drink.\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "western",
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "TheBuckskinLady_scene_5",
+      "movie_id": "TheBuckskinLady",
+      "scene_number": 5,
+      "start_timecode": "00:38:04",
+      "end_timecode": "00:38:13",
+      "start_seconds": 2284.26026,
+      "end_seconds": 2293.96997,
+      "duration_seconds": 9.709709999999973,
+      "video_filename": "TheBuckskinLady_scene_5_9s_1080p.mp4",
+      "keyframe_filename": "TheBuckskinLady_scene_5_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/TheBuckskinLady_scene_5_9s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/TheBuckskinLady_scene_5_thumb.jpg",
+      "transcription": "Senator, you're getting out of town, you're getting out right away, you're never coming back.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'The Buckskin Lady' (1957), dialogue centers on \"Senator, you're getting out of town, you're getting out right away, you're never coming back.\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "western",
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "DesertGold_scene_1",
+      "movie_id": "DesertGold",
+      "scene_number": 1,
+      "start_timecode": "00:35:11",
+      "end_timecode": "00:35:39",
+      "start_seconds": 2111.8,
+      "end_seconds": 2139.88,
+      "duration_seconds": 28.079999999999984,
+      "video_filename": "DesertGold_scene_1_28s_1080p.mp4",
+      "keyframe_filename": "DesertGold_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/DesertGold_scene_1_28s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/DesertGold_scene_1_thumb.jpg",
+      "transcription": "Now I should say this one, Grandma, where are you going to find the next one that hurt her? She went home a little bit early, didn't she? She's probably going to see what you're going to be offering. Oh, please. You know, when's the...that's the life of me, who's? Me? Yeah, you've got to have most of this one.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, telephone / late-night call.",
+      "synopsis": "In a fatalistic exchange from 'Desert Gold' (1936), dialogue centers on \"Now I should say this one, Grandma, where are you going to find the next one that hurt her? She went home a little bit early, didn't...\" framed against femme fatale, telephone / late-night call.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "telephone / late-night call",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "western",
+        "femme fatale",
+        "telephone / late-night call",
+        "interrogation / standoff",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "DesertGold_scene_2",
+      "movie_id": "DesertGold",
+      "scene_number": 2,
+      "start_timecode": "00:35:49",
+      "end_timecode": "00:36:04",
+      "start_seconds": 2149.84,
+      "end_seconds": 2164.36,
+      "duration_seconds": 14.520000000000039,
+      "video_filename": "DesertGold_scene_2_14s_1080p.mp4",
+      "keyframe_filename": "DesertGold_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/DesertGold_scene_2_14s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/DesertGold_scene_2_thumb.jpg",
+      "transcription": "Oh, you know, I'm going to run around with Indians so much we couldn't have in the house. Why not? Why not? Why do you?",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'Desert Gold' (1936), dialogue centers on \"Oh, you know, I'm going to run around with Indians so much we couldn't have in the house. Why not? Why not? Why do you?\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "western",
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "DesertGold_scene_3",
+      "movie_id": "DesertGold",
+      "scene_number": 3,
+      "start_timecode": "00:39:10",
+      "end_timecode": "00:39:59",
+      "start_seconds": 2350.7200000000003,
+      "end_seconds": 2399.08,
+      "duration_seconds": 48.360000000000014,
+      "video_filename": "DesertGold_scene_3_48s_1080p.mp4",
+      "keyframe_filename": "DesertGold_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/DesertGold_scene_3_48s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/DesertGold_scene_3_thumb.jpg",
+      "transcription": "He looks like he mornin' that ring, huh? Stop here, Judy. I got an eye on him, his own thing, isn't he? Good idea, little mornin'. Oh, you sure? Well, I am. Hey, this is to you, Doc. He's out back. I reckon he's got a belly. Well, so am I. Don't call him the captain. He'll own long enough to let you see him. Old doragith made. Heh heh heh heh heh heh heh heh.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, femme fatale.",
+      "synopsis": "In a fatalistic exchange from 'Desert Gold' (1936), dialogue centers on \"He looks like he mornin' that ring, huh? Stop here, Judy. I got an eye on him, his own thing, isn't he? Good idea, little mornin'. Oh,...\" framed against interrogation / standoff, femme fatale.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "femme fatale",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "western",
+        "interrogation / standoff",
+        "femme fatale",
+        "telephone / late-night call",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "DesertGold_scene_4",
+      "movie_id": "DesertGold",
+      "scene_number": 4,
+      "start_timecode": "00:40:01",
+      "end_timecode": "00:40:14",
+      "start_seconds": 2401.84,
+      "end_seconds": 2414.68,
+      "duration_seconds": 12.839999999999918,
+      "video_filename": "DesertGold_scene_4_12s_1080p.mp4",
+      "keyframe_filename": "DesertGold_scene_4_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/DesertGold_scene_4_12s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/DesertGold_scene_4_thumb.jpg",
+      "transcription": "Just move, but are you crazy? Yeah! You gotta stop that in there. I can't! Well, I can.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, femme fatale.",
+      "synopsis": "In a fatalistic exchange from 'Desert Gold' (1936), dialogue centers on \"Just move, but are you crazy? Yeah! You gotta stop that in there. I can't! Well, I can.\" framed against fedora & trenchcoat, femme fatale.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "femme fatale",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "western",
+        "fedora & trenchcoat",
+        "femme fatale",
+        "interrogation / standoff",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "DesertGold_scene_5",
+      "movie_id": "DesertGold",
+      "scene_number": 5,
+      "start_timecode": "00:40:54",
+      "end_timecode": "00:41:05",
+      "start_seconds": 2454.52,
+      "end_seconds": 2465.32,
+      "duration_seconds": 10.800000000000068,
+      "video_filename": "DesertGold_scene_5_10s_1080p.mp4",
+      "keyframe_filename": "DesertGold_scene_5_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/DesertGold_scene_5_10s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/DesertGold_scene_5_thumb.jpg",
+      "transcription": "I don't know. I asked Judy to open the window and suddenly she disappeared. I heard somebody scream.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, femme fatale.",
+      "synopsis": "In a melancholic exchange from 'Desert Gold' (1936), dialogue centers on \"I don't know. I asked Judy to open the window and suddenly she disappeared. I heard somebody scream.\" framed against interrogation / standoff, femme fatale.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "femme fatale",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "western",
+        "interrogation / standoff",
+        "femme fatale",
+        "dutch angle framing",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "RimOfTheCanyon_scene_1",
+      "movie_id": "RimOfTheCanyon",
+      "scene_number": 1,
+      "start_timecode": "00:15:03",
+      "end_timecode": "00:15:12",
+      "start_seconds": 903.3427859999999,
+      "end_seconds": 912.225188,
+      "duration_seconds": 8.882402000000013,
+      "video_filename": "RimOfTheCanyon_scene_1_8s_1080p.mp4",
+      "keyframe_filename": "RimOfTheCanyon_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/RimOfTheCanyon_scene_1_8s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/RimOfTheCanyon_scene_1_thumb.jpg",
+      "transcription": "Get it. Oh.",
+      "visual_description": "Features a wide atmospheric establishing shot showing deep architectural shadows, accented by fedora & trenchcoat, interrogation / standoff.",
+      "synopsis": "In a melancholic exchange from 'Rim of the Canyon' (1949), dialogue centers on \"Get it. Oh.\" framed against fedora & trenchcoat, interrogation / standoff.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "western",
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "dutch angle framing",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "RimOfTheCanyon_scene_2",
+      "movie_id": "RimOfTheCanyon",
+      "scene_number": 2,
+      "start_timecode": "00:15:24",
+      "end_timecode": "00:15:33",
+      "start_seconds": 924.3603,
+      "end_seconds": 933.868224,
+      "duration_seconds": 9.507924000000003,
+      "video_filename": "RimOfTheCanyon_scene_2_9s_1080p.mp4",
+      "keyframe_filename": "RimOfTheCanyon_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/RimOfTheCanyon_scene_2_9s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/RimOfTheCanyon_scene_2_thumb.jpg",
+      "transcription": "Where's your horse, Grandpa? I'll trade you this one for ya. He got me a horse.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, fedora & trenchcoat.",
+      "synopsis": "In a fatalistic exchange from 'Rim of the Canyon' (1949), dialogue centers on \"Where's your horse, Grandpa? I'll trade you this one for ya. He got me a horse.\" framed against interrogation / standoff, fedora & trenchcoat.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "western",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "dutch angle framing",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "RimOfTheCanyon_scene_3",
+      "movie_id": "RimOfTheCanyon",
+      "scene_number": 3,
+      "start_timecode": "00:15:58",
+      "end_timecode": "00:16:08",
+      "start_seconds": 958.263553,
+      "end_seconds": 968.647206,
+      "duration_seconds": 10.383652999999981,
+      "video_filename": "RimOfTheCanyon_scene_3_10s_1080p.mp4",
+      "keyframe_filename": "RimOfTheCanyon_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/RimOfTheCanyon_scene_3_10s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/RimOfTheCanyon_scene_3_thumb.jpg",
+      "transcription": "That's right, maybe I did. Does this smell good? Bacon and beans, you hear a lot of that.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'Rim of the Canyon' (1949), dialogue centers on \"That's right, maybe I did. Does this smell good? Bacon and beans, you hear a lot of that.\" framed against fedora & trenchcoat, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "western",
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "RimOfTheCanyon_scene_4",
+      "movie_id": "RimOfTheCanyon",
+      "scene_number": 4,
+      "start_timecode": "00:17:13",
+      "end_timecode": "00:17:34",
+      "start_seconds": 1033.326105,
+      "end_seconds": 1054.0934109999998,
+      "duration_seconds": 20.767305999999962,
+      "video_filename": "RimOfTheCanyon_scene_4_20s_1080p.mp4",
+      "keyframe_filename": "RimOfTheCanyon_scene_4_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/RimOfTheCanyon_scene_4_20s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/RimOfTheCanyon_scene_4_thumb.jpg",
+      "transcription": "There's his tracks.",
+      "visual_description": "Features a wide atmospheric establishing shot showing deep architectural shadows, accented by cigarette smoke, fedora & trenchcoat.",
+      "synopsis": "In a melancholic exchange from 'Rim of the Canyon' (1949), dialogue centers on \"There's his tracks.\" framed against cigarette smoke, fedora & trenchcoat.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "cigarette smoke",
+        "fedora & trenchcoat",
+        "femme fatale"
+      ],
+      "tags": [
+        "western",
+        "cigarette smoke",
+        "fedora & trenchcoat",
+        "femme fatale",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "RimOfTheCanyon_scene_5",
+      "movie_id": "RimOfTheCanyon",
+      "scene_number": 5,
+      "start_timecode": "00:17:42",
+      "end_timecode": "00:17:50",
+      "start_seconds": 1062.225188,
+      "end_seconds": 1070.482068,
+      "duration_seconds": 8.256880000000024,
+      "video_filename": "RimOfTheCanyon_scene_5_8s_1080p.mp4",
+      "keyframe_filename": "RimOfTheCanyon_scene_5_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/RimOfTheCanyon_scene_5_8s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/RimOfTheCanyon_scene_5_thumb.jpg",
+      "transcription": "I wondered if something might have happened to me. Well, I circled the town that ho-",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, fedora & trenchcoat.",
+      "synopsis": "In a paranoid exchange from 'Rim of the Canyon' (1949), dialogue centers on \"I wondered if something might have happened to me. Well, I circled the town that ho-\" framed against interrogation / standoff, fedora & trenchcoat.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "femme fatale"
+      ],
+      "tags": [
+        "western",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "femme fatale",
+        "paranoid"
       ]
     }
   ]
