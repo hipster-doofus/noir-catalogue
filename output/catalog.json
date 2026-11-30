@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-11-29T05:04:12.270469+00:00",
-  "total_movies": 173,
-  "total_scenes": 714,
+  "updated_at": "2026-11-30T05:06:44.700383+00:00",
+  "total_movies": 176,
+  "total_scenes": 723,
   "genre": "film noir",
   "source": "Internet Archive",
   "category": "feature_films",
@@ -1741,6 +1741,36 @@
       "video_url": "https://archive.org/download/theupturnedglass1947_202002/The Upturned Glass (1947, UK) Featuring James Mason, Pamela Kellino  - Film Noir Full Movie.mp4",
       "license": "Open Archive",
       "description": "The Upturned Glass is a 1947 British film noir psychological thriller directed by Lawrence Huntington and starring James Mason, Rosamund John and Pamela Kellino. It was made at Gainsborough Pictures' Islington Studios, with sets designed by the art director Andrew Mazzei. Wikipedia: https://en.wikipedia.org/wiki/The_Upturned_Glass Suggested British Film Noirs: http://bit.ly/3aMND3W The Internet Archive is an excellent choice for entire full length Netflix & YouTube style uploads of drama, mystery, thriller & crime noir movies from the UK & USA for free. Download complete online British & American classic black & white films from the 1940s & 1950s."
+    },
+    {
+      "title": "Spellbound (1945) Director: Alfred Hitchcock Starring Ingrid Bergman, Gregory Peck - Film Noir",
+      "year": 1945,
+      "director": "Unknown Director",
+      "archive_id": "spellbound1945_202001",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/spellbound1945_202001/Spellbound (1945, USA) Director Alfred Hitchcock Starring Ingrid Bergman, Gregory Peck - Film Noir.mp4",
+      "license": "Open Archive",
+      "description": "Spellbound is a 1945 American film noir psychological mystery thriller film directed by Alfred Hitchcock. The film stars Ingrid Bergman, Gregory Peck, Michael Chekhov and Leo G. Carroll. The film broke every record in London, in both famous theaters, Pavilion and Tivoli Strand, for a single day, week, month, holiday and Sundays. Hitchcock's cameo appearance is a signature occurrence in almost all of his films. In Spellbound, he can be seen coming out of an elevator at the Empire State Hotel, carrying a violin case and smoking a cigarette, about 38:50 minutes into the film. Wikipedia: https://en.wikipedia.org/wiki/Spellbound_(1945_film) Suggested Film Noirs: http://bit.ly/2tLevkl The Internet Archive is an excellent choice for entire full length Netflix & YouTube style uploads of drama, mystery, thriller & crime noir movies from the UK & USA for free. Download complete online British & American classic black & white films from the 1940s & 1950s."
+    },
+    {
+      "title": "Gilda (1946) Rita Hayworth, Glenn Ford, George Macready",
+      "year": 1948,
+      "director": "Unknown Director",
+      "archive_id": "gilda-1946_202106",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/gilda-1946_202106/Gilda (1946) Rita Hayworth, Glenn Ford, George Macready.ia.mp4",
+      "license": "Open Archive",
+      "description": "Gilda is a 1946 American FILM NOlR directed by Charles Vidor and starring Rita Hayworth, Glenn Ford and George Macready. The film is notable for choreographer Jack Cole's staging of \"Put the Blame on Me\" and cinematographer Rudolph Mat\u00e9's photography. \u00a0 In 2013, the film was selected for preservation in the United States National Film Registry by the Library of Congress as being \"culturally, historically or aesthetically significant\". \u00a0 You can find out more about this movie from Wikipedia and read an article from FILM NOlR of the Week . A detailed article from online blog Film Noir Board may still be available. \u00a0 \u00a0"
+    },
+    {
+      "title": "Blonde Ice",
+      "year": 1948,
+      "director": "Martin Mooney",
+      "archive_id": "BlondeIce",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/BlondeIce/BlondeIce.mp4",
+      "license": "Open Archive",
+      "description": "A society reporter (Leslie Brooks) keeps herself in the headlines by marrying a series of wealthy men, all of whom die under mysterious circumstances"
     }
   ],
   "scenes": [
@@ -21920,6 +21950,276 @@
         "femme fatale",
         "fedora & trenchcoat",
         "paranoid"
+      ]
+    },
+    {
+      "scene_id": "spellbound1945_202001_scene_1",
+      "movie_id": "spellbound1945_202001",
+      "scene_number": 1,
+      "start_timecode": "00:21:53",
+      "end_timecode": "00:22:21",
+      "start_seconds": 1313.8406,
+      "end_seconds": 1341.0678,
+      "duration_seconds": 27.227199999999982,
+      "video_filename": "spellbound1945_202001_scene_1_27s_1080p.mp4",
+      "keyframe_filename": "spellbound1945_202001_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/spellbound1945_202001_scene_1_27s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/spellbound1945_202001_scene_1_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a stark silhouette framed against a bright doorway or window, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "An atmospheric 27-second sequence from 'Spellbound (1945) Director: Alfred Hitchcock Starring Ingrid Bergman, Gregory Peck - Film Noir' (1945) driven by femme fatale, interrogation / standoff and a paranoid tone.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "spellbound1945_202001_scene_2",
+      "movie_id": "spellbound1945_202001",
+      "scene_number": 2,
+      "start_timecode": "00:24:21",
+      "end_timecode": "00:24:41",
+      "start_seconds": 1461.388,
+      "end_seconds": 1481.5081,
+      "duration_seconds": 20.120100000000036,
+      "video_filename": "spellbound1945_202001_scene_2_20s_1080p.mp4",
+      "keyframe_filename": "spellbound1945_202001_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/spellbound1945_202001_scene_2_20s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/spellbound1945_202001_scene_2_thumb.jpg",
+      "transcription": "But it doesn't happen like that, in a day. It happens in a moment sometimes. I felt it this afternoon. It was like lightning striking. It strikes real.",
+      "visual_description": "Features an intimate close-up shot focusing on facial expression and shadow, accented by femme fatale, fedora & trenchcoat.",
+      "synopsis": "In a melancholic exchange from 'Spellbound (1945) Director: Alfred Hitchcock Starring Ingrid Bergman, Gregory Peck - Film Noir' (1945), dialogue centers on \"But it doesn't happen like that, in a day. It happens in a moment sometimes. I felt it this afternoon. It was like lightning striking....\" framed against femme fatale, fedora & trenchcoat.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "fedora & trenchcoat",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "spellbound1945_202001_scene_3",
+      "movie_id": "spellbound1945_202001",
+      "scene_number": 3,
+      "start_timecode": "00:27:01",
+      "end_timecode": "00:27:16",
+      "start_seconds": 1621.9484,
+      "end_seconds": 1636.1626,
+      "duration_seconds": 14.214200000000005,
+      "video_filename": "spellbound1945_202001_scene_3_14s_1080p.mp4",
+      "keyframe_filename": "spellbound1945_202001_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/spellbound1945_202001_scene_3_14s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/spellbound1945_202001_scene_3_thumb.jpg",
+      "transcription": "Fool's babbling about the ill complex. What do you know about them? He did it Told me He killed his father the lights on quick",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, femme fatale.",
+      "synopsis": "In a fatalistic exchange from 'Spellbound (1945) Director: Alfred Hitchcock Starring Ingrid Bergman, Gregory Peck - Film Noir' (1945), dialogue centers on \"Fool's babbling about the ill complex. What do you know about them? He did it Told me He killed his father the lights on quick\" framed against interrogation / standoff, femme fatale.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "femme fatale",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "gilda-1946_202106_scene_1",
+      "movie_id": "gilda-1946_202106",
+      "scene_number": 1,
+      "start_timecode": "00:27:00",
+      "end_timecode": "00:27:12",
+      "start_seconds": 1620.75,
+      "end_seconds": 1632.5,
+      "duration_seconds": 11.75,
+      "video_filename": "gilda-1946_202106_scene_1_11s_1080p.mp4",
+      "keyframe_filename": "gilda-1946_202106_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/gilda-1946_202106_scene_1_11s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/gilda-1946_202106_scene_1_thumb.jpg",
+      "transcription": "Well, you haven't much faith in the stability of women, then, have you, Johnny? That's right. One wonders who the woman was who brought our Johnny to this pretty pass. Doesn't one gilder?",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a melancholic exchange from 'Gilda (1946) Rita Hayworth, Glenn Ford, George Macready' (1948), dialogue centers on \"Well, you haven't much faith in the stability of women, then, have you, Johnny? That's right. One wonders who the woman was who brought...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "nightclub / jazz bar"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "nightclub / jazz bar",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "gilda-1946_202106_scene_2",
+      "movie_id": "gilda-1946_202106",
+      "scene_number": 2,
+      "start_timecode": "00:30:46",
+      "end_timecode": "00:31:15",
+      "start_seconds": 1846.5,
+      "end_seconds": 1875.375,
+      "duration_seconds": 28.875,
+      "video_filename": "gilda-1946_202106_scene_2_28s_1080p.mp4",
+      "keyframe_filename": "gilda-1946_202106_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/gilda-1946_202106_scene_2_28s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/gilda-1946_202106_scene_2_thumb.jpg",
+      "transcription": "This is your heart. That's dirt and music, people. This is your cat of a truth. Quite all right. Who are the two crowds I've seen them before? Messenger boys. Who's? I just wanted to know if you're in trouble. Apparently I'm in serious trouble. My wife seems to be missing. She's dancing.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a melancholic exchange from 'Gilda (1946) Rita Hayworth, Glenn Ford, George Macready' (1948), dialogue centers on \"This is your heart. That's dirt and music, people. This is your cat of a truth. Quite all right. Who are the two crowds I've seen them...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "cigarette smoke"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "cigarette smoke",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "gilda-1946_202106_scene_3",
+      "movie_id": "gilda-1946_202106",
+      "scene_number": 3,
+      "start_timecode": "00:33:45",
+      "end_timecode": "00:33:57",
+      "start_seconds": 2025.375,
+      "end_seconds": 2037.5,
+      "duration_seconds": 12.125,
+      "video_filename": "gilda-1946_202106_scene_3_12s_1080p.mp4",
+      "keyframe_filename": "gilda-1946_202106_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/gilda-1946_202106_scene_3_12s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/gilda-1946_202106_scene_3_thumb.jpg",
+      "transcription": "You're still dressed yes anything wrong everything's wonderful, but I told you zippers throw me help. Thank you",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'Gilda (1946) Rita Hayworth, Glenn Ford, George Macready' (1948), dialogue centers on \"You're still dressed yes anything wrong everything's wonderful, but I told you zippers throw me help. Thank you\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "BlondeIce_scene_1",
+      "movie_id": "BlondeIce",
+      "scene_number": 1,
+      "start_timecode": "00:16:26",
+      "end_timecode": "00:16:35",
+      "start_seconds": 986.273561,
+      "end_seconds": 995.9065889999999,
+      "duration_seconds": 9.633027999999996,
+      "video_filename": "BlondeIce_scene_1_9s_1080p.mp4",
+      "keyframe_filename": "BlondeIce_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/BlondeIce_scene_1_9s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/BlondeIce_scene_1_thumb.jpg",
+      "transcription": "of course not, but I'll see you again. Look, I want you to arrange a plane ticket for me. Reservations are so hard to get at this end, it'll be easy for you.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, telephone / late-night call.",
+      "synopsis": "In a fatalistic exchange from 'Blonde Ice' (1948), dialogue centers on \"of course not, but I'll see you again. Look, I want you to arrange a plane ticket for me. Reservations are so hard to get at this end,...\" framed against femme fatale, telephone / late-night call.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "telephone / late-night call",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "telephone / late-night call",
+        "interrogation / standoff",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "BlondeIce_scene_2",
+      "movie_id": "BlondeIce",
+      "scene_number": 2,
+      "start_timecode": "00:20:06",
+      "end_timecode": "00:20:21",
+      "start_seconds": 1206.206839,
+      "end_seconds": 1221.469558,
+      "duration_seconds": 15.262719000000004,
+      "video_filename": "BlondeIce_scene_2_15s_1080p.mp4",
+      "keyframe_filename": "BlondeIce_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/BlondeIce_scene_2_15s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/BlondeIce_scene_2_thumb.jpg",
+      "transcription": "as long as you like where. Thank you, Mimi. You're very kind. It's just too incredible. If you'd had any earthly reason, we were so happy. So very happy. And now there's...",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'Blonde Ice' (1948), dialogue centers on \"as long as you like where. Thank you, Mimi. You're very kind. It's just too incredible. If you'd had any earthly reason, we were so...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "nightclub / jazz bar"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "nightclub / jazz bar",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "BlondeIce_scene_3",
+      "movie_id": "BlondeIce",
+      "scene_number": 3,
+      "start_timecode": "00:30:50",
+      "end_timecode": "00:31:03",
+      "start_seconds": 1850.7439530000001,
+      "end_seconds": 1863.546288,
+      "duration_seconds": 12.802334999999971,
+      "video_filename": "BlondeIce_scene_3_12s_1080p.mp4",
+      "keyframe_filename": "BlondeIce_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/BlondeIce_scene_3_12s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/BlondeIce_scene_3_thumb.jpg",
+      "transcription": "Two martinis, please. Chicken salad? Fine. Chicken salad for two. I'm coffee. Let's do no good lawyer.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'Blonde Ice' (1948), dialogue centers on \"Two martinis, please. Chicken salad? Fine. Chicken salad for two. I'm coffee. Let's do no good lawyer.\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "fatalistic"
       ]
     }
   ]
