@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-30T15:02:50.953749+00:00",
-  "total_movies": 186,
-  "total_scenes": 773,
-  "genre": "western",
-  "source": "Internet Archive",
+  "updated_at": "2026-11-30T17:42:45.182167+00:00",
+  "total_movies": 187,
+  "total_scenes": 778,
+  "genre": "sci-fi",
+  "source": "Any / Blended",
   "category": "feature_films",
   "movies": [
     {
@@ -1871,6 +1871,16 @@
       "video_url": "https://archive.org/download/RimOfTheCanyon/RimOfTheCanyon.mp4",
       "license": "Open Archive",
       "description": "Gene Autry plays a double role, incorporating flashbacks as his sheriff father Steve who, 20 years prior, had arrested a trio of stagecoach bandits that are now prison escapees and have returned to their former hunting grounds, in the area where Gene owns a spread, to regain their secreted loot."
+    },
+    {
+      "title": "Warning from Space",
+      "year": 1956,
+      "director": "Masaichi Nagata",
+      "archive_id": "warning_from_space_1956",
+      "source_provider": "Any / Blended",
+      "video_url": "https://archive.org/download/warning_from_space_1956/warning_from_space.mp4",
+      "license": "Open Archive",
+      "description": "Taken from IMDB : UFO's are seen around Tokyo. Because they look like giant starfish the aliens cannot approach us without creating panic. Hence one of them sacrifices itself and takes the form of a popular female singer. It/she warns mankind that a meteor will crash on Earth. While the approaching meteor causes hotter and hotter weather, mankind runs and builds a last-chance anti-meteor weapon"
     }
   ],
   "scenes": [
@@ -23819,6 +23829,156 @@
         "interrogation / standoff",
         "fedora & trenchcoat",
         "femme fatale",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "warning_from_space_1956_scene_1",
+      "movie_id": "warning_from_space_1956",
+      "scene_number": 1,
+      "start_timecode": "00:11:42",
+      "end_timecode": "00:12:28",
+      "start_seconds": 702.0,
+      "end_seconds": 748.246246,
+      "duration_seconds": 46.246246,
+      "video_filename": "warning_from_space_1956_scene_1_46s_1080p.mp4",
+      "keyframe_filename": "warning_from_space_1956_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/warning_from_space_1956_scene_1_46s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/warning_from_space_1956_scene_1_thumb.jpg",
+      "transcription": "Whatever it is, it wasn't a meteor, I'm sure of that. I must have more data before I can formulate a theory. Dr. Kimura, if I have been a flying saucer? Well, it might have been a saucer. I can't see it, isn't it? I'll get back at once.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by telephone / late-night call, fedora & trenchcoat.",
+      "synopsis": "In a paranoid exchange from 'Warning from Space' (1956), dialogue centers on \"Whatever it is, it wasn't a meteor, I'm sure of that. I must have more data before I can formulate a theory. Dr. Kimura, if I have been...\" framed against telephone / late-night call, fedora & trenchcoat.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "telephone / late-night call",
+        "fedora & trenchcoat",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "sci-fi",
+        "telephone / late-night call",
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "warning_from_space_1956_scene_2",
+      "movie_id": "warning_from_space_1956",
+      "scene_number": 2,
+      "start_timecode": "00:15:39",
+      "end_timecode": "00:16:33",
+      "start_seconds": 939.837838,
+      "end_seconds": 993.091091,
+      "duration_seconds": 53.253253,
+      "video_filename": "warning_from_space_1956_scene_2_53s_1080p.mp4",
+      "keyframe_filename": "warning_from_space_1956_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/warning_from_space_1956_scene_2_53s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/warning_from_space_1956_scene_2_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a wide atmospheric establishing shot showing deep architectural shadows, accented by nightclub / jazz bar, fedora & trenchcoat.",
+      "synopsis": "An atmospheric 53-second sequence from 'Warning from Space' (1956) driven by nightclub / jazz bar, fedora & trenchcoat and a melancholic tone.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "nightclub / jazz bar",
+        "fedora & trenchcoat",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "sci-fi",
+        "nightclub / jazz bar",
+        "fedora & trenchcoat",
+        "dutch angle framing",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "warning_from_space_1956_scene_3",
+      "movie_id": "warning_from_space_1956",
+      "scene_number": 3,
+      "start_timecode": "00:20:03",
+      "end_timecode": "00:20:12",
+      "start_seconds": 1203.901902,
+      "end_seconds": 1212.21021,
+      "duration_seconds": 8.308308000000011,
+      "video_filename": "warning_from_space_1956_scene_3_8s_1080p.mp4",
+      "keyframe_filename": "warning_from_space_1956_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/warning_from_space_1956_scene_3_8s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/warning_from_space_1956_scene_3_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by telephone / late-night call, fedora & trenchcoat.",
+      "synopsis": "An atmospheric 8-second sequence from 'Warning from Space' (1956) driven by telephone / late-night call, fedora & trenchcoat and a paranoid tone.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "telephone / late-night call",
+        "fedora & trenchcoat",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "sci-fi",
+        "telephone / late-night call",
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "warning_from_space_1956_scene_4",
+      "movie_id": "warning_from_space_1956",
+      "scene_number": 4,
+      "start_timecode": "00:21:44",
+      "end_timecode": "00:21:59",
+      "start_seconds": 1304.4024020000002,
+      "end_seconds": 1319.217217,
+      "duration_seconds": 14.814814999999953,
+      "video_filename": "warning_from_space_1956_scene_4_14s_1080p.mp4",
+      "keyframe_filename": "warning_from_space_1956_scene_4_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/warning_from_space_1956_scene_4_14s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/warning_from_space_1956_scene_4_thumb.jpg",
+      "transcription": "Would you like a nice drink, Ted? Sure, thanks.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, interrogation / standoff.",
+      "synopsis": "In a paranoid exchange from 'Warning from Space' (1956), dialogue centers on \"Would you like a nice drink, Ted? Sure, thanks.\" framed against fedora & trenchcoat, interrogation / standoff.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "sci-fi",
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "warning_from_space_1956_scene_5",
+      "movie_id": "warning_from_space_1956",
+      "scene_number": 5,
+      "start_timecode": "00:25:25",
+      "end_timecode": "00:25:50",
+      "start_seconds": 1525.323323,
+      "end_seconds": 1550.648649,
+      "duration_seconds": 25.325326000000018,
+      "video_filename": "warning_from_space_1956_scene_5_25s_1080p.mp4",
+      "keyframe_filename": "warning_from_space_1956_scene_5_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/warning_from_space_1956_scene_5_25s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/warning_from_space_1956_scene_5_thumb.jpg",
+      "transcription": "Another mysterious monster similar in appearance to those reported issue for her and other locations in the Tokyo area is for shot Tomorrow's performance has been canceled. Who need that kind of news frightening everyone have to death now too much talk of monsters",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, interrogation / standoff.",
+      "synopsis": "In a paranoid exchange from 'Warning from Space' (1956), dialogue centers on \"Another mysterious monster similar in appearance to those reported issue for her and other locations in the Tokyo area is for shot...\" framed against fedora & trenchcoat, interrogation / standoff.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "sci-fi",
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "telephone / late-night call",
         "paranoid"
       ]
     }
