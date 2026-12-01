@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-30T17:42:45.182167+00:00",
-  "total_movies": 187,
-  "total_scenes": 778,
-  "genre": "sci-fi",
-  "source": "Any / Blended",
+  "updated_at": "2026-12-01T06:06:54.997717+00:00",
+  "total_movies": 190,
+  "total_scenes": 787,
+  "genre": "film noir",
+  "source": "Internet Archive",
   "category": "feature_films",
   "movies": [
     {
@@ -1881,6 +1881,36 @@
       "video_url": "https://archive.org/download/warning_from_space_1956/warning_from_space.mp4",
       "license": "Open Archive",
       "description": "Taken from IMDB : UFO's are seen around Tokyo. Because they look like giant starfish the aliens cannot approach us without creating panic. Hence one of them sacrifices itself and takes the form of a popular female singer. It/she warns mankind that a meteor will crash on Earth. While the approaching meteor causes hotter and hotter weather, mankind runs and builds a last-chance anti-meteor weapon"
+    },
+    {
+      "title": "Laura (1944) Dir: Otto Preminger, Starring Gene Tierney, Dana Andrews, Clifton Webb, Vincent Price, Judith Anderson.",
+      "year": 1944,
+      "director": "Unknown Director",
+      "archive_id": "laura_202003",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/laura_202003/Laura.mp4",
+      "license": "Open Archive",
+      "description": "Laura is a 1944 American film noir produced and directed by Otto Preminger. It stars Gene Tierney, Dana Andrews and Clifton Webb along with Vincent Price and Judith Anderson. The screenplay by Jay Dratler, Samuel Hoffenstein and Betty Reinhardt is based on the 1943 novel Laura by Vera Caspary. In 1999, Laura was selected for preservation in the United States National Film Registry by the Library of Congress as being \"culturally, historically, or aesthetically significant\". The American Film Institute named it one of the 10 best mystery films of all time. Find out more about the movie here ."
+    },
+    {
+      "title": "The Amazing Mr. X",
+      "year": 1948,
+      "director": "Ben Stoloff",
+      "archive_id": "TheAmazingMr.X1948Avi",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/TheAmazingMr.X1948Avi/The_Amazing_Mr_X.mp4",
+      "license": "Open Archive",
+      "description": "1948 B thriller shot by renowned cinematographer John Alton , who was also involved with the following films already available on the archive: T-Men (1947), He walked by night (1948), Hollow triumph (aka The scar) (1948), The crooked way (1949), Reign of Terror (1949) and The big combo (1955). IMDB page: http://www.imdb.com/title/tt0040829/ Two years after the accidental death of her husband, Christine Faber (Lynn Bari) is trying to put her life back together and move forward. However, strange events lead her to believe that her husband is attempting to communicate with her, so she proceeds to consult the psychic Alexis (Turhan Bey). This worries her sister and her fiance, who suspect Alexis of being a crook and decide to prove so. This version (fetched from www.publicdomaintorrents.com) is brighter than the two versions already available on the archive, and does better justice to Alton's work. However, about a dozen seconds of the title scene are missing, so the nice piece of music that opens the film is truncated."
+    },
+    {
+      "title": "Please Murder Me",
+      "year": 1956,
+      "director": "Jack J. Gross",
+      "archive_id": "please_murder_me_ipod",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/please_murder_me_ipod/please_murder_me.mp4",
+      "license": "Open Archive",
+      "description": "A lawyer wins an a acquittal for his client, a woman accused of murder. After the verdict, he finds out that she indeed did commit the murder and manipulated him to win her acquittal."
     }
   ],
   "scenes": [
@@ -23977,6 +24007,276 @@
       "tags": [
         "sci-fi",
         "fedora & trenchcoat",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "laura_202003_scene_1",
+      "movie_id": "laura_202003",
+      "scene_number": 1,
+      "start_timecode": "00:09:35",
+      "end_timecode": "00:11:30",
+      "start_seconds": 575.0,
+      "end_seconds": 690.6155,
+      "duration_seconds": 115.6155,
+      "video_filename": "laura_202003_scene_1_115s_1080p.mp4",
+      "keyframe_filename": "laura_202003_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/laura_202003_scene_1_115s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/laura_202003_scene_1_thumb.jpg",
+      "transcription": "Oh, how do you do, Lieutenant? I didn't know you were here, Mr. Carpenter. Well, as a matter of fact, I was just lying down here. My hotel room was so hot, and then all the people and reporters in telephone, you know how it is, Lieutenant. I've hardly slept a wink since it happened. Is that a sign of guilt or innocence, McPherson? I met you disposal, Lieutenant. I'm as eager to find the murder as you are. But what possible motive could I have for killing Laura? Miss Hunt and I were going to be married this week, you know. No, he doesn't know. And neither do I. Oh, you or anyone else alive? What do you mean by that? Laura had not definitely made up her mind to marry him. She told me so herself last Friday, when she called up to cancel our dinner engagement. As a matter of fact, she was going to the country to think it over. She was extremely kind, but I was always sure she would have never thrown her life away on a male beauty in distress. I suppose you've heard losers whine before, especially in your profession, eh? Would you like a bite of lunch, Lieutenant? Now that's very thoughtful. The perfect host. Well, though, you'd almost think of his own home. Shelby knows how distracted I am. Would you, Lieutenant? Thank you, Mr. Tuttle, but I've got to be yours. But, Lieutenant, I... Well, I'd rather thought you'd want to ask me some questions. Oh, yes. What did they play at the concert Friday night? Oh, Brahms first and Beethoven's mat. Uh-huh. Have you got a key to Miss Hunt's house up in the country? No, but I think there's one up in her apartment. Okay, I'm gonna have a look. Perhaps I could help you? All right, come along. I'll be seeing you, Mrs. Tuttle.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'Laura (1944) Dir: Otto Preminger, Starring Gene Tierney, Dana Andrews, Clifton Webb, Vincent Price, Judith Anderson.' (1944), dialogue centers on \"Oh, how do you do, Lieutenant? I didn't know you were here, Mr. Carpenter. Well, as a matter of fact, I was just lying down here. My...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "dutch angle framing",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "laura_202003_scene_2",
+      "movie_id": "laura_202003",
+      "scene_number": 2,
+      "start_timecode": "00:11:30",
+      "end_timecode": "00:12:05",
+      "start_seconds": 690.6155,
+      "end_seconds": 725.5504,
+      "duration_seconds": 34.9349,
+      "video_filename": "laura_202003_scene_2_34s_1080p.mp4",
+      "keyframe_filename": "laura_202003_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/laura_202003_scene_2_34s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/laura_202003_scene_2_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a wide atmospheric establishing shot showing deep architectural shadows, accented by fedora & trenchcoat, femme fatale.",
+      "synopsis": "An atmospheric 35-second sequence from 'Laura (1944) Dir: Otto Preminger, Starring Gene Tierney, Dana Andrews, Clifton Webb, Vincent Price, Judith Anderson.' (1944) driven by fedora & trenchcoat, femme fatale and a fatalistic tone.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "femme fatale",
+        "low-key chiaroscuro"
+      ],
+      "tags": [
+        "film noir",
+        "fedora & trenchcoat",
+        "femme fatale",
+        "low-key chiaroscuro",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "laura_202003_scene_3",
+      "movie_id": "laura_202003",
+      "scene_number": 3,
+      "start_timecode": "00:12:05",
+      "end_timecode": "00:12:29",
+      "start_seconds": 725.5504,
+      "end_seconds": 749.3742,
+      "duration_seconds": 23.823800000000006,
+      "video_filename": "laura_202003_scene_3_23s_1080p.mp4",
+      "keyframe_filename": "laura_202003_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/laura_202003_scene_3_23s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/laura_202003_scene_3_thumb.jpg",
+      "transcription": "Did you step from backward I was there I thought you hadn't been up here before I saw the police thought I just had better try and find that key",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, femme fatale.",
+      "synopsis": "In a paranoid exchange from 'Laura (1944) Dir: Otto Preminger, Starring Gene Tierney, Dana Andrews, Clifton Webb, Vincent Price, Judith Anderson.' (1944), dialogue centers on \"Did you step from backward I was there I thought you hadn't been up here before I saw the police thought I just had better try and find...\" framed against fedora & trenchcoat, femme fatale.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "femme fatale",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "fedora & trenchcoat",
+        "femme fatale",
+        "interrogation / standoff",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "TheAmazingMr.X1948Avi_scene_1",
+      "movie_id": "TheAmazingMr.X1948Avi",
+      "scene_number": 1,
+      "start_timecode": "00:19:56",
+      "end_timecode": "00:20:18",
+      "start_seconds": 1196.410342,
+      "end_seconds": 1218.428691,
+      "duration_seconds": 22.018349,
+      "video_filename": "TheAmazingMr.X1948Avi_scene_1_22s_1080p.mp4",
+      "keyframe_filename": "TheAmazingMr.X1948Avi_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/TheAmazingMr.X1948Avi_scene_1_22s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/TheAmazingMr.X1948Avi_scene_1_thumb.jpg",
+      "transcription": "Ha!",
+      "visual_description": "Features a wide atmospheric establishing shot showing deep architectural shadows, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'The Amazing Mr. X' (1948), dialogue centers on \"Ha!\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "TheAmazingMr.X1948Avi_scene_2",
+      "movie_id": "TheAmazingMr.X1948Avi",
+      "scene_number": 2,
+      "start_timecode": "00:27:57",
+      "end_timecode": "00:28:11",
+      "start_seconds": 1677.060884,
+      "end_seconds": 1691.823186,
+      "duration_seconds": 14.762301999999977,
+      "video_filename": "TheAmazingMr.X1948Avi_scene_2_14s_1080p.mp4",
+      "keyframe_filename": "TheAmazingMr.X1948Avi_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/TheAmazingMr.X1948Avi_scene_2_14s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/TheAmazingMr.X1948Avi_scene_2_thumb.jpg",
+      "transcription": "You'd be amazed the people I do Okay But there's a millionaire right in this town wouldn't buy a bag of popcorn without consulting his meeting What's this one's name Alexis",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'The Amazing Mr. X' (1948), dialogue centers on \"You'd be amazed the people I do Okay But there's a millionaire right in this town wouldn't buy a bag of popcorn without consulting his...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "nightclub / jazz bar"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "nightclub / jazz bar",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "TheAmazingMr.X1948Avi_scene_3",
+      "movie_id": "TheAmazingMr.X1948Avi",
+      "scene_number": 3,
+      "start_timecode": "00:28:34",
+      "end_timecode": "00:28:43",
+      "start_seconds": 1714.467056,
+      "end_seconds": 1723.974979,
+      "duration_seconds": 9.507923000000005,
+      "video_filename": "TheAmazingMr.X1948Avi_scene_3_9s_1080p.mp4",
+      "keyframe_filename": "TheAmazingMr.X1948Avi_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/TheAmazingMr.X1948Avi_scene_3_9s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/TheAmazingMr.X1948Avi_scene_3_thumb.jpg",
+      "transcription": "That's right.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, telephone / late-night call.",
+      "synopsis": "In a melancholic exchange from 'The Amazing Mr. X' (1948), dialogue centers on \"That's right.\" framed against interrogation / standoff, telephone / late-night call.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "cigarette smoke"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "cigarette smoke",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "please_murder_me_ipod_scene_1",
+      "movie_id": "please_murder_me_ipod",
+      "scene_number": 1,
+      "start_timecode": "00:13:30",
+      "end_timecode": "00:14:04",
+      "start_seconds": 810.192192,
+      "end_seconds": 844.426426,
+      "duration_seconds": 34.23423399999999,
+      "video_filename": "please_murder_me_ipod_scene_1_34s_1080p.mp4",
+      "keyframe_filename": "please_murder_me_ipod_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/please_murder_me_ipod_scene_1_34s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/please_murder_me_ipod_scene_1_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, telephone / late-night call.",
+      "synopsis": "An atmospheric 34-second sequence from 'Please Murder Me' (1956) driven by interrogation / standoff, telephone / late-night call and a paranoid tone.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "femme fatale"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "femme fatale",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "please_murder_me_ipod_scene_2",
+      "movie_id": "please_murder_me_ipod",
+      "scene_number": 2,
+      "start_timecode": "00:22:33",
+      "end_timecode": "00:22:43",
+      "start_seconds": 1353.735736,
+      "end_seconds": 1363.8458460000002,
+      "duration_seconds": 10.110110000000077,
+      "video_filename": "please_murder_me_ipod_scene_2_10s_1080p.mp4",
+      "keyframe_filename": "please_murder_me_ipod_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/please_murder_me_ipod_scene_2_10s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/please_murder_me_ipod_scene_2_thumb.jpg",
+      "transcription": "dresser, you know, perfume and delight. And had he knocked her against the dresser, well surely some of these bottles would have been overturned.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, femme fatale.",
+      "synopsis": "In a paranoid exchange from 'Please Murder Me' (1956), dialogue centers on \"dresser, you know, perfume and delight. And had he knocked her against the dresser, well surely some of these bottles would have been...\" framed against interrogation / standoff, femme fatale.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "femme fatale",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "please_murder_me_ipod_scene_3",
+      "movie_id": "please_murder_me_ipod",
+      "scene_number": 3,
+      "start_timecode": "00:22:43",
+      "end_timecode": "00:22:53",
+      "start_seconds": 1363.8458460000002,
+      "end_seconds": 1373.3553550000001,
+      "duration_seconds": 9.50950899999998,
+      "video_filename": "please_murder_me_ipod_scene_3_9s_1080p.mp4",
+      "keyframe_filename": "please_murder_me_ipod_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/please_murder_me_ipod_scene_3_9s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/please_murder_me_ipod_scene_3_thumb.jpg",
+      "transcription": "Then a graduate is one of the photographs you ordered taken.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a paranoid exchange from 'Please Murder Me' (1956), dialogue centers on \"Then a graduate is one of the photographs you ordered taken.\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
         "interrogation / standoff",
         "telephone / late-night call",
         "paranoid"
