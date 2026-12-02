@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-01T06:06:54.997717+00:00",
-  "total_movies": 190,
-  "total_scenes": 787,
+  "updated_at": "2026-12-02T06:04:10.263418+00:00",
+  "total_movies": 193,
+  "total_scenes": 796,
   "genre": "film noir",
   "source": "Internet Archive",
   "category": "feature_films",
@@ -1911,6 +1911,36 @@
       "video_url": "https://archive.org/download/please_murder_me_ipod/please_murder_me.mp4",
       "license": "Open Archive",
       "description": "A lawyer wins an a acquittal for his client, a woman accused of murder. After the verdict, he finds out that she indeed did commit the murder and manipulated him to win her acquittal."
+    },
+    {
+      "title": "St. Benny the Dip",
+      "year": 1951,
+      "director": "Edward J. and Harry Lee Danziger",
+      "archive_id": "St.BennyTheDip",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/St.BennyTheDip/St.BennyTheDip.mp4",
+      "license": "Open Archive",
+      "description": "St. Benny the Dip is blessed with a marvelous cast. Dick Haymes, Lionel Stander, and Cosmo Topper himself, Roland Young, play a trio of small time hoodlums who disguise themselves as priests to escape a police dragnet. Finding themselves in an abandoned Bowery mission, the threesome take their masquerade to extremes, holding services and feeding the poor. This marvelous tale of redemption also stars a luminous Nina Foch as love interest and Freddie Bartholomew in his final screen appearance. This is perhaps the first and so far only noir-comedy ever made, with some very fine black and white location photography by Don Malkames,"
+    },
+    {
+      "title": "Shadow of a Doubt (1943) Dir:Alfred Hitchcock, Starring Teresa Wright, Joseph Cotten",
+      "year": 1943,
+      "director": "Unknown Director",
+      "archive_id": "shadowofadoubt1943_202003",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/shadowofadoubt1943_202003/Shadow of a Doubt (1943, USA) Directed by Alfred Hitchcock, Featuring Teresa Wright, Joseph Cotten.mp4",
+      "license": "Open Archive",
+      "description": "Shadow of a Doubt is a 1943 American psychological thriller film noir directed by Alfred Hitchcock, and starring Teresa Wright and Joseph Cotten. Written by Thornton Wilder, Sally Benson, and Alma Reville, the film was nominated for an Academy Award for Best Story for Gordon McDonell. In 1991, the film was selected for preservation in the United States National Film Registry by the Library of Congress, being deemed \"culturally, historically, or aesthetically significant\". The film was also Alfred Hitchcock's favorite of all of his films. \u00a0 Find out more about the movie here ."
+    },
+    {
+      "title": "The Big Combo",
+      "year": 1950,
+      "director": "Boo",
+      "archive_id": "TheBigComboCornellWilde1955BOO",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/TheBigComboCornellWilde1955BOO/TheBigComboCornellWilde1955BOO.mp4",
+      "license": "Open Archive",
+      "description": "http://www.imdb.com/title/tt0047878/ Police captain Peterson (Robert Middleton) storms into the office of police Lt. Leonard Diamond (Cornel Wilde) critical of Diamond's spending exorbitant amounts of the city budget and his own personal money in an attempt to arrest a crime boss Mr. Brown (Richard Conte). Peterson says it is a waste of time trying to find something incriminating to bring Mr. Brown to justice because his crime combo does business without accounting books, and furthermore Peterson says Diamond's actual motivation is Diamond's love for Brown's girlfriend Susan Lowell (Jean Wallace). Susan is attended to at all time by Brown's thugs Mingo (Earl Holliman) and Fante (Lee Van Cleef). Seemingly drawn to Brown through his ability to inflict pain, she seems kidnapped and yet willingly waits for Brown's brutal attentions. Attempting suicide she overdoses on pills, and utters the name \"Alicia\" as Diamond attends to her in the hospital. Believing this may be Brown's wife Diamond follows up on this new lead, but Brown captures and tortures Diamond and delivers him back to his boss Peterson attempting to make diamond appear drunk. Meanwhile Joe McClure (Brian Donlevy)..... Download and find out"
     }
   ],
   "scenes": [
@@ -24280,6 +24310,276 @@
         "interrogation / standoff",
         "telephone / late-night call",
         "paranoid"
+      ]
+    },
+    {
+      "scene_id": "St.BennyTheDip_scene_1",
+      "movie_id": "St.BennyTheDip",
+      "scene_number": 1,
+      "start_timecode": "00:15:01",
+      "end_timecode": "00:15:17",
+      "start_seconds": 901.904905,
+      "end_seconds": 917.520521,
+      "duration_seconds": 15.615615999999989,
+      "video_filename": "St.BennyTheDip_scene_1_15s_1080p.mp4",
+      "keyframe_filename": "St.BennyTheDip_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/St.BennyTheDip_scene_1_15s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/St.BennyTheDip_scene_1_thumb.jpg",
+      "transcription": "Well these suits, we gotta peel them off. Aw, it couldn't be well a little longer. Now you brought me away.",
+      "visual_description": "Features a wide atmospheric establishing shot showing deep architectural shadows, accented by fedora & trenchcoat, femme fatale.",
+      "synopsis": "In a fatalistic exchange from 'St. Benny the Dip' (1951), dialogue centers on \"Well these suits, we gotta peel them off. Aw, it couldn't be well a little longer. Now you brought me away.\" framed against fedora & trenchcoat, femme fatale.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "femme fatale",
+        "nightclub / jazz bar"
+      ],
+      "tags": [
+        "film noir",
+        "fedora & trenchcoat",
+        "femme fatale",
+        "nightclub / jazz bar",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "St.BennyTheDip_scene_2",
+      "movie_id": "St.BennyTheDip",
+      "scene_number": 2,
+      "start_timecode": "00:15:54",
+      "end_timecode": "00:16:08",
+      "start_seconds": 954.557558,
+      "end_seconds": 968.0710710000001,
+      "duration_seconds": 13.513513000000046,
+      "video_filename": "St.BennyTheDip_scene_2_13s_1080p.mp4",
+      "keyframe_filename": "St.BennyTheDip_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/St.BennyTheDip_scene_2_13s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/St.BennyTheDip_scene_2_thumb.jpg",
+      "transcription": "for down, must have matted with you.",
+      "visual_description": "Features a wide atmospheric establishing shot showing deep architectural shadows, accented by fedora & trenchcoat, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'St. Benny the Dip' (1951), dialogue centers on \"for down, must have matted with you.\" framed against fedora & trenchcoat, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "femme fatale"
+      ],
+      "tags": [
+        "film noir",
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "femme fatale",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "St.BennyTheDip_scene_3",
+      "movie_id": "St.BennyTheDip",
+      "scene_number": 3,
+      "start_timecode": "00:17:21",
+      "end_timecode": "00:17:34",
+      "start_seconds": 1041.244244,
+      "end_seconds": 1054.657658,
+      "duration_seconds": 13.413414000000046,
+      "video_filename": "St.BennyTheDip_scene_3_13s_1080p.mp4",
+      "keyframe_filename": "St.BennyTheDip_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/St.BennyTheDip_scene_3_13s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/St.BennyTheDip_scene_3_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a wide atmospheric establishing shot showing deep architectural shadows, accented by fedora & trenchcoat, nightclub / jazz bar.",
+      "synopsis": "An atmospheric 13-second sequence from 'St. Benny the Dip' (1951) driven by fedora & trenchcoat, nightclub / jazz bar and a melancholic tone.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "nightclub / jazz bar",
+        "femme fatale"
+      ],
+      "tags": [
+        "film noir",
+        "fedora & trenchcoat",
+        "nightclub / jazz bar",
+        "femme fatale",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "shadowofadoubt1943_202003_scene_1",
+      "movie_id": "shadowofadoubt1943_202003",
+      "scene_number": 1,
+      "start_timecode": "00:09:56",
+      "end_timecode": "00:10:18",
+      "start_seconds": 596.255256,
+      "end_seconds": 618.027,
+      "duration_seconds": 21.771744,
+      "video_filename": "shadowofadoubt1943_202003_scene_1_21s_1080p.mp4",
+      "keyframe_filename": "shadowofadoubt1943_202003_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/shadowofadoubt1943_202003_scene_1_21s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/shadowofadoubt1943_202003_scene_1_thumb.jpg",
+      "transcription": "Where's it? It's me. What's the matter? Don't you feel well? I'm perfectly well. I've just been thinking for hours. I come to the conclusion that I give up. I simply...",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a melancholic exchange from 'Shadow of a Doubt (1943) Dir:Alfred Hitchcock, Starring Teresa Wright, Joseph Cotten' (1943), dialogue centers on \"Where's it? It's me. What's the matter? Don't you feel well? I'm perfectly well. I've just been thinking for hours. I come to the...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "shadowofadoubt1943_202003_scene_2",
+      "movie_id": "shadowofadoubt1943_202003",
+      "scene_number": 2,
+      "start_timecode": "00:20:53",
+      "end_timecode": "00:21:18",
+      "start_seconds": 1253.036378,
+      "end_seconds": 1278.3116220000002,
+      "duration_seconds": 25.275244000000043,
+      "video_filename": "shadowofadoubt1943_202003_scene_2_25s_1080p.mp4",
+      "keyframe_filename": "shadowofadoubt1943_202003_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/shadowofadoubt1943_202003_scene_2_25s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/shadowofadoubt1943_202003_scene_2_thumb.jpg",
+      "transcription": "It wasn't the biggest job in the world, but it had a nice little fireplace in the library, and the bar was paneled in bleach mahogany. You pushed a button, and what am I talking about? That's all over. Let's talk about you.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'Shadow of a Doubt (1943) Dir:Alfred Hitchcock, Starring Teresa Wright, Joseph Cotten' (1943), dialogue centers on \"It wasn't the biggest job in the world, but it had a nice little fireplace in the library, and the bar was paneled in bleach mahogany....\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "dutch angle framing",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "shadowofadoubt1943_202003_scene_3",
+      "movie_id": "shadowofadoubt1943_202003",
+      "scene_number": 3,
+      "start_timecode": "00:22:36",
+      "end_timecode": "00:23:12",
+      "start_seconds": 1356.514756,
+      "end_seconds": 1392.3005,
+      "duration_seconds": 35.78574400000002,
+      "video_filename": "shadowofadoubt1943_202003_scene_3_35s_1080p.mp4",
+      "keyframe_filename": "shadowofadoubt1943_202003_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/shadowofadoubt1943_202003_scene_3_35s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/shadowofadoubt1943_202003_scene_3_thumb.jpg",
+      "transcription": "53 years ago, aren't they, sweet? My she was pretty. Everybody was sweet and pretty, then, Charlie. The whole world. Wonderful world. Not like the world today. Not like the world now. It's great to be young, then. We're all happy now, Uncle Charlie. Look at us. Once we're all happy at the same time. Now for your present, Charlie. I don't want anything. Right now, I have enough. Before you came, I didn't think I had anything. But now I don't want another thing.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, dutch angle framing.",
+      "synopsis": "In a fatalistic exchange from 'Shadow of a Doubt (1943) Dir:Alfred Hitchcock, Starring Teresa Wright, Joseph Cotten' (1943), dialogue centers on \"53 years ago, aren't they, sweet? My she was pretty. Everybody was sweet and pretty, then, Charlie. The whole world. Wonderful world....\" framed against femme fatale, dutch angle framing.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "dutch angle framing",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "dutch angle framing",
+        "interrogation / standoff",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "TheBigComboCornellWilde1955BOO_scene_1",
+      "movie_id": "TheBigComboCornellWilde1955BOO",
+      "scene_number": 1,
+      "start_timecode": "00:25:28",
+      "end_timecode": "00:26:12",
+      "start_seconds": 1528.0,
+      "end_seconds": 1572.244244,
+      "duration_seconds": 44.244244,
+      "video_filename": "TheBigComboCornellWilde1955BOO_scene_1_44s_1080p.mp4",
+      "keyframe_filename": "TheBigComboCornellWilde1955BOO_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/TheBigComboCornellWilde1955BOO_scene_1_44s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/TheBigComboCornellWilde1955BOO_scene_1_thumb.jpg",
+      "transcription": "makes love. Who is she, Lenna? I'm stupid, Lenna. Thought everything but men. Them? I know. Give me my shoes. I'm going home. Put them on for me. When she hurts you again, baby. Don't wait six months.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a melancholic exchange from 'The Big Combo' (1950), dialogue centers on \"makes love. Who is she, Lenna? I'm stupid, Lenna. Thought everything but men. Them? I know. Give me my shoes. I'm going home. Put them...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "nightclub / jazz bar"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "nightclub / jazz bar",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "TheBigComboCornellWilde1955BOO_scene_2",
+      "movie_id": "TheBigComboCornellWilde1955BOO",
+      "scene_number": 2,
+      "start_timecode": "00:37:54",
+      "end_timecode": "00:38:39",
+      "start_seconds": 2274.546547,
+      "end_seconds": 2319.4914909999998,
+      "duration_seconds": 44.944943999999964,
+      "video_filename": "TheBigComboCornellWilde1955BOO_scene_2_44s_1080p.mp4",
+      "keyframe_filename": "TheBigComboCornellWilde1955BOO_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/TheBigComboCornellWilde1955BOO_scene_2_44s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/TheBigComboCornellWilde1955BOO_scene_2_thumb.jpg",
+      "transcription": "Not yet, just a minute. That's all I ask, just a minute. Let me turn off the stove. Could cause a fire, lots of nice old people in the building. OK? Waiting for you a long time. You look like such a nice young father. That brown sure knows how to pick him.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, fedora & trenchcoat.",
+      "synopsis": "In a paranoid exchange from 'The Big Combo' (1950), dialogue centers on \"Not yet, just a minute. That's all I ask, just a minute. Let me turn off the stove. Could cause a fire, lots of nice old people in the...\" framed against interrogation / standoff, fedora & trenchcoat.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "telephone / late-night call",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "TheBigComboCornellWilde1955BOO_scene_3",
+      "movie_id": "TheBigComboCornellWilde1955BOO",
+      "scene_number": 3,
+      "start_timecode": "00:38:39",
+      "end_timecode": "00:39:22",
+      "start_seconds": 2319.4914909999998,
+      "end_seconds": 2362.234234,
+      "duration_seconds": 42.74274300000002,
+      "video_filename": "TheBigComboCornellWilde1955BOO_scene_3_42s_1080p.mp4",
+      "keyframe_filename": "TheBigComboCornellWilde1955BOO_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/TheBigComboCornellWilde1955BOO_scene_3_42s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/TheBigComboCornellWilde1955BOO_scene_3_thumb.jpg",
+      "transcription": "I would never respect him. Can I lie down and make it easier? Come closer. One shot ought to do it. You're not going to die, Mr. Bettini. I've got no money to offer you. I've got something to offer you. Go forward with me and get it over with. Mr. Brown didn't send me. My name is Diamond, Lieutenant Diamond, 93rd Precinct. If you'll help me, I can put your nightmare away. I can't. I can't even help myself.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, femme fatale.",
+      "synopsis": "In a fatalistic exchange from 'The Big Combo' (1950), dialogue centers on \"I would never respect him. Can I lie down and make it easier? Come closer. One shot ought to do it. You're not going to die, Mr....\" framed against fedora & trenchcoat, femme fatale.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "femme fatale",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "fedora & trenchcoat",
+        "femme fatale",
+        "interrogation / standoff",
+        "fatalistic"
       ]
     }
   ]
