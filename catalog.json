@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-02T06:04:10.263418+00:00",
-  "total_movies": 193,
-  "total_scenes": 796,
+  "updated_at": "2026-12-03T06:11:54.270795+00:00",
+  "total_movies": 196,
+  "total_scenes": 805,
   "genre": "film noir",
   "source": "Internet Archive",
   "category": "feature_films",
@@ -1941,6 +1941,36 @@
       "video_url": "https://archive.org/download/TheBigComboCornellWilde1955BOO/TheBigComboCornellWilde1955BOO.mp4",
       "license": "Open Archive",
       "description": "http://www.imdb.com/title/tt0047878/ Police captain Peterson (Robert Middleton) storms into the office of police Lt. Leonard Diamond (Cornel Wilde) critical of Diamond's spending exorbitant amounts of the city budget and his own personal money in an attempt to arrest a crime boss Mr. Brown (Richard Conte). Peterson says it is a waste of time trying to find something incriminating to bring Mr. Brown to justice because his crime combo does business without accounting books, and furthermore Peterson says Diamond's actual motivation is Diamond's love for Brown's girlfriend Susan Lowell (Jean Wallace). Susan is attended to at all time by Brown's thugs Mingo (Earl Holliman) and Fante (Lee Van Cleef). Seemingly drawn to Brown through his ability to inflict pain, she seems kidnapped and yet willingly waits for Brown's brutal attentions. Attempting suicide she overdoses on pills, and utters the name \"Alicia\" as Diamond attends to her in the hospital. Believing this may be Brown's wife Diamond follows up on this new lead, but Brown captures and tortures Diamond and delivers him back to his boss Peterson attempting to make diamond appear drunk. Meanwhile Joe McClure (Brian Donlevy)..... Download and find out"
+    },
+    {
+      "title": "Shoot to Kill",
+      "year": 1947,
+      "director": "William Berke",
+      "archive_id": "Shoot_to_Kill",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/Shoot_to_Kill/ShoottoKill.mp4",
+      "license": "Open Archive",
+      "description": "A former gangster (Robert Kent) who was framed by a corrupt district attorney (Charles Trowbridge). With his wife and an investigative reporter he gathers proof of his innocence in hopes of clearing his name."
+    },
+    {
+      "title": "The Lost Weekend (1945) Billy Wilder (Dir.), Ray Milland, Jane Wyman",
+      "year": 1945,
+      "director": "Unknown Director",
+      "archive_id": "the-lost-weekend-1945",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/the-lost-weekend-1945/The Lost Weekend (1945) Billy Wilder (Dir.), Ray Milland, Jane Wyman.ia.mp4",
+      "license": "Open Archive",
+      "description": "The Lost Weekend is a 1945 American FILM NOlR drama film directed by Billy Wilder, and starring Ray Milland and Jane Wyman. It was based on Charles R. Jackson's novel of the same name about an alcoholic writer.\u00a0 \u00a0 The film was nominated for seven Academy Awards and won four: Best Picture, Best Director, Best Actor, and Best Adapted Screenplay. It also shared the Grand Prix at the first Cannes Film Festival, making it one of only three films\u2014the other two being Marty (1955) and Parasite (2019)\u2014to win both the Academy Award for Best Picture and the highest award at Cannes. \u00a0 In 2011, The Lost Weekend was added to the National Film Registry of the Library of Congress as being \"culturally, historically, or aesthetically significant.\" \u00a0 You can find out more about this movie from Wikipedia and there is also a good review from Slant magazine. A digital transcript of the original New York Times review , written by legendary film critic Bosley Crowther, may still be available.\u00a0 \u00a0"
+    },
+    {
+      "title": "The Killing (1956)",
+      "year": 1956,
+      "director": "Stanley Kubrick",
+      "archive_id": "thekilling1956",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/thekilling1956/The Killing (1956).mp4",
+      "license": "Open Archive",
+      "description": "The Killing is a 1956 film noir directed by Stanley Kubrick and produced by James B. Harris. It was written by Kubrick and Jim Thompson and based on the novel Clean Break by Lionel White. The drama stars Sterling Hayden, Coleen Gray, and Vince Edwards, and features Marie Windsor, Elisha Cook Jr., Jay C. Flippen and Timothy Carey."
     }
   ],
   "scenes": [
@@ -24580,6 +24610,276 @@
         "femme fatale",
         "interrogation / standoff",
         "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "Shoot_to_Kill_scene_1",
+      "movie_id": "Shoot_to_Kill",
+      "scene_number": 1,
+      "start_timecode": "00:27:58",
+      "end_timecode": "00:28:15",
+      "start_seconds": 1678.865866,
+      "end_seconds": 1695.282282,
+      "duration_seconds": 16.416415999999998,
+      "video_filename": "Shoot_to_Kill_scene_1_16s_1080p.mp4",
+      "keyframe_filename": "Shoot_to_Kill_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/Shoot_to_Kill_scene_1_16s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/Shoot_to_Kill_scene_1_thumb.jpg",
+      "transcription": "They'll",
+      "visual_description": "Features a wide atmospheric establishing shot showing deep architectural shadows, accented by fedora & trenchcoat, telephone / late-night call.",
+      "synopsis": "In a fatalistic exchange from 'Shoot to Kill' (1947), dialogue centers on \"They'll\" framed against fedora & trenchcoat, telephone / late-night call.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "telephone / late-night call",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "fedora & trenchcoat",
+        "telephone / late-night call",
+        "interrogation / standoff",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "Shoot_to_Kill_scene_2",
+      "movie_id": "Shoot_to_Kill",
+      "scene_number": 2,
+      "start_timecode": "00:32:13",
+      "end_timecode": "00:32:23",
+      "start_seconds": 1933.22022,
+      "end_seconds": 1943.5305309999999,
+      "duration_seconds": 10.310311000000013,
+      "video_filename": "Shoot_to_Kill_scene_2_10s_1080p.mp4",
+      "keyframe_filename": "Shoot_to_Kill_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/Shoot_to_Kill_scene_2_10s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/Shoot_to_Kill_scene_2_thumb.jpg",
+      "transcription": "What do you know? The one thing I know you're set up with Miller, Carter, and Blake, and how you keep the law away from them and smash anyone who tries to muscle in. You didn't learn all that.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a melancholic exchange from 'Shoot to Kill' (1947), dialogue centers on \"What do you know? The one thing I know you're set up with Miller, Carter, and Blake, and how you keep the law away from them and smash...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "Shoot_to_Kill_scene_3",
+      "movie_id": "Shoot_to_Kill",
+      "scene_number": 3,
+      "start_timecode": "00:37:36",
+      "end_timecode": "00:37:58",
+      "start_seconds": 2256.943944,
+      "end_seconds": 2278.9659659999998,
+      "duration_seconds": 22.022021999999993,
+      "video_filename": "Shoot_to_Kill_scene_3_22s_1080p.mp4",
+      "keyframe_filename": "Shoot_to_Kill_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/Shoot_to_Kill_scene_3_22s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/Shoot_to_Kill_scene_3_thumb.jpg",
+      "transcription": "Well, you're calling me. Where are you staying? Oh, just a second. Yes. Now, what was that? 237 Oak Street, Department 2C. All right, don't budge from there. I'll meet you right in front of your place at 11.30 tonight. The two perts",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a paranoid exchange from 'Shoot to Kill' (1947), dialogue centers on \"Well, you're calling me. Where are you staying? Oh, just a second. Yes. Now, what was that? 237 Oak Street, Department 2C. All right,...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "the-lost-weekend-1945_scene_1",
+      "movie_id": "the-lost-weekend-1945",
+      "scene_number": 1,
+      "start_timecode": "00:28:00",
+      "end_timecode": "00:28:09",
+      "start_seconds": 1680.68,
+      "end_seconds": 1689.32,
+      "duration_seconds": 8.64,
+      "video_filename": "the-lost-weekend-1945_scene_1_8s_1080p.mp4",
+      "keyframe_filename": "the-lost-weekend-1945_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/the-lost-weekend-1945_scene_1_8s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/the-lost-weekend-1945_scene_1_thumb.jpg",
+      "transcription": "That? Robert? Now, glory, wasn't it rather rude to send that nice man all along the grants to him?",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, fedora & trenchcoat.",
+      "synopsis": "In a paranoid exchange from 'The Lost Weekend (1945) Billy Wilder (Dir.), Ray Milland, Jane Wyman' (1945), dialogue centers on \"That? Robert? Now, glory, wasn't it rather rude to send that nice man all along the grants to him?\" framed against femme fatale, fedora & trenchcoat.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "femme fatale",
+        "fedora & trenchcoat",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "the-lost-weekend-1945_scene_2",
+      "movie_id": "the-lost-weekend-1945",
+      "scene_number": 2,
+      "start_timecode": "00:28:09",
+      "end_timecode": "00:28:20",
+      "start_seconds": 1689.32,
+      "end_seconds": 1700.36,
+      "duration_seconds": 11.04,
+      "video_filename": "the-lost-weekend-1945_scene_2_11s_1080p.mp4",
+      "keyframe_filename": "the-lost-weekend-1945_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/the-lost-weekend-1945_scene_2_11s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/the-lost-weekend-1945_scene_2_thumb.jpg",
+      "transcription": "When I've got a chance to grow up with you, don't be a dick. Those are engagement definite. You meant it, didn't you? Oh, surely, surely. I've got to get a facial or finger wave that works right now.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, fedora & trenchcoat.",
+      "synopsis": "In a paranoid exchange from 'The Lost Weekend (1945) Billy Wilder (Dir.), Ray Milland, Jane Wyman' (1945), dialogue centers on \"When I've got a chance to grow up with you, don't be a dick. Those are engagement definite. You meant it, didn't you? Oh, surely,...\" framed against femme fatale, fedora & trenchcoat.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "femme fatale",
+        "fedora & trenchcoat",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "the-lost-weekend-1945_scene_3",
+      "movie_id": "the-lost-weekend-1945",
+      "scene_number": 3,
+      "start_timecode": "00:40:46",
+      "end_timecode": "00:41:03",
+      "start_seconds": 2446.4,
+      "end_seconds": 2463.56,
+      "duration_seconds": 17.159999999999968,
+      "video_filename": "the-lost-weekend-1945_scene_3_17s_1080p.mp4",
+      "keyframe_filename": "the-lost-weekend-1945_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/the-lost-weekend-1945_scene_3_17s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/the-lost-weekend-1945_scene_3_thumb.jpg",
+      "transcription": "I hope you realize that Helen's our only dog. You've got to know a few things about him. How has it all come out? His background, his prospect, just church affiliation. I've been at the time.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, femme fatale.",
+      "synopsis": "In a paranoid exchange from 'The Lost Weekend (1945) Billy Wilder (Dir.), Ray Milland, Jane Wyman' (1945), dialogue centers on \"I hope you realize that Helen's our only dog. You've got to know a few things about him. How has it all come out? His background, his...\" framed against fedora & trenchcoat, femme fatale.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "femme fatale",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "fedora & trenchcoat",
+        "femme fatale",
+        "telephone / late-night call",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "thekilling1956_scene_1",
+      "movie_id": "thekilling1956",
+      "scene_number": 1,
+      "start_timecode": "00:21:11",
+      "end_timecode": "00:21:47",
+      "start_seconds": 1271.382,
+      "end_seconds": 1307.9185,
+      "duration_seconds": 36.53649999999999,
+      "video_filename": "thekilling1956_scene_1_36s_1080p.mp4",
+      "keyframe_filename": "thekilling1956_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/thekilling1956_scene_1_36s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/thekilling1956_scene_1_thumb.jpg",
+      "transcription": "Now, you ever take a few thousand, I figured the loot on this deal at two million. There should be that much in the track offices. That includes profits on the power of mutual betting, the breakage money, taxes from the mutual machines, receipts from the concessions and the money from ticket sales. None of this money is allowed to accumulate at any one point around the track, except for money to make change within the mutual clerk's payoff money why it all goes into the office. And out of the entire take, only a few thousand dollars is put in the office safe to cover emergencies. The rest is out in the open, held for pickup by arm.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, femme fatale.",
+      "synopsis": "In a paranoid exchange from 'The Killing (1956)' (1956), dialogue centers on \"Now, you ever take a few thousand, I figured the loot on this deal at two million. There should be that much in the track offices. That...\" framed against interrogation / standoff, femme fatale.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "femme fatale",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "femme fatale",
+        "telephone / late-night call",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "thekilling1956_scene_2",
+      "movie_id": "thekilling1956",
+      "scene_number": 2,
+      "start_timecode": "00:22:15",
+      "end_timecode": "00:22:44",
+      "start_seconds": 1335.9465,
+      "end_seconds": 1364.725256,
+      "duration_seconds": 28.778755999999987,
+      "video_filename": "thekilling1956_scene_2_28s_1080p.mp4",
+      "keyframe_filename": "thekilling1956_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/thekilling1956_scene_2_28s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/thekilling1956_scene_2_thumb.jpg",
+      "transcription": "People are a baby going outside my door. What do you think? Any of you ever see this woman before?",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, femme fatale.",
+      "synopsis": "In a paranoid exchange from 'The Killing (1956)' (1956), dialogue centers on \"People are a baby going outside my door. What do you think? Any of you ever see this woman before?\" framed against interrogation / standoff, femme fatale.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "femme fatale",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "femme fatale",
+        "telephone / late-night call",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "thekilling1956_scene_3",
+      "movie_id": "thekilling1956",
+      "scene_number": 3,
+      "start_timecode": "00:24:16",
+      "end_timecode": "00:24:54",
+      "start_seconds": 1456.0665,
+      "end_seconds": 1494.605,
+      "duration_seconds": 38.5385,
+      "video_filename": "thekilling1956_scene_3_38s_1080p.mp4",
+      "keyframe_filename": "thekilling1956_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/thekilling1956_scene_3_38s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/thekilling1956_scene_3_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a stark silhouette framed against a bright doorway or window, accented by femme fatale, telephone / late-night call.",
+      "synopsis": "An atmospheric 39-second sequence from 'The Killing (1956)' (1956) driven by femme fatale, telephone / late-night call and a paranoid tone.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "femme fatale",
+        "telephone / late-night call",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "telephone / late-night call",
+        "fedora & trenchcoat",
+        "paranoid"
       ]
     }
   ]
