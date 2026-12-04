@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-03T06:11:54.270795+00:00",
-  "total_movies": 196,
-  "total_scenes": 805,
+  "updated_at": "2026-12-04T13:59:18.497203+00:00",
+  "total_movies": 199,
+  "total_scenes": 815,
   "genre": "film noir",
   "source": "Internet Archive",
   "category": "feature_films",
@@ -1971,6 +1971,36 @@
       "video_url": "https://archive.org/download/thekilling1956/The Killing (1956).mp4",
       "license": "Open Archive",
       "description": "The Killing is a 1956 film noir directed by Stanley Kubrick and produced by James B. Harris. It was written by Kubrick and Jim Thompson and based on the novel Clean Break by Lionel White. The drama stars Sterling Hayden, Coleen Gray, and Vince Edwards, and features Marie Windsor, Elisha Cook Jr., Jay C. Flippen and Timothy Carey."
+    },
+    {
+      "title": "Island of Lost Souls (1932)",
+      "year": 1932,
+      "director": "Erle C. Kenton,Waldemar Young,Philip Wylie",
+      "archive_id": "island.-of.-lost.-souls.-1932",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/island.-of.-lost.-souls.-1932/Island Of Lost Souls (1932)/Island.Of.Lost.Souls.1932.ia.mp4",
+      "license": "Open Archive",
+      "description": "Island of Lost Souls is a 1932 American science fiction horror film directed by Erle C.\u00a0 Kenton. It \u00a0is based on H.\u00a0 G.\u00a0 Wells' 1896 novel\u00a0The Island of Doctor Moreau and stars Charles Laughton, Richard Arlen, and Kathleen Burke. The film\u00a0 follows Edward Parker, a shipwrecked sailor who is rescued and taken to a remote island owned by the mad scientist Dr. Moreau.\u00a0 There, Parker discovers that Moreau is conducting horrific experiments to transform animals into human-like creatures, including Lota, a woman\u00a0derived from a panther, leading to a series of chilling events as Parker confronts Moreau's twisted ambitions."
+    },
+    {
+      "title": "The Fallen Idol (1948)",
+      "year": 1948,
+      "director": "Carol Reed",
+      "archive_id": "the.fallen.idol.1948",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/the.fallen.idol.1948/The Fallen Idol (1948)/mp4/the.fallen.idol.1948.ia.mp4",
+      "license": "Open Archive",
+      "description": "The Fallen Idol is a British mystery thriller film directed by Carol ReedThe film is based on Graham Greene's short story \"The Basement Room\" and features a cast that includes Ralph Richardson, Bobby Henrey, and Mich\u00e8le Morgan. The story revolves around Philippe, the young son of a diplomat living in London. He idolizes Baines, the family butler, who entertains him with tales of adventure. When Baines's wife is found murdered, Philippe becomes convinced that Baines is innocent and tries to protect him, inadvertently complicating the investigation.\u00a0"
+    },
+    {
+      "title": "The Killing (1956)",
+      "year": 1956,
+      "director": "Stanley Kubrick",
+      "archive_id": "the.-killing.-1956",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/the.-killing.-1956/The Killing/mp4/The.Killing.1956.ia.mp4",
+      "license": "Open Archive",
+      "description": "\"The Killing,\" directed by Stanley Kubrick, is a classic film noir that revolves around a meticulously planned racetrack heist. The film follows Johnny Clay, a seasoned criminal, who is planning an elaborate robbery at a horse race track. His goal is to steal $2 million from the track\u2019s betting room."
     }
   ],
   "scenes": [
@@ -24879,6 +24909,306 @@
         "femme fatale",
         "telephone / late-night call",
         "fedora & trenchcoat",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "Jigsaw720p1949_scene_1",
+      "movie_id": "Jigsaw720p1949",
+      "scene_number": 1,
+      "start_timecode": "00:22:08",
+      "end_timecode": "00:23:29",
+      "start_seconds": 1328.0,
+      "end_seconds": 1409.2812,
+      "duration_seconds": 81.2812,
+      "video_filename": "Jigsaw720p1949_scene_1_81s_1080p.mp4",
+      "keyframe_filename": "Jigsaw720p1949_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/Jigsaw720p1949_scene_1_81s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/Jigsaw720p1949_scene_1_thumb.jpg",
+      "transcription": "I've seen this one before. Just a day. I don't know who. I taught him a paper. He reminded me of my grandmother. Make better jokes, kid. You're a trouble. Who's this angel? How should I know? Where'd you get these cards? Every after in my apartment. Just on a little visit. Just on a little visit. Get off me too. Time to think of some more answers. Breaking and entering. Solve and battery. See the angel, huh? I think I'll do a little visiting myself. Yeah, I could use some help. Where can I find the angel? Get a new around here.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, telephone / late-night call.",
+      "synopsis": "In a melancholic exchange from 'Jigsaw' (1949), dialogue centers on \"I've seen this one before. Just a day. I don't know who. I taught him a paper. He reminded me of my grandmother. Make better jokes, kid....\" framed against interrogation / standoff, telephone / late-night call.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "femme fatale"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "femme fatale",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "island.-of.-lost.-souls.-1932_scene_1",
+      "movie_id": "island.-of.-lost.-souls.-1932",
+      "scene_number": 1,
+      "start_timecode": "00:31:07",
+      "end_timecode": "00:31:19",
+      "start_seconds": 1867.475375,
+      "end_seconds": 1879.487375,
+      "duration_seconds": 12.012,
+      "video_filename": "island.-of.-lost.-souls.-1932_scene_1_12s_1080p.mp4",
+      "keyframe_filename": "island.-of.-lost.-souls.-1932_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/island.-of.-lost.-souls.-1932_scene_1_12s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/island.-of.-lost.-souls.-1932_scene_1_thumb.jpg",
+      "transcription": "The newspapers at my heels and aroused England crying for my blood. I picked up Montgomery and brought him along. He was a medical student facing a prison town for a professional indiscretion.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, femme fatale.",
+      "synopsis": "In a fatalistic exchange from 'Island of Lost Souls (1932)' (1932), dialogue centers on \"The newspapers at my heels and aroused England crying for my blood. I picked up Montgomery and brought him along. He was a medical...\" framed against interrogation / standoff, femme fatale.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "femme fatale",
+        "nightclub / jazz bar"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "femme fatale",
+        "nightclub / jazz bar",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "island.-of.-lost.-souls.-1932_scene_2",
+      "movie_id": "island.-of.-lost.-souls.-1932",
+      "scene_number": 2,
+      "start_timecode": "00:32:23",
+      "end_timecode": "00:32:49",
+      "start_seconds": 1943.176,
+      "end_seconds": 1969.202,
+      "duration_seconds": 26.02600000000001,
+      "video_filename": "island.-of.-lost.-souls.-1932_scene_2_26s_1080p.mp4",
+      "keyframe_filename": "island.-of.-lost.-souls.-1932_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/island.-of.-lost.-souls.-1932_scene_2_26s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/island.-of.-lost.-souls.-1932_scene_2_thumb.jpg",
+      "transcription": "An animal. An animal? Like those in the cages outside. And those... those creatures out in the jungle. All my creations. They were made from animals? Yes. With this thing, this poor tortured creature, what does that matter? Of all things vile, Mr. Parker, spare me these youthful horrors.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, femme fatale.",
+      "synopsis": "In a fatalistic exchange from 'Island of Lost Souls (1932)' (1932), dialogue centers on \"An animal. An animal? Like those in the cages outside. And those... those creatures out in the jungle. All my creations. They were made...\" framed against interrogation / standoff, femme fatale.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "femme fatale",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "femme fatale",
+        "telephone / late-night call",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "island.-of.-lost.-souls.-1932_scene_3",
+      "movie_id": "island.-of.-lost.-souls.-1932",
+      "scene_number": 3,
+      "start_timecode": "00:43:27",
+      "end_timecode": "00:43:42",
+      "start_seconds": 2607.714875,
+      "end_seconds": 2622.980125,
+      "duration_seconds": 15.265250000000037,
+      "video_filename": "island.-of.-lost.-souls.-1932_scene_3_15s_1080p.mp4",
+      "keyframe_filename": "island.-of.-lost.-souls.-1932_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/island.-of.-lost.-souls.-1932_scene_3_15s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/island.-of.-lost.-souls.-1932_scene_3_thumb.jpg",
+      "transcription": "Then you came, though she was very much attracted to him, was the possibilities that presented themselves.",
+      "visual_description": "Features an intimate close-up shot focusing on facial expression and shadow, accented by fedora & trenchcoat, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'Island of Lost Souls (1932)' (1932), dialogue centers on \"Then you came, though she was very much attracted to him, was the possibilities that presented themselves.\" framed against fedora & trenchcoat, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "femme fatale"
+      ],
+      "tags": [
+        "film noir",
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "femme fatale",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "the.fallen.idol.1948_scene_1",
+      "movie_id": "the.fallen.idol.1948",
+      "scene_number": 1,
+      "start_timecode": "00:17:57",
+      "end_timecode": "00:18:10",
+      "start_seconds": 1077.25,
+      "end_seconds": 1090.625,
+      "duration_seconds": 13.375,
+      "video_filename": "the.fallen.idol.1948_scene_1_13s_1080p.mp4",
+      "keyframe_filename": "the.fallen.idol.1948_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/the.fallen.idol.1948_scene_1_13s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/the.fallen.idol.1948_scene_1_thumb.jpg",
+      "transcription": "It couldn't stand it forever, meeting in tee shops and cinemas, all the difficulties and lies. It's not that kind of man.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'The Fallen Idol (1948)' (1948), dialogue centers on \"It couldn't stand it forever, meeting in tee shops and cinemas, all the difficulties and lies. It's not that kind of man.\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "dutch angle framing",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "the.fallen.idol.1948_scene_2",
+      "movie_id": "the.fallen.idol.1948",
+      "scene_number": 2,
+      "start_timecode": "00:18:47",
+      "end_timecode": "00:18:56",
+      "start_seconds": 1127.5,
+      "end_seconds": 1136.5,
+      "duration_seconds": 9.0,
+      "video_filename": "the.fallen.idol.1948_scene_2_9s_1080p.mp4",
+      "keyframe_filename": "the.fallen.idol.1948_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/the.fallen.idol.1948_scene_2_9s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/the.fallen.idol.1948_scene_2_thumb.jpg",
+      "transcription": "He does make a fuss about a friend, doesn't he?",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, fedora & trenchcoat.",
+      "synopsis": "In a paranoid exchange from 'The Fallen Idol (1948)' (1948), dialogue centers on \"He does make a fuss about a friend, doesn't he?\" framed against femme fatale, fedora & trenchcoat.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "femme fatale",
+        "fedora & trenchcoat",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "the.fallen.idol.1948_scene_3",
+      "movie_id": "the.fallen.idol.1948",
+      "scene_number": 3,
+      "start_timecode": "00:26:48",
+      "end_timecode": "00:26:57",
+      "start_seconds": 1608.25,
+      "end_seconds": 1617.125,
+      "duration_seconds": 8.875,
+      "video_filename": "the.fallen.idol.1948_scene_3_8s_1080p.mp4",
+      "keyframe_filename": "the.fallen.idol.1948_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/the.fallen.idol.1948_scene_3_8s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/the.fallen.idol.1948_scene_3_thumb.jpg",
+      "transcription": "I don't talk so foolish.",
+      "visual_description": "Features a wide atmospheric establishing shot showing deep architectural shadows, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a melancholic exchange from 'The Fallen Idol (1948)' (1948), dialogue centers on \"I don't talk so foolish.\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "dutch angle framing",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "the.-killing.-1956_scene_1",
+      "movie_id": "the.-killing.-1956",
+      "scene_number": 1,
+      "start_timecode": "00:19:26",
+      "end_timecode": "00:19:39",
+      "start_seconds": 1166.422375,
+      "end_seconds": 1179.185125,
+      "duration_seconds": 12.762749999999997,
+      "video_filename": "the.-killing.-1956_scene_1_12s_1080p.mp4",
+      "keyframe_filename": "the.-killing.-1956_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/the.-killing.-1956_scene_1_12s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/the.-killing.-1956_scene_1_thumb.jpg",
+      "transcription": "Well, one of them's with a job with a rifle, and you boys can handle that, even if you were willing to. And the other one starts to fight in the bar. These other fellows, how much they're cutting in for, not that I mind. Anything you do is okay, but... These men are not going to be in on the basic scheme.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, telephone / late-night call.",
+      "synopsis": "In a paranoid exchange from 'The Killing (1956)' (1956), dialogue centers on \"Well, one of them's with a job with a rifle, and you boys can handle that, even if you were willing to. And the other one starts to...\" framed against interrogation / standoff, telephone / late-night call.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "femme fatale"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "femme fatale",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "the.-killing.-1956_scene_2",
+      "movie_id": "the.-killing.-1956",
+      "scene_number": 2,
+      "start_timecode": "00:21:43",
+      "end_timecode": "00:21:55",
+      "start_seconds": 1303.058875,
+      "end_seconds": 1315.070875,
+      "duration_seconds": 12.012,
+      "video_filename": "the.-killing.-1956_scene_2_12s_1080p.mp4",
+      "keyframe_filename": "the.-killing.-1956_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/the.-killing.-1956_scene_2_12s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/the.-killing.-1956_scene_2_thumb.jpg",
+      "transcription": "Now, once the armored car arrives, a stick-up is out of the question.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, telephone / late-night call.",
+      "synopsis": "In a fatalistic exchange from 'The Killing (1956)' (1956), dialogue centers on \"Now, once the armored car arrives, a stick-up is out of the question.\" framed against interrogation / standoff, telephone / late-night call.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "femme fatale"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "femme fatale",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "the.-killing.-1956_scene_3",
+      "movie_id": "the.-killing.-1956",
+      "scene_number": 3,
+      "start_timecode": "00:31:49",
+      "end_timecode": "00:31:58",
+      "start_seconds": 1909.2894999999999,
+      "end_seconds": 1918.1733749999999,
+      "duration_seconds": 8.883874999999989,
+      "video_filename": "the.-killing.-1956_scene_3_8s_1080p.mp4",
+      "keyframe_filename": "the.-killing.-1956_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/the.-killing.-1956_scene_3_8s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/the.-killing.-1956_scene_3_thumb.jpg",
+      "transcription": "That's too small, I don't know, maybe a disorderly conduct charge, maybe 60 days, nothing worse. And if a man has little money to split around in the right places, he can be quite comfortable for his stay.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, fedora & trenchcoat.",
+      "synopsis": "In a paranoid exchange from 'The Killing (1956)' (1956), dialogue centers on \"That's too small, I don't know, maybe a disorderly conduct charge, maybe 60 days, nothing worse. And if a man has little money to split...\" framed against interrogation / standoff, fedora & trenchcoat.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "telephone / late-night call",
         "paranoid"
       ]
     }
