@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-04T13:59:18.497203+00:00",
-  "total_movies": 199,
-  "total_scenes": 815,
+  "updated_at": "2026-12-05T12:55:50.002983+00:00",
+  "total_movies": 202,
+  "total_scenes": 824,
   "genre": "film noir",
   "source": "Internet Archive",
   "category": "feature_films",
@@ -2001,6 +2001,36 @@
       "video_url": "https://archive.org/download/the.-killing.-1956/The Killing/mp4/The.Killing.1956.ia.mp4",
       "license": "Open Archive",
       "description": "\"The Killing,\" directed by Stanley Kubrick, is a classic film noir that revolves around a meticulously planned racetrack heist. The film follows Johnny Clay, a seasoned criminal, who is planning an elaborate robbery at a horse race track. His goal is to steal $2 million from the track\u2019s betting room."
+    },
+    {
+      "title": "Call Northside 777 (1948) James Stewart, Richard Conte, Lee J. Cobb - Film Noir",
+      "year": 1948,
+      "director": "Unknown Director",
+      "archive_id": "callnorthside777_1948",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/callnorthside777_1948/Call Northside 777 (1948, USA) Featuring  James Stewart, Richard Conte - Film Noir Full Movie.mp4",
+      "license": "Open Archive",
+      "description": "Call Northside 777 is a 1948 reality-based film noir directed by Henry Hathaway and starring James Stewart, Richard Conte and Lee J. Cobb. Wikipedia: https://en.wikipedia.org/wiki/Call_Northside_777 Suggested Film Noirs: http://bit.ly/2tLevkl The Internet Archive is an excellent choice for entire full length Netflix & YouTube style uploads of drama, mystery, thriller & crime noir movies from the UK & USA for free. Download complete online British & American classic black & white films from the 1940s & 1950s."
+    },
+    {
+      "title": "1953 - The Big Heat - Los sobornados - Fritz Lang",
+      "year": 1953,
+      "director": "Unknown Director",
+      "archive_id": "1953thebigheatlossobornadosfritzlang",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/1953thebigheatlossobornadosfritzlang/1953 - The Big Heat - Los sobornados - Fritz Lang - VOSE.mp4",
+      "license": "Open Archive",
+      "description": "1953 - The Big Heat - Los sobornados - Fritz Lang"
+    },
+    {
+      "title": "1959 - Anatomy of a Murder - Anatom\u00eda de un asesinato - Otto Preminger - VOSE",
+      "year": 1959,
+      "director": "Unknown Director",
+      "archive_id": "1959-anatomy-of-a-murder-anatomia-de-un-asesinato-otto-preminger-vose",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/1959-anatomy-of-a-murder-anatomia-de-un-asesinato-otto-preminger-vose/1959 - Anatomy of a Murder - Anatom\u00eda de un asesinato - Otto Preminger - VOSE.mp4",
+      "license": "Open Archive",
+      "description": "For Academic / Educational Use Only https://derechonoir.wordpress.com/2020/10/02/anatomy-of-a-murder-1959-otto-preminger/"
     }
   ],
   "scenes": [
@@ -25210,6 +25240,276 @@
         "fedora & trenchcoat",
         "telephone / late-night call",
         "paranoid"
+      ]
+    },
+    {
+      "scene_id": "callnorthside777_1948_scene_1",
+      "movie_id": "callnorthside777_1948",
+      "scene_number": 1,
+      "start_timecode": "00:32:19",
+      "end_timecode": "00:32:32",
+      "start_seconds": 1939.84,
+      "end_seconds": 1952.92,
+      "duration_seconds": 13.080000000000041,
+      "video_filename": "callnorthside777_1948_scene_1_13s_1080p.mp4",
+      "keyframe_filename": "callnorthside777_1948_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/callnorthside777_1948_scene_1_13s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/callnorthside777_1948_scene_1_thumb.jpg",
+      "transcription": "Yes, he knows, but now everyone calls his father, Uncle Frank. We've made a point of that.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a melancholic exchange from 'Call Northside 777 (1948) James Stewart, Richard Conte, Lee J. Cobb - Film Noir' (1948), dialogue centers on \"Yes, he knows, but now everyone calls his father, Uncle Frank. We've made a point of that.\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "callnorthside777_1948_scene_2",
+      "movie_id": "callnorthside777_1948",
+      "scene_number": 2,
+      "start_timecode": "00:36:02",
+      "end_timecode": "00:36:10",
+      "start_seconds": 2162.32,
+      "end_seconds": 2170.84,
+      "duration_seconds": 8.519999999999982,
+      "video_filename": "callnorthside777_1948_scene_2_8s_1080p.mp4",
+      "keyframe_filename": "callnorthside777_1948_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/callnorthside777_1948_scene_2_8s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/callnorthside777_1948_scene_2_thumb.jpg",
+      "transcription": "Are you up nice? Will you marry me?",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, femme fatale.",
+      "synopsis": "In a paranoid exchange from 'Call Northside 777 (1948) James Stewart, Richard Conte, Lee J. Cobb - Film Noir' (1948), dialogue centers on \"Are you up nice? Will you marry me?\" framed against interrogation / standoff, femme fatale.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "femme fatale",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "callnorthside777_1948_scene_3",
+      "movie_id": "callnorthside777_1948",
+      "scene_number": 3,
+      "start_timecode": "00:39:27",
+      "end_timecode": "00:39:37",
+      "start_seconds": 2367.76,
+      "end_seconds": 2377.36,
+      "duration_seconds": 9.600000000000023,
+      "video_filename": "callnorthside777_1948_scene_3_9s_1080p.mp4",
+      "keyframe_filename": "callnorthside777_1948_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/callnorthside777_1948_scene_3_9s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/callnorthside777_1948_scene_3_thumb.jpg",
+      "transcription": "Mr. McNeil, I sent for you to tell you that I don't want you to write anymore.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, femme fatale.",
+      "synopsis": "In a melancholic exchange from 'Call Northside 777 (1948) James Stewart, Richard Conte, Lee J. Cobb - Film Noir' (1948), dialogue centers on \"Mr. McNeil, I sent for you to tell you that I don't want you to write anymore.\" framed against interrogation / standoff, femme fatale.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "femme fatale",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "femme fatale",
+        "dutch angle framing",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "1953thebigheatlossobornadosfritzlang_scene_1",
+      "movie_id": "1953thebigheatlossobornadosfritzlang",
+      "scene_number": 1,
+      "start_timecode": "00:22:47",
+      "end_timecode": "00:23:32",
+      "start_seconds": 1367.16,
+      "end_seconds": 1412.28,
+      "duration_seconds": 45.120000000000005,
+      "video_filename": "1953thebigheatlossobornadosfritzlang_scene_1_45s_1080p.mp4",
+      "keyframe_filename": "1953thebigheatlossobornadosfritzlang_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/1953thebigheatlossobornadosfritzlang_scene_1_45s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/1953thebigheatlossobornadosfritzlang_scene_1_thumb.jpg",
+      "transcription": "Bossy, where's Big Bossy? Here. Hello, Daddy. Hello. What's the older business, expecting companies? Alan, mine, you're coming to dinner. Come, Daddy. How many girls do you love? You better shower. And get some cocktails pretty soon.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from '1953 - The Big Heat - Los sobornados - Fritz Lang' (1953), dialogue centers on \"Bossy, where's Big Bossy? Here. Hello, Daddy. Hello. What's the older business, expecting companies? Alan, mine, you're coming to...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "dutch angle framing",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "1953thebigheatlossobornadosfritzlang_scene_2",
+      "movie_id": "1953thebigheatlossobornadosfritzlang",
+      "scene_number": 2,
+      "start_timecode": "00:30:44",
+      "end_timecode": "00:30:54",
+      "start_seconds": 1844.88,
+      "end_seconds": 1854.3600000000001,
+      "duration_seconds": 9.480000000000018,
+      "video_filename": "1953thebigheatlossobornadosfritzlang_scene_2_9s_1080p.mp4",
+      "keyframe_filename": "1953thebigheatlossobornadosfritzlang_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/1953thebigheatlossobornadosfritzlang_scene_2_9s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/1953thebigheatlossobornadosfritzlang_scene_2_thumb.jpg",
+      "transcription": "That Lucy Chapman killing is a county squeal. It's the sheriff's headache, not ours. I told you that once, and I'm telling you again.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, femme fatale.",
+      "synopsis": "In a fatalistic exchange from '1953 - The Big Heat - Los sobornados - Fritz Lang' (1953), dialogue centers on \"That Lucy Chapman killing is a county squeal. It's the sheriff's headache, not ours. I told you that once, and I'm telling you again.\" framed against fedora & trenchcoat, femme fatale.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "femme fatale",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "fedora & trenchcoat",
+        "femme fatale",
+        "interrogation / standoff",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "1953thebigheatlossobornadosfritzlang_scene_3",
+      "movie_id": "1953thebigheatlossobornadosfritzlang",
+      "scene_number": 3,
+      "start_timecode": "00:36:23",
+      "end_timecode": "00:36:38",
+      "start_seconds": 2183.76,
+      "end_seconds": 2198.76,
+      "duration_seconds": 15.0,
+      "video_filename": "1953thebigheatlossobornadosfritzlang_scene_3_15s_1080p.mp4",
+      "keyframe_filename": "1953thebigheatlossobornadosfritzlang_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/1953thebigheatlossobornadosfritzlang_scene_3_15s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/1953thebigheatlossobornadosfritzlang_scene_3_thumb.jpg",
+      "transcription": "If you can't words for me. Why don't we get out of my office and talk? Oh, look, Dave, you've got to ease up. Take a few days off. I'll keep you in for him. Why, you frightened excuse for a cup. Now just a minute, Benion. Why don't you trot on down to your office and wait for him to call your orders? Oh, he'll phone you just as soon as he...",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, fedora & trenchcoat.",
+      "synopsis": "In a melancholic exchange from '1953 - The Big Heat - Los sobornados - Fritz Lang' (1953), dialogue centers on \"If you can't words for me. Why don't we get out of my office and talk? Oh, look, Dave, you've got to ease up. Take a few days off. I'll...\" framed against interrogation / standoff, fedora & trenchcoat.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "femme fatale"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "femme fatale",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "1959-anatomy-of-a-murder-anatomia-de-un-asesinato-otto-preminger-vose_scene_1",
+      "movie_id": "1959-anatomy-of-a-murder-anatomia-de-un-asesinato-otto-preminger-vose",
+      "scene_number": 1,
+      "start_timecode": "00:30:15",
+      "end_timecode": "00:31:13",
+      "start_seconds": 1815.073956,
+      "end_seconds": 1873.849989,
+      "duration_seconds": 58.77603299999999,
+      "video_filename": "1959-anatomy-of-a-murder-anatomia-de-un-asesinato-otto-preminger-vose_scene_1_58s_1080p.mp4",
+      "keyframe_filename": "1959-anatomy-of-a-murder-anatomia-de-un-asesinato-otto-preminger-vose_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/1959-anatomy-of-a-murder-anatomia-de-un-asesinato-otto-preminger-vose_scene_1_58s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/1959-anatomy-of-a-murder-anatomia-de-un-asesinato-otto-preminger-vose_scene_1_thumb.jpg",
+      "transcription": "I don't mean you try anything. I just mean it's the way you look at me. Well, it'd be very difficult not to look at you. Oh, the way I dress you mean? You don't like it? Oh, I love it. I just love it. Now, we'd better keep moving along with this thing. How were you dressed that night? Oh, in a sweater like this, in a skirt. And the rest. What about that? Underneath. I had on a slip and panties and a bra. No girdle? I don't need a girdle. Do you think I need a girdle? I don't know. I don't know. How should I... Look, I'm only concerned with a few facts that might be of help to me and the defense of your husband. That's all. Well, I don't wear one. Okay. No girdle. Okay. All right. Now go on. Well, they turned off the highway into a laying in the...",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a melancholic exchange from '1959 - Anatomy of a Murder - Anatom\u00eda de un asesinato - Otto Preminger - VOSE' (1959), dialogue centers on \"I don't mean you try anything. I just mean it's the way you look at me. Well, it'd be very difficult not to look at you. Oh, the way I...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "1959-anatomy-of-a-murder-anatomia-de-un-asesinato-otto-preminger-vose_scene_2",
+      "movie_id": "1959-anatomy-of-a-murder-anatomia-de-un-asesinato-otto-preminger-vose",
+      "scene_number": 2,
+      "start_timecode": "00:32:10",
+      "end_timecode": "00:32:41",
+      "start_seconds": 1930.9049890000001,
+      "end_seconds": 1961.397989,
+      "duration_seconds": 30.492999999999995,
+      "video_filename": "1959-anatomy-of-a-murder-anatomia-de-un-asesinato-otto-preminger-vose_scene_2_30s_1080p.mp4",
+      "keyframe_filename": "1959-anatomy-of-a-murder-anatomia-de-un-asesinato-otto-preminger-vose_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/1959-anatomy-of-a-murder-anatomia-de-un-asesinato-otto-preminger-vose_scene_2_30s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/1959-anatomy-of-a-murder-anatomia-de-un-asesinato-otto-preminger-vose_scene_2_thumb.jpg",
+      "transcription": "All right, all right, now go ahead. Well, I don't know exactly what happened then. I must have fainted, but the next thing I remember, the car was moving. Barney was driving very fast, and he was breathing harder. Ugly gasping sound. We were on the main road to the trailer park, and he swung in by the gate and stopped. I opened the door to get out. Muffy jumped out first with a lighted flashlight in his mouth.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from '1959 - Anatomy of a Murder - Anatom\u00eda de un asesinato - Otto Preminger - VOSE' (1959), dialogue centers on \"All right, all right, now go ahead. Well, I don't know exactly what happened then. I must have fainted, but the next thing I remember,...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "cigarette smoke"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "cigarette smoke",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "1959-anatomy-of-a-murder-anatomia-de-un-asesinato-otto-preminger-vose_scene_3",
+      "movie_id": "1959-anatomy-of-a-murder-anatomia-de-un-asesinato-otto-preminger-vose",
+      "scene_number": 3,
+      "start_timecode": "00:41:19",
+      "end_timecode": "00:41:46",
+      "start_seconds": 2479.870967,
+      "end_seconds": 2506.125,
+      "duration_seconds": 26.25403300000005,
+      "video_filename": "1959-anatomy-of-a-murder-anatomia-de-un-asesinato-otto-preminger-vose_scene_3_26s_1080p.mp4",
+      "keyframe_filename": "1959-anatomy-of-a-murder-anatomia-de-un-asesinato-otto-preminger-vose_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/1959-anatomy-of-a-murder-anatomia-de-un-asesinato-otto-preminger-vose_scene_3_26s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/1959-anatomy-of-a-murder-anatomia-de-un-asesinato-otto-preminger-vose_scene_3_thumb.jpg",
+      "transcription": "You mean you were wearing glasses through all that? No, I had them in a case in my hand. I wear them for reading, playing pinball, things like that. I must have tried to get out of the car and dropped them. You, uh, might be understood to know that your lie detector test turned out in your favor. Of course it did. I could have told you it would. And you weren't worried about it? No. Why should I be?",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, fedora & trenchcoat.",
+      "synopsis": "In a fatalistic exchange from '1959 - Anatomy of a Murder - Anatom\u00eda de un asesinato - Otto Preminger - VOSE' (1959), dialogue centers on \"You mean you were wearing glasses through all that? No, I had them in a case in my hand. I wear them for reading, playing pinball,...\" framed against femme fatale, fedora & trenchcoat.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "fedora & trenchcoat",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "fatalistic"
       ]
     }
   ]
