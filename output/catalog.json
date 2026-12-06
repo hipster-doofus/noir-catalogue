@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-05T12:55:50.002983+00:00",
-  "total_movies": 202,
-  "total_scenes": 824,
+  "updated_at": "2026-12-06T12:54:16.441331+00:00",
+  "total_movies": 205,
+  "total_scenes": 833,
   "genre": "film noir",
   "source": "Internet Archive",
   "category": "feature_films",
@@ -2031,6 +2031,36 @@
       "video_url": "https://archive.org/download/1959-anatomy-of-a-murder-anatomia-de-un-asesinato-otto-preminger-vose/1959 - Anatomy of a Murder - Anatom\u00eda de un asesinato - Otto Preminger - VOSE.mp4",
       "license": "Open Archive",
       "description": "For Academic / Educational Use Only https://derechonoir.wordpress.com/2020/10/02/anatomy-of-a-murder-1959-otto-preminger/"
+    },
+    {
+      "title": "The File on Thelma Jordon [1950] Barbara Stanwyck, Wendell Corey",
+      "year": 1950,
+      "director": "Unknown Director",
+      "archive_id": "thefileonthelmajordon1950_202003",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/thefileonthelmajordon1950_202003/The File on Thelma Jordon (1950)  Barbara Stanwyck, Wendell Corey, Paul Kelly (1)_x264.ia.mp4",
+      "license": "Open Archive",
+      "description": "The File on Thelma Jordon is a 1950 American film noir drama directed by Robert Siodmak from a screenplay by Ketti Frings. It stars Barbara Stanwyck and Wendell Corey. \u00a0"
+    },
+    {
+      "title": "The Strange Love of Martha Ivers",
+      "year": 1946,
+      "director": "Hal Wallis Productions",
+      "archive_id": "TheStrangeLoveOfMarthaIvers",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/TheStrangeLoveOfMarthaIvers/TheStrangeLoveOfMarthaIversPresentedByMoviePowder.mp4",
+      "license": "Open Archive",
+      "description": "A ruthless, domineering woman is married to an alcoholic D.A., a childhood companion and the only living witness to her murder of her rich aunt seventeen years earlier."
+    },
+    {
+      "title": "Black Angel (1946) Broderick Crawford, Dan Duryea, Peter Lorre, June Vincent - Film Noir",
+      "year": 1946,
+      "director": "Unknown Director",
+      "archive_id": "blackangel1946_202001",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/blackangel1946_202001/Black Angel (1946, USA) Featuring Dan Duryea, June Vincent - Film Noir Full Movie.mp4",
+      "license": "Open Archive",
+      "description": "Black Angel is a 1946 American crime film noir directed by Roy William Neill starring Dan Duryea, June Vincent, Broderick Crawford and Peter Lorre. Wikipedia: https://en.wikipedia.org/wiki/Black_Angel_(1946_film) Suggested Film Noirs: http://bit.ly/2tLevkl The Internet Archive is an excellent choice for entire full length Netflix & YouTube style uploads of drama, mystery, thriller & crime noir movies from the UK & USA for free. Download complete online British & American classic black & white films from the 1940s & 1950s."
     }
   ],
   "scenes": [
@@ -25510,6 +25540,276 @@
         "fedora & trenchcoat",
         "interrogation / standoff",
         "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "thefileonthelmajordon1950_202003_scene_1",
+      "movie_id": "thefileonthelmajordon1950_202003",
+      "scene_number": 1,
+      "start_timecode": "00:18:18",
+      "end_timecode": "00:18:42",
+      "start_seconds": 1098.625,
+      "end_seconds": 1122.25,
+      "duration_seconds": 23.625,
+      "video_filename": "thefileonthelmajordon1950_202003_scene_1_23s_1080p.mp4",
+      "keyframe_filename": "thefileonthelmajordon1950_202003_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/thefileonthelmajordon1950_202003_scene_1_23s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/thefileonthelmajordon1950_202003_scene_1_thumb.jpg",
+      "transcription": "No ticket this time, not wedged in, I just waited. I did.",
+      "visual_description": "Features a wide atmospheric establishing shot showing deep architectural shadows, accented by femme fatale, fedora & trenchcoat.",
+      "synopsis": "In a paranoid exchange from 'The File on Thelma Jordon [1950] Barbara Stanwyck, Wendell Corey' (1950), dialogue centers on \"No ticket this time, not wedged in, I just waited. I did.\" framed against femme fatale, fedora & trenchcoat.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "femme fatale",
+        "fedora & trenchcoat",
+        "cigarette smoke"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "cigarette smoke",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "thefileonthelmajordon1950_202003_scene_2",
+      "movie_id": "thefileonthelmajordon1950_202003",
+      "scene_number": 2,
+      "start_timecode": "00:18:59",
+      "end_timecode": "00:19:23",
+      "start_seconds": 1139.625,
+      "end_seconds": 1163.625,
+      "duration_seconds": 24.0,
+      "video_filename": "thefileonthelmajordon1950_202003_scene_2_24s_1080p.mp4",
+      "keyframe_filename": "thefileonthelmajordon1950_202003_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/thefileonthelmajordon1950_202003_scene_2_24s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/thefileonthelmajordon1950_202003_scene_2_thumb.jpg",
+      "transcription": "Since it's her jewels that are in danger, don't you think she should know? Well, explain that to you. I guess you've forgotten a lot about last night. Well, you don't like me in the daytime. I didn't say that. My crystal boy was right. You are married. It's way bad. I'm not. Only I'm embarrassing you. This is a small town, I understand.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'The File on Thelma Jordon [1950] Barbara Stanwyck, Wendell Corey' (1950), dialogue centers on \"Since it's her jewels that are in danger, don't you think she should know? Well, explain that to you. I guess you've forgotten a lot...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "thefileonthelmajordon1950_202003_scene_3",
+      "movie_id": "thefileonthelmajordon1950_202003",
+      "scene_number": 3,
+      "start_timecode": "00:20:40",
+      "end_timecode": "00:20:49",
+      "start_seconds": 1240.25,
+      "end_seconds": 1249.25,
+      "duration_seconds": 9.0,
+      "video_filename": "thefileonthelmajordon1950_202003_scene_3_9s_1080p.mp4",
+      "keyframe_filename": "thefileonthelmajordon1950_202003_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/thefileonthelmajordon1950_202003_scene_3_9s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/thefileonthelmajordon1950_202003_scene_3_thumb.jpg",
+      "transcription": "June 1st to September 1st every year. Please, it's not June 1st yet. No, but Mrs. Perkins said we could have the house early. Gives us an extra weekend. Wasn't it nice ever?",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a melancholic exchange from 'The File on Thelma Jordon [1950] Barbara Stanwyck, Wendell Corey' (1950), dialogue centers on \"June 1st to September 1st every year. Please, it's not June 1st yet. No, but Mrs. Perkins said we could have the house early. Gives us...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "TheStrangeLoveOfMarthaIvers_scene_1",
+      "movie_id": "TheStrangeLoveOfMarthaIvers",
+      "scene_number": 1,
+      "start_timecode": "00:30:19",
+      "end_timecode": "00:30:32",
+      "start_seconds": 1819.227227,
+      "end_seconds": 1832.640641,
+      "duration_seconds": 13.413414000000003,
+      "video_filename": "TheStrangeLoveOfMarthaIvers_scene_1_13s_1080p.mp4",
+      "keyframe_filename": "TheStrangeLoveOfMarthaIvers_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/TheStrangeLoveOfMarthaIvers_scene_1_13s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/TheStrangeLoveOfMarthaIvers_scene_1_thumb.jpg",
+      "transcription": "my knowledge.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'The Strange Love of Martha Ivers' (1946), dialogue centers on \"my knowledge.\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "cigarette smoke"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "cigarette smoke",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "TheStrangeLoveOfMarthaIvers_scene_2",
+      "movie_id": "TheStrangeLoveOfMarthaIvers",
+      "scene_number": 2,
+      "start_timecode": "00:31:17",
+      "end_timecode": "00:31:30",
+      "start_seconds": 1877.785786,
+      "end_seconds": 1890.498498,
+      "duration_seconds": 12.712711999999996,
+      "video_filename": "TheStrangeLoveOfMarthaIvers_scene_2_12s_1080p.mp4",
+      "keyframe_filename": "TheStrangeLoveOfMarthaIvers_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/TheStrangeLoveOfMarthaIvers_scene_2_12s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/TheStrangeLoveOfMarthaIvers_scene_2_thumb.jpg",
+      "transcription": "If there's to be a discussion, I'll need another drink. Otherwise, I shall neither hear nor be coherent when and if I reply to whatever it is you're about to say.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a melancholic exchange from 'The Strange Love of Martha Ivers' (1946), dialogue centers on \"If there's to be a discussion, I'll need another drink. Otherwise, I shall neither hear nor be coherent when and if I reply to whatever...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "TheStrangeLoveOfMarthaIvers_scene_3",
+      "movie_id": "TheStrangeLoveOfMarthaIvers",
+      "scene_number": 3,
+      "start_timecode": "00:44:25",
+      "end_timecode": "00:44:54",
+      "start_seconds": 2665.373373,
+      "end_seconds": 2694.6026030000003,
+      "duration_seconds": 29.22923000000003,
+      "video_filename": "TheStrangeLoveOfMarthaIvers_scene_3_29s_1080p.mp4",
+      "keyframe_filename": "TheStrangeLoveOfMarthaIvers_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/TheStrangeLoveOfMarthaIvers_scene_3_29s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/TheStrangeLoveOfMarthaIvers_scene_3_thumb.jpg",
+      "transcription": "Good morning, Mr. Masters. You don't have to show me who you are. I can tell with a smile. My nose isn't that big. I want to see... the chief sent us up here to ask you a couple of questions. Spencer's killing me. What do you want to know? You've been around. Look at that.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, interrogation / standoff.",
+      "synopsis": "In a paranoid exchange from 'The Strange Love of Martha Ivers' (1946), dialogue centers on \"Good morning, Mr. Masters. You don't have to show me who you are. I can tell with a smile. My nose isn't that big. I want to see... the...\" framed against fedora & trenchcoat, interrogation / standoff.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "femme fatale"
+      ],
+      "tags": [
+        "film noir",
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "femme fatale",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "blackangel1946_202001_scene_1",
+      "movie_id": "blackangel1946_202001",
+      "scene_number": 1,
+      "start_timecode": "00:11:29",
+      "end_timecode": "00:11:59",
+      "start_seconds": 689.671082,
+      "end_seconds": 719.850903,
+      "duration_seconds": 30.179821000000004,
+      "video_filename": "blackangel1946_202001_scene_1_30s_1080p.mp4",
+      "keyframe_filename": "blackangel1946_202001_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/blackangel1946_202001_scene_1_30s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/blackangel1946_202001_scene_1_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, fedora & trenchcoat.",
+      "synopsis": "An atmospheric 30-second sequence from 'Black Angel (1946) Broderick Crawford, Dan Duryea, Peter Lorre, June Vincent - Film Noir' (1946) driven by interrogation / standoff, fedora & trenchcoat and a paranoid tone.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "femme fatale"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "femme fatale",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "blackangel1946_202001_scene_2",
+      "movie_id": "blackangel1946_202001",
+      "scene_number": 2,
+      "start_timecode": "00:23:59",
+      "end_timecode": "00:24:30",
+      "start_seconds": 1439.513895,
+      "end_seconds": 1470.322463,
+      "duration_seconds": 30.808567999999923,
+      "video_filename": "blackangel1946_202001_scene_2_30s_1080p.mp4",
+      "keyframe_filename": "blackangel1946_202001_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/blackangel1946_202001_scene_2_30s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/blackangel1946_202001_scene_2_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, fedora & trenchcoat.",
+      "synopsis": "An atmospheric 31-second sequence from 'Black Angel (1946) Broderick Crawford, Dan Duryea, Peter Lorre, June Vincent - Film Noir' (1946) driven by interrogation / standoff, fedora & trenchcoat and a melancholic tone.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "femme fatale"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "femme fatale",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "blackangel1946_202001_scene_3",
+      "movie_id": "blackangel1946_202001",
+      "scene_number": 3,
+      "start_timecode": "00:24:34",
+      "end_timecode": "00:25:14",
+      "start_seconds": 1474.5979379999999,
+      "end_seconds": 1514.71195,
+      "duration_seconds": 40.114012,
+      "video_filename": "blackangel1946_202001_scene_3_40s_1080p.mp4",
+      "keyframe_filename": "blackangel1946_202001_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/blackangel1946_202001_scene_3_40s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/blackangel1946_202001_scene_3_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, fedora & trenchcoat.",
+      "synopsis": "An atmospheric 40-second sequence from 'Black Angel (1946) Broderick Crawford, Dan Duryea, Peter Lorre, June Vincent - Film Noir' (1946) driven by femme fatale, fedora & trenchcoat and a paranoid tone.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "femme fatale",
+        "fedora & trenchcoat",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "paranoid"
       ]
     }
   ]
