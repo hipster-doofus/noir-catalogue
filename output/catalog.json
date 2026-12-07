@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-06T12:54:16.441331+00:00",
-  "total_movies": 205,
-  "total_scenes": 833,
+  "updated_at": "2026-12-07T14:39:38.837168+00:00",
+  "total_movies": 208,
+  "total_scenes": 841,
   "genre": "film noir",
   "source": "Internet Archive",
   "category": "feature_films",
@@ -2061,6 +2061,36 @@
       "video_url": "https://archive.org/download/blackangel1946_202001/Black Angel (1946, USA) Featuring Dan Duryea, June Vincent - Film Noir Full Movie.mp4",
       "license": "Open Archive",
       "description": "Black Angel is a 1946 American crime film noir directed by Roy William Neill starring Dan Duryea, June Vincent, Broderick Crawford and Peter Lorre. Wikipedia: https://en.wikipedia.org/wiki/Black_Angel_(1946_film) Suggested Film Noirs: http://bit.ly/2tLevkl The Internet Archive is an excellent choice for entire full length Netflix & YouTube style uploads of drama, mystery, thriller & crime noir movies from the UK & USA for free. Download complete online British & American classic black & white films from the 1940s & 1950s."
+    },
+    {
+      "title": "Girl On The Run (1953) Steve McQueen, Richard Coogan, Frank Albertson - Film Noir Full Movie",
+      "year": 1953,
+      "director": "Unknown Director",
+      "archive_id": "girlontherun1953",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/girlontherun1953/Girl on the Run (1953) SEEDY CRIME NOIR.mp4",
+      "license": "Open Archive",
+      "description": "Girl On The Run is a 1953 ultra-low budget independent production drops a standard crime melodrama into the noirish, tawdry world of a carnival burlesque show. Featuring Steve McQueen, Richard Coogan, Frank Albertson. The most notable cast member of Girl On The Run has one of the smallest roles: Steve McQueen, seen in the background of two scenes during his first known film role. It also inspired the hit Indian Hindi film Caravan starring Asha Parekh. Wikipedia: https://en.wikipedia.org/wiki/Girl_on_the_Run_(1953_film) Suggested Film Noirs: http://bit.ly/2tLevkl The Internet Archive is an excellent choice for entire full length Netflix & YouTube style uploads of drama, mystery, thriller & crime noir movies from the UK & USA for free. Download complete online British & American classic black & white films from the 1940s & 1950s."
+    },
+    {
+      "title": "Terror by Night",
+      "year": 1946,
+      "director": "Universal Pictures",
+      "archive_id": "TerrorByNight720p1946",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/TerrorByNight720p1946/TerrorByNight720p.mp4",
+      "license": "Open Archive",
+      "description": "Title: Terror by Night Summary: When the fabled Star of Rhodesia diamond is stolen on a London to Edinburgh train and the son of its owner is murdered, Sherlock Holmes must discover which of his suspicious fellow passengers is responsible. Directed by: Roy William Neill Actors: Basil Rathbone, Nigel Bruce, Alan Mowbray Production Company: Universal Pictures Release Date: 1 February 1946 (USA) Aspect Ratio: 1.37 : 1 Holmes is hired by Roland Carstairs to prevent the theft of the Star of Rhodesia, an enormous diamond owned by Carstairs' mother, Lady Margaret. Believing the diamond will be stolen on a train trip from London to Edinburgh, Holmes deftly switches diamonds with Lady Margaret while in her compartment. Soon after, Roland is murdered and the fake diamond is stolen. Red herrings abound as Holmes, aided by Dr. Watson and Inspector Lestrade, discover the murderer's hiding place and deduce that long-time foe Moriarty's henchman Colonel Sebastian Moran is somehow involved in the crime."
+    },
+    {
+      "title": "1950 - Sunset Boulevard - El crep\u00fasculo de los dioses - El ocaso de una vida - Billy Wilder",
+      "year": 1950,
+      "director": "Unknown Director",
+      "archive_id": "1950-sunset-boulevard-el-crepusculo-de-los-dioses-el-ocaso-de-una-vida-billy-wilder",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/1950-sunset-boulevard-el-crepusculo-de-los-dioses-el-ocaso-de-una-vida-billy-wilder/1950 - Sunset Boulevard - El crep\u00fasculo de los dioses - El ocaso de una vida - Billy Wilder - VOSE.mp4",
+      "license": "Open Archive",
+      "description": "For Academic / Educational Use Only"
     }
   ],
   "scenes": [
@@ -19216,29 +19246,29 @@
       "scene_id": "1950-sunset-boulevard-el-crepusculo-de-los-dioses-el-ocaso-de-una-vida-billy-wilder_scene_1",
       "movie_id": "1950-sunset-boulevard-el-crepusculo-de-los-dioses-el-ocaso-de-una-vida-billy-wilder",
       "scene_number": 1,
-      "start_timecode": "00:28:05",
-      "end_timecode": "00:30:31",
-      "start_seconds": 1685.0,
-      "end_seconds": 1831.6399999999999,
-      "duration_seconds": 146.64,
-      "video_filename": "1950-sunset-boulevard-el-crepusculo-de-los-dioses-el-ocaso-de-una-vida-billy-wilder_scene_1_146s_1080p.mp4",
+      "start_timecode": "00:14:26",
+      "end_timecode": "00:16:51",
+      "start_seconds": 866.0,
+      "end_seconds": 1011.6800000000001,
+      "duration_seconds": 145.68,
+      "video_filename": "1950-sunset-boulevard-el-crepusculo-de-los-dioses-el-ocaso-de-una-vida-billy-wilder_scene_1_145s_1080p.mp4",
       "keyframe_filename": "1950-sunset-boulevard-el-crepusculo-de-los-dioses-el-ocaso-de-una-vida-billy-wilder_scene_1_thumb.jpg",
-      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/1950-sunset-boulevard-el-crepusculo-de-los-dioses-el-ocaso-de-una-vida-billy-wilder_scene_1_146s_1080p.mp4",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/1950-sunset-boulevard-el-crepusculo-de-los-dioses-el-ocaso-de-una-vida-billy-wilder_scene_1_145s_1080p.mp4",
       "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/1950-sunset-boulevard-el-crepusculo-de-los-dioses-el-ocaso-de-una-vida-billy-wilder_scene_1_thumb.jpg",
-      "transcription": "I'm talking to you. I close and things are up in the room. Actually, I brought them myself. Is that so? Why, what's the matter? Is there anything missing? Who said you could? Why did you? I did. I don't know why you should be so upset. Stop that plague, Max. It seems like a good idea if we are to work together. Look, I'm supposed to fix up your script. There's nothing in the deal about my staying here. You like it here? Thanks for the invitation. I've got my own apartment. You can't work in an apartment where you're all three months trapped. I'll take care of that. It's all taken care of. It's all paid for. Okay, we'll deduct it from my salary. Now, now, don't let's be small about such matters. We won't keep books. Max, unpack Mr. Gillis' things. It is done, madame. Well, pack them up again. I didn't say I was staying. Suppose you'll make up your mind. Do you want this job or don't you? Yes, I wanted the job. I wanted the dough and I wanted to get out of there as quickly as I could. I thought if I really got going, I could finish it up in a couple of weeks. But it wasn't so simple getting some coherence into those wild hallucinations of hers. And what made it even tougher was that she was around all the time, hovering over me. Afraid I do injury to that precious brain child of hers. What's that? Just a scene I threw up. What scene? The one where you go to the slave market. It's better to cut directly to John the Baptist. Cut away from me? Well, honestly, it's a little too much of you. They don't want you in every scene. They don't. Then why are they still like me fan letters every day? Why do they beg me for my photographs? Why? Because they want to see me, me, nor about Desmond. Put it back. Okay. I didn't argue with her. You don't yell at a sleepwalker. You may fall and break his neck.",
-      "visual_description": "Features a wide atmospheric establishing shot showing deep architectural shadows, accented by femme fatale, nightclub / jazz bar.",
-      "synopsis": "In a fatalistic exchange from '1950 - Sunset Boulevard - El crep\u00fasculo de los dioses - El ocaso de una vida - Billy Wilder' (1950), dialogue centers on \"I'm talking to you. I close and things are up in the room. Actually, I brought them myself. Is that so? Why, what's the matter? Is there...\" framed against femme fatale, nightclub / jazz bar.",
+      "transcription": "You're not properly dressed for the occasion. What's the occasion? Have him come up next. Up the stairs. Suppose you listen to me for just a minute. Now, that means waiting. For me. Okay. Do you need any help with the coffin? Call me. It's way in here. I put him on my massage table in front of the fire. He always like fires and hooking at them with a stick. I've made up my mind. We'll bury him in the garden. Any city laws against that? I wouldn't know. I don't care anyway. I want the coffin to be white. And I want it specially lion with a second. White. Or a deep pink. Maybe red. Bright flaming red. Let's make it gay. How much will it be? I warn you, don't give me a fancy price just because I'm rich. Why do you get the wrong man? I've had some trouble with my car, flat tire. I pulled into your garage until I could get a spare. I thought this was an empty house. It is not. Get out. I'm sorry. I'm sorry. You lost your friend. And I don't think red is the right color. Wait a minute. Haven't I seen you before? I know your face. Get out or shall I call my servant? Your normal Desmond. Used to be in silent pictures. Used to be big. I am big. It's the pictures that got small. It's the pictures that got small.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, fedora & trenchcoat.",
+      "synopsis": "In a fatalistic exchange from '1950 - Sunset Boulevard - El crep\u00fasculo de los dioses - El ocaso de una vida - Billy Wilder' (1950), dialogue centers on \"You're not properly dressed for the occasion. What's the occasion? Have him come up next. Up the stairs. Suppose you listen to me for...\" framed against femme fatale, fedora & trenchcoat.",
       "mood": "Fatalistic",
       "noir_tropes": [
         "femme fatale",
-        "nightclub / jazz bar",
-        "interrogation / standoff"
+        "fedora & trenchcoat",
+        "cigarette smoke"
       ],
       "tags": [
         "film noir",
         "femme fatale",
-        "nightclub / jazz bar",
-        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "cigarette smoke",
         "fatalistic"
       ]
     },
@@ -25810,6 +25840,246 @@
         "fedora & trenchcoat",
         "interrogation / standoff",
         "paranoid"
+      ]
+    },
+    {
+      "scene_id": "girlontherun1953_scene_1",
+      "movie_id": "girlontherun1953",
+      "scene_number": 1,
+      "start_timecode": "00:18:30",
+      "end_timecode": "00:18:46",
+      "start_seconds": 1110.6016,
+      "end_seconds": 1126.8178,
+      "duration_seconds": 16.216199999999997,
+      "video_filename": "girlontherun1953_scene_1_16s_1080p.mp4",
+      "keyframe_filename": "girlontherun1953_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/girlontherun1953_scene_1_16s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/girlontherun1953_scene_1_thumb.jpg",
+      "transcription": "Look you get in there ask them where you can apply for a job anything, but just start long enough to like and get back for you, okay? Come on Good luck and be careful",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'Girl On The Run (1953) Steve McQueen, Richard Coogan, Frank Albertson - Film Noir Full Movie' (1953), dialogue centers on \"Look you get in there ask them where you can apply for a job anything, but just start long enough to like and get back for you, okay?...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "dutch angle framing",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "girlontherun1953_scene_2",
+      "movie_id": "girlontherun1953",
+      "scene_number": 2,
+      "start_timecode": "00:32:12",
+      "end_timecode": "00:32:20",
+      "start_seconds": 1932.5227,
+      "end_seconds": 1940.7309,
+      "duration_seconds": 8.208200000000033,
+      "video_filename": "girlontherun1953_scene_2_8s_1080p.mp4",
+      "keyframe_filename": "girlontherun1953_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/girlontherun1953_scene_2_8s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/girlontherun1953_scene_2_thumb.jpg",
+      "transcription": "Go, go, go, go, go, go!",
+      "visual_description": "Features an intimate close-up shot focusing on facial expression and shadow, accented by interrogation / standoff, telephone / late-night call.",
+      "synopsis": "In a fatalistic exchange from 'Girl On The Run (1953) Steve McQueen, Richard Coogan, Frank Albertson - Film Noir Full Movie' (1953), dialogue centers on \"Go, go, go, go, go, go!\" framed against interrogation / standoff, telephone / late-night call.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "low-key chiaroscuro"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "low-key chiaroscuro",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "girlontherun1953_scene_3",
+      "movie_id": "girlontherun1953",
+      "scene_number": 3,
+      "start_timecode": "00:32:38",
+      "end_timecode": "00:33:29",
+      "start_seconds": 1958.1482999999998,
+      "end_seconds": 2009.266034,
+      "duration_seconds": 51.11773400000004,
+      "video_filename": "girlontherun1953_scene_3_51s_1080p.mp4",
+      "keyframe_filename": "girlontherun1953_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/girlontherun1953_scene_3_51s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/girlontherun1953_scene_3_thumb.jpg",
+      "transcription": "What do you want to show me up for? You know, this is my button, butter. What do you want to do that for? You threw a couple of punches at me out of left field. Made me sore. Sorry, Beth. I needed a doe. Hiya, boss. Name's Blake. I own this, Connie. Mr. Blake, you're just the man I want to see. I got some questions I want to ask you. Well, this place lousy with cops. You've got questions? Well, why tell me about cops? What's it got to do with me? Oh, nothing. Only the grapevine has it that the guy was framed. But this guy talked on interest, you know. Now, wait a minute. I'm not bored. I think you could use a trip, right? Hiya.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, femme fatale.",
+      "synopsis": "In a fatalistic exchange from 'Girl On The Run (1953) Steve McQueen, Richard Coogan, Frank Albertson - Film Noir Full Movie' (1953), dialogue centers on \"What do you want to show me up for? You know, this is my button, butter. What do you want to do that for? You threw a couple of punches...\" framed against interrogation / standoff, femme fatale.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "femme fatale",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "femme fatale",
+        "telephone / late-night call",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "TerrorByNight720p1946_scene_1",
+      "movie_id": "TerrorByNight720p1946",
+      "scene_number": 1,
+      "start_timecode": "00:33:15",
+      "end_timecode": "00:33:23",
+      "start_seconds": 1995.0407,
+      "end_seconds": 2003.5492,
+      "duration_seconds": 8.50849999999997,
+      "video_filename": "TerrorByNight720p1946_scene_1_8s_1080p.mp4",
+      "keyframe_filename": "TerrorByNight720p1946_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/TerrorByNight720p1946_scene_1_8s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/TerrorByNight720p1946_scene_1_thumb.jpg",
+      "transcription": "I've been playing cards with him. He went all the way across, I believe the expression is. Have you been with him all this time? Yeah. Just left him.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'Terror by Night' (1946), dialogue centers on \"I've been playing cards with him. He went all the way across, I believe the expression is. Have you been with him all this time? Yeah....\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "TerrorByNight720p1946_scene_2",
+      "movie_id": "TerrorByNight720p1946",
+      "scene_number": 2,
+      "start_timecode": "00:38:15",
+      "end_timecode": "00:38:28",
+      "start_seconds": 2295.8412,
+      "end_seconds": 2308.7541,
+      "duration_seconds": 12.912900000000036,
+      "video_filename": "TerrorByNight720p1946_scene_2_12s_1080p.mp4",
+      "keyframe_filename": "TerrorByNight720p1946_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/TerrorByNight720p1946_scene_2_12s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/TerrorByNight720p1946_scene_2_thumb.jpg",
+      "transcription": "Did you let anyone else in here? No. Not a matter, Jay. Give me something to do.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, fedora & trenchcoat.",
+      "synopsis": "In a paranoid exchange from 'Terror by Night' (1946), dialogue centers on \"Did you let anyone else in here? No. Not a matter, Jay. Give me something to do.\" framed against interrogation / standoff, fedora & trenchcoat.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "femme fatale"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "femme fatale",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "TerrorByNight720p1946_scene_3",
+      "movie_id": "TerrorByNight720p1946",
+      "scene_number": 3,
+      "start_timecode": "00:39:19",
+      "end_timecode": "00:39:28",
+      "start_seconds": 2359.5048,
+      "end_seconds": 2368.714,
+      "duration_seconds": 9.20920000000001,
+      "video_filename": "TerrorByNight720p1946_scene_3_9s_1080p.mp4",
+      "keyframe_filename": "TerrorByNight720p1946_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/TerrorByNight720p1946_scene_3_9s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/TerrorByNight720p1946_scene_3_thumb.jpg",
+      "transcription": "I accepted this case because I was virtually certain that Colonel Sebastian Moran could not resist such a tempting muscles the star of Rhodesia. I'm convinced that he's the brains behind this case.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, telephone / late-night call.",
+      "synopsis": "In a fatalistic exchange from 'Terror by Night' (1946), dialogue centers on \"I accepted this case because I was virtually certain that Colonel Sebastian Moran could not resist such a tempting muscles the star of...\" framed against fedora & trenchcoat, telephone / late-night call.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "telephone / late-night call",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "fedora & trenchcoat",
+        "telephone / late-night call",
+        "interrogation / standoff",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "1950-sunset-boulevard-el-crepusculo-de-los-dioses-el-ocaso-de-una-vida-billy-wilder_scene_2",
+      "movie_id": "1950-sunset-boulevard-el-crepusculo-de-los-dioses-el-ocaso-de-una-vida-billy-wilder",
+      "scene_number": 2,
+      "start_timecode": "00:16:51",
+      "end_timecode": "00:19:13",
+      "start_seconds": 1011.6800000000001,
+      "end_seconds": 1153.76,
+      "duration_seconds": 142.07999999999998,
+      "video_filename": "1950-sunset-boulevard-el-crepusculo-de-los-dioses-el-ocaso-de-una-vida-billy-wilder_scene_2_142s_1080p.mp4",
+      "keyframe_filename": "1950-sunset-boulevard-el-crepusculo-de-los-dioses-el-ocaso-de-una-vida-billy-wilder_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/1950-sunset-boulevard-el-crepusculo-de-los-dioses-el-ocaso-de-una-vida-billy-wilder_scene_2_142s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/1950-sunset-boulevard-el-crepusculo-de-los-dioses-el-ocaso-de-una-vida-billy-wilder_scene_2_thumb.jpg",
+      "transcription": "I knew there was something wrong. They're dead. They're finished. There was a time in this business when they had the eyes of the whole wide world. But that wasn't good enough for them all. They had to have the ears of the world too. So they opened their big mouths and out came talk. Talk. Talk. That's where the popcorn business comes in. Buy yourself a bag and plug up your ears. Look at them in the front offices. The masterminds. They took the idols and smashed them. The fairbanks, the gilbers, the Valentinos. And all we got now. So nobody. Don't blame me. I'm not an executive, just a writer. You are writing words, words, more words. Well, you've made a robe of words and strangle this business. But there's a microphone right there to catch the last gurgles. And technicolor to photograph the red sword and tongue. You wake up the monkey. Get out! Max! Next time I'll bring my autograph album along. Or maybe I'll hook a cement and ask for your footprint. It's okay, okay, I'm going. Just a minute, you. You're a writer, you said. Why? Are you around you? That's what it says on my guild card. And you have written pictures, haven't you? Sure have. Want a list of my credits? I want to ask you something. Come in here. The last one I wrote was about okeys in the dust bowl. You'd never know because when it reached the screen the whole thing played on a torpedo boat. Intimate, isn't it? The wind gets in that blasted pipe organ I would ever take now. I'd teach you to better tell them. Young man, tell me something. How long is the movie script these days? I mean, how many pages? Depends on what it is, a Donald Duck or Joan of Arc. This is to be a very important picture. I've written it myself, took me years. It looks like enough for six important pictures. It's a story of Salome. I think I'll have the mill directed. The mill. Uh-huh. We made a lot of pictures together. And you'll play Salome.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, fedora & trenchcoat.",
+      "synopsis": "In a melancholic exchange from '1950 - Sunset Boulevard - El crep\u00fasculo de los dioses - El ocaso de una vida - Billy Wilder' (1950), dialogue centers on \"I knew there was something wrong. They're dead. They're finished. There was a time in this business when they had the eyes of the whole...\" framed against femme fatale, fedora & trenchcoat.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "fedora & trenchcoat",
+        "low-key chiaroscuro"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "low-key chiaroscuro",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "1950-sunset-boulevard-el-crepusculo-de-los-dioses-el-ocaso-de-una-vida-billy-wilder_scene_3",
+      "movie_id": "1950-sunset-boulevard-el-crepusculo-de-los-dioses-el-ocaso-de-una-vida-billy-wilder",
+      "scene_number": 3,
+      "start_timecode": "00:19:16",
+      "end_timecode": "00:19:19",
+      "start_seconds": 1156.52,
+      "end_seconds": 1159.88,
+      "duration_seconds": 3.3600000000000136,
+      "video_filename": "1950-sunset-boulevard-el-crepusculo-de-los-dioses-el-ocaso-de-una-vida-billy-wilder_scene_3_3s_1080p.mp4",
+      "keyframe_filename": "1950-sunset-boulevard-el-crepusculo-de-los-dioses-el-ocaso-de-una-vida-billy-wilder_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/1950-sunset-boulevard-el-crepusculo-de-los-dioses-el-ocaso-de-una-vida-billy-wilder_scene_3_3s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/1950-sunset-boulevard-el-crepusculo-de-los-dioses-el-ocaso-de-una-vida-billy-wilder_scene_3_thumb.jpg",
+      "transcription": "Only asking I didn't know you were planning a comeback.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, fedora & trenchcoat.",
+      "synopsis": "In a fatalistic exchange from '1950 - Sunset Boulevard - El crep\u00fasculo de los dioses - El ocaso de una vida - Billy Wilder' (1950), dialogue centers on \"Only asking I didn't know you were planning a comeback.\" framed against femme fatale, fedora & trenchcoat.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "fedora & trenchcoat",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "telephone / late-night call",
+        "fatalistic"
       ]
     }
   ]
