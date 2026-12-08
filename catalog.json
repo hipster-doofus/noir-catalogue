@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-07T14:39:38.837168+00:00",
-  "total_movies": 208,
-  "total_scenes": 841,
+  "updated_at": "2026-12-08T15:12:25.914495+00:00",
+  "total_movies": 210,
+  "total_scenes": 847,
   "genre": "film noir",
   "source": "Internet Archive",
   "category": "feature_films",
@@ -2091,6 +2091,26 @@
       "video_url": "https://archive.org/download/1950-sunset-boulevard-el-crepusculo-de-los-dioses-el-ocaso-de-una-vida-billy-wilder/1950 - Sunset Boulevard - El crep\u00fasculo de los dioses - El ocaso de una vida - Billy Wilder - VOSE.mp4",
       "license": "Open Archive",
       "description": "For Academic / Educational Use Only"
+    },
+    {
+      "title": "1960 - Private Property - Leslie Stevens - VOSE",
+      "year": 1960,
+      "director": "Unknown Director",
+      "archive_id": "1960-private-property-leslie-stevens-vose",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/1960-private-property-leslie-stevens-vose/1960 - Private Property - Leslie Stevens - VOSE.mp4",
+      "license": "Open Archive",
+      "description": "For Academic - Educational Use Only https://derechonoir.wordpress.com/"
+    },
+    {
+      "title": "The Shadow Strikes",
+      "year": 1937,
+      "director": "Colony Pictures",
+      "archive_id": "TheShadowStrikes720p1937",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/TheShadowStrikes720p1937/TheShadowStrikes720p.mp4",
+      "license": "Open Archive",
+      "description": "Title: The Shadow Strikes Summary: Lamont Cranston assumes his secret identity as \"The Shadow\", to break up an attempted robbery at an attorney's office. When the police search the scene, Cranston must assume the identity of... Directed by: Lynn Shores Actors: Rod La Rocque, Agnes Anderson, James Blakeley Production Company: Colony Pictures Release Date: 29 October 1937 (USA) Aspect Ratio: 1.37 : 1 Lamont Cranston assumes his secret identity as \"The Shadow\", to break up an attempted robbery at an attorney's office. When the police search the scene, Cranston must assume the identity of the attorney. Before he can leave, a phone call summons the attorney to the home of Delthern, a wealthy client, who wants a new will drawn up. As Cranston meets with him, Delthern is suddenly shot, and Cranston is quickly caught up in a new mystery."
     }
   ],
   "scenes": [
@@ -26079,6 +26099,186 @@
         "femme fatale",
         "fedora & trenchcoat",
         "telephone / late-night call",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "1960-private-property-leslie-stevens-vose_scene_1",
+      "movie_id": "1960-private-property-leslie-stevens-vose",
+      "scene_number": 1,
+      "start_timecode": "00:14:39",
+      "end_timecode": "00:15:18",
+      "start_seconds": 879.884878,
+      "end_seconds": 918.048044,
+      "duration_seconds": 38.163166,
+      "video_filename": "1960-private-property-leslie-stevens-vose_scene_1_38s_1080p.mp4",
+      "keyframe_filename": "1960-private-property-leslie-stevens-vose_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/1960-private-property-leslie-stevens-vose_scene_1_38s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/1960-private-property-leslie-stevens-vose_scene_1_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, cigarette smoke.",
+      "synopsis": "An atmospheric 38-second sequence from '1960 - Private Property - Leslie Stevens - VOSE' (1960) driven by interrogation / standoff, cigarette smoke and a melancholic tone.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "cigarette smoke",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "cigarette smoke",
+        "fedora & trenchcoat",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "1960-private-property-leslie-stevens-vose_scene_2",
+      "movie_id": "1960-private-property-leslie-stevens-vose",
+      "scene_number": 2,
+      "start_timecode": "00:19:20",
+      "end_timecode": "00:19:46",
+      "start_seconds": 1160.415411,
+      "end_seconds": 1186.441433,
+      "duration_seconds": 26.02602200000001,
+      "video_filename": "1960-private-property-leslie-stevens-vose_scene_2_26s_1080p.mp4",
+      "keyframe_filename": "1960-private-property-leslie-stevens-vose_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/1960-private-property-leslie-stevens-vose_scene_2_26s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/1960-private-property-leslie-stevens-vose_scene_2_thumb.jpg",
+      "transcription": "We stay down till I start watching TV. How do you know they watch TV? Because they're married. But what do you say that's upstairs and watch our own TV? Maybe they'll start up. You want to watch them start up with your Twitch? I watch anything, Mac.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, telephone / late-night call.",
+      "synopsis": "In a melancholic exchange from '1960 - Private Property - Leslie Stevens - VOSE' (1960), dialogue centers on \"We stay down till I start watching TV. How do you know they watch TV? Because they're married. But what do you say that's upstairs and...\" framed against interrogation / standoff, telephone / late-night call.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "femme fatale"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "femme fatale",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "1960-private-property-leslie-stevens-vose_scene_3",
+      "movie_id": "1960-private-property-leslie-stevens-vose",
+      "scene_number": 3,
+      "start_timecode": "00:26:29",
+      "end_timecode": "00:26:38",
+      "start_seconds": 1589.219211,
+      "end_seconds": 1598.978978,
+      "duration_seconds": 9.75976700000001,
+      "video_filename": "1960-private-property-leslie-stevens-vose_scene_3_9s_1080p.mp4",
+      "keyframe_filename": "1960-private-property-leslie-stevens-vose_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/1960-private-property-leslie-stevens-vose_scene_3_9s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/1960-private-property-leslie-stevens-vose_scene_3_thumb.jpg",
+      "transcription": "Could we have a fire? Light the gas. There is many wood. I'll get it. I'll get it.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, cigarette smoke.",
+      "synopsis": "In a fatalistic exchange from '1960 - Private Property - Leslie Stevens - VOSE' (1960), dialogue centers on \"Could we have a fire? Light the gas. There is many wood. I'll get it. I'll get it.\" framed against femme fatale, cigarette smoke.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "cigarette smoke",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "cigarette smoke",
+        "telephone / late-night call",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "TheShadowStrikes720p1937_scene_1",
+      "movie_id": "TheShadowStrikes720p1937",
+      "scene_number": 1,
+      "start_timecode": "00:16:28",
+      "end_timecode": "00:16:40",
+      "start_seconds": 988.7434000000001,
+      "end_seconds": 1000.9556,
+      "duration_seconds": 12.212199999999996,
+      "video_filename": "TheShadowStrikes720p1937_scene_1_12s_1080p.mp4",
+      "keyframe_filename": "TheShadowStrikes720p1937_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/TheShadowStrikes720p1937_scene_1_12s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/TheShadowStrikes720p1937_scene_1_thumb.jpg",
+      "transcription": "I don't understand. I'm speeding all right after dinner. Will I left you? Uncle Caleb was murdered. This is Mr. Randall.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'The Shadow Strikes' (1937), dialogue centers on \"I don't understand. I'm speeding all right after dinner. Will I left you? Uncle Caleb was murdered. This is Mr. Randall.\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "nightclub / jazz bar"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "nightclub / jazz bar",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "TheShadowStrikes720p1937_scene_2",
+      "movie_id": "TheShadowStrikes720p1937",
+      "scene_number": 2,
+      "start_timecode": "00:17:22",
+      "end_timecode": "00:17:32",
+      "start_seconds": 1042.6973,
+      "end_seconds": 1052.8074,
+      "duration_seconds": 10.110099999999989,
+      "video_filename": "TheShadowStrikes720p1937_scene_2_10s_1080p.mp4",
+      "keyframe_filename": "TheShadowStrikes720p1937_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/TheShadowStrikes720p1937_scene_2_10s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/TheShadowStrikes720p1937_scene_2_thumb.jpg",
+      "transcription": "Pardon me, Mr. Humphrey, but I happen to know your uncle was expecting you. Where'd the shot come from? Through that window, Captain. Alright, Kelly, take Graham and search the ground.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'The Shadow Strikes' (1937), dialogue centers on \"Pardon me, Mr. Humphrey, but I happen to know your uncle was expecting you. Where'd the shot come from? Through that window, Captain....\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "nightclub / jazz bar"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "nightclub / jazz bar",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "TheShadowStrikes720p1937_scene_3",
+      "movie_id": "TheShadowStrikes720p1937",
+      "scene_number": 3,
+      "start_timecode": "00:18:13",
+      "end_timecode": "00:18:35",
+      "start_seconds": 1093.1477,
+      "end_seconds": 1115.0696,
+      "duration_seconds": 21.921899999999994,
+      "video_filename": "TheShadowStrikes720p1937_scene_3_21s_1080p.mp4",
+      "keyframe_filename": "TheShadowStrikes720p1937_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/TheShadowStrikes720p1937_scene_3_21s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/TheShadowStrikes720p1937_scene_3_thumb.jpg",
+      "transcription": "Who's done the job? Don't know yet. Stick around, Davis. Sit these high binders. Don't get away with anything. Okay, Captain. Grab some pictures. I'll wake up the city energy.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'The Shadow Strikes' (1937), dialogue centers on \"Who's done the job? Don't know yet. Stick around, Davis. Sit these high binders. Don't get away with anything. Okay, Captain. Grab some...\" framed against fedora & trenchcoat, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "femme fatale"
+      ],
+      "tags": [
+        "film noir",
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "femme fatale",
         "fatalistic"
       ]
     }
