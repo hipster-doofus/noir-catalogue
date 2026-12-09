@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-08T15:12:25.914495+00:00",
-  "total_movies": 210,
-  "total_scenes": 847,
+  "updated_at": "2026-12-09T17:39:28.872774+00:00",
+  "total_movies": 213,
+  "total_scenes": 855,
   "genre": "film noir",
   "source": "Internet Archive",
   "category": "feature_films",
@@ -2111,6 +2111,36 @@
       "video_url": "https://archive.org/download/TheShadowStrikes720p1937/TheShadowStrikes720p.mp4",
       "license": "Open Archive",
       "description": "Title: The Shadow Strikes Summary: Lamont Cranston assumes his secret identity as \"The Shadow\", to break up an attempted robbery at an attorney's office. When the police search the scene, Cranston must assume the identity of... Directed by: Lynn Shores Actors: Rod La Rocque, Agnes Anderson, James Blakeley Production Company: Colony Pictures Release Date: 29 October 1937 (USA) Aspect Ratio: 1.37 : 1 Lamont Cranston assumes his secret identity as \"The Shadow\", to break up an attempted robbery at an attorney's office. When the police search the scene, Cranston must assume the identity of the attorney. Before he can leave, a phone call summons the attorney to the home of Delthern, a wealthy client, who wants a new will drawn up. As Cranston meets with him, Delthern is suddenly shot, and Cranston is quickly caught up in a new mystery."
+    },
+    {
+      "title": "Strangers In The Night (1944) Dir: Anthony Mann Featuring Virginia Grey - Film Noir",
+      "year": 1944,
+      "director": "Unknown Director",
+      "archive_id": "strangersinthenight1944",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/strangersinthenight1944/Strangers in the Night (1944, USA) Directed by Anthony Mann Featuring Virginia Grey - Film Noir.mp4",
+      "license": "Open Archive",
+      "description": "Strangers in the Nigh t is a 1944 American film noir mystery film directed by Anthony Mann and starring William Terry, Virginia Grey and Helene Thimig. Wikipedia: https://en.wikipedia.org/wiki/Strangers_in_the_Night_(film) Suggested Film Noirs: http://bit.ly/2tLevkl The Internet Archive is an excellent choice for entire full length Netflix & YouTube style uploads of drama, mystery, thriller & crime noir movies from the UK & USA for free. Download complete online British & American classic black & white films from the 1940s & 1950s."
+    },
+    {
+      "title": "Shock (1946) Vincent Price, Lynn Bari, Frank Latimore",
+      "year": 1946,
+      "director": "Unknown Director",
+      "archive_id": "shock1946",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/shock1946/Shock (1946, USA) Vincent Price, Lynn Bari, Frank Latimore.ia.mp4",
+      "license": "Open Archive",
+      "description": "Shock is a 1946 American film noir directed by Alfred L. Werker and starring Vincent Price, Lynn Bari and Frank Latimore. \u00a0 It was originally intended as a \"B\" movie but the initial audience response to the film was so positive that the studio, 20th Century Fox, chose to reissue the movie as an \"A\" despite the fact that the running time is only approximately seventy minutes. \u00a0 Find out more about the movie here ."
+    },
+    {
+      "title": "Kiss Tomorrow Goodbye (1950) James Cagney, Ward Bond - Film Noir Full Movie",
+      "year": 1950,
+      "director": "Unknown Director",
+      "archive_id": "kisstomorrowgoodbye1950",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/kisstomorrowgoodbye1950/Kiss Tomorrow Goodbye  (1950, USA) Featuring James Cagney, Ward Bond  - Film Noir Full Movie.mp4",
+      "license": "Open Archive",
+      "description": "Kiss Tomorrow Goodbye is a 1950 film noir starring James Cagney, directed by Gordon Douglas, produced by William Cagney and based on the novel by Horace McCoy. The film was banned in Ohio as \"a sordid, sadistic presentation of brutality and an extreme presentation of crime with explicit steps in commission. Supporting Cagney are Luther Adler as a crooked lawyer, and Ward Bond and Barton MacLane as two crooked cops. Wikipedia: https://en.wikipedia.org/wiki/Kiss_Tomorrow_Goodbye_(film) Suggested Film Noirs: http://bit.ly/2tLevkl The Internet Archive is an excellent choice for entire full length Netflix & YouTube style uploads of drama, mystery, thriller & crime noir movies from the UK & USA for free. Download complete online British & American classic black & white films from the 1940s & 1950s."
     }
   ],
   "scenes": [
@@ -18516,29 +18546,29 @@
       "scene_id": "kisstomorrowgoodbye1950_scene_1",
       "movie_id": "kisstomorrowgoodbye1950",
       "scene_number": 1,
-      "start_timecode": "00:29:50",
-      "end_timecode": "00:29:57",
-      "start_seconds": 1790.0,
-      "end_seconds": 1797.007,
-      "duration_seconds": 7.007,
-      "video_filename": "kisstomorrowgoodbye1950_scene_1_7s_1080p.mp4",
+      "start_timecode": "00:14:44",
+      "end_timecode": "00:15:32",
+      "start_seconds": 884.257256,
+      "end_seconds": 932.180122,
+      "duration_seconds": 47.922866,
+      "video_filename": "kisstomorrowgoodbye1950_scene_1_47s_1080p.mp4",
       "keyframe_filename": "kisstomorrowgoodbye1950_scene_1_thumb.jpg",
-      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/kisstomorrowgoodbye1950_scene_1_7s_1080p.mp4",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/kisstomorrowgoodbye1950_scene_1_47s_1080p.mp4",
       "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/kisstomorrowgoodbye1950_scene_1_thumb.jpg",
-      "transcription": "Darling, by this time tomorrow, the word small-timer will have walked right out of your vocabulary.",
-      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, fedora & trenchcoat.",
-      "synopsis": "In a paranoid exchange from 'Kiss Tomorrow Goodbye (1950) James Cagney, Ward Bond - Film Noir Full Movie' (1950), dialogue centers on \"Darling, by this time tomorrow, the word small-timer will have walked right out of your vocabulary.\" framed against interrogation / standoff, fedora & trenchcoat.",
+      "transcription": "Tell me, where can I get in touch with Jinx? Shops in the phone book, ace radio repair, why? We got to do a little business, get you out of hock. No thanks, I wouldn't like the way you'd get the money. I'll pay it off myself if I can. No, it won't work out that way. You see, you owe Mason something. I owe you something. After all, you did get me off that prison farm. I like to pay my debts too. You don't owe me anything. If I can have one wish in my life, I'm sure I wish today it doesn't happen. The fact remains, it has happened. You, uh, you assisted in a prison break. Which makes you just as much of a criminal as the people you helped. Now, you can keep that holy and without attitude as long as you like.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a paranoid exchange from 'Kiss Tomorrow Goodbye (1950) James Cagney, Ward Bond - Film Noir Full Movie' (1950), dialogue centers on \"Tell me, where can I get in touch with Jinx? Shops in the phone book, ace radio repair, why? We got to do a little business, get you out...\" framed against femme fatale, interrogation / standoff.",
       "mood": "Paranoid",
       "noir_tropes": [
+        "femme fatale",
         "interrogation / standoff",
-        "fedora & trenchcoat",
-        "femme fatale"
+        "telephone / late-night call"
       ],
       "tags": [
         "film noir",
-        "interrogation / standoff",
-        "fedora & trenchcoat",
         "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call",
         "paranoid"
       ]
     },
@@ -26280,6 +26310,246 @@
         "interrogation / standoff",
         "femme fatale",
         "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "strangersinthenight1944_scene_1",
+      "movie_id": "strangersinthenight1944",
+      "scene_number": 1,
+      "start_timecode": "00:15:08",
+      "end_timecode": "00:15:20",
+      "start_seconds": 908.1034480000001,
+      "end_seconds": 920.931034,
+      "duration_seconds": 12.827585999999997,
+      "video_filename": "strangersinthenight1944_scene_1_12s_1080p.mp4",
+      "keyframe_filename": "strangersinthenight1944_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/strangersinthenight1944_scene_1_12s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/strangersinthenight1944_scene_1_thumb.jpg",
+      "transcription": "It's just one of those things that happen only in war. I know exactly how things can happen in war or accidents. Of course you must see her. Goodbye.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a paranoid exchange from 'Strangers In The Night (1944) Dir: Anthony Mann Featuring Virginia Grey - Film Noir' (1944), dialogue centers on \"It's just one of those things that happen only in war. I know exactly how things can happen in war or accidents. Of course you must see...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "nightclub / jazz bar"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "nightclub / jazz bar",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "strangersinthenight1944_scene_2",
+      "movie_id": "strangersinthenight1944",
+      "scene_number": 2,
+      "start_timecode": "00:16:04",
+      "end_timecode": "00:16:35",
+      "start_seconds": 964.8965519999999,
+      "end_seconds": 995.517241,
+      "duration_seconds": 30.620689000000027,
+      "video_filename": "strangersinthenight1944_scene_2_30s_1080p.mp4",
+      "keyframe_filename": "strangersinthenight1944_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/strangersinthenight1944_scene_2_30s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/strangersinthenight1944_scene_2_thumb.jpg",
+      "transcription": "My dear, come up here immediately. I'll be. Come here immediately. What is it, Hilda? How many times do I have to tell you that the flowers in Rosemary's womb ought to be changed every day? I'm sorry, Hilda. Go, bring fresh flowers at once. Wouldn't you be ashamed now if Rosemary came home unexpectedly and found dead flowers in her own? Someone's coming. Hurry now.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, femme fatale.",
+      "synopsis": "In a melancholic exchange from 'Strangers In The Night (1944) Dir: Anthony Mann Featuring Virginia Grey - Film Noir' (1944), dialogue centers on \"My dear, come up here immediately. I'll be. Come here immediately. What is it, Hilda? How many times do I have to tell you that the...\" framed against interrogation / standoff, femme fatale.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "femme fatale",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "femme fatale",
+        "dutch angle framing",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "strangersinthenight1944_scene_3",
+      "movie_id": "strangersinthenight1944",
+      "scene_number": 3,
+      "start_timecode": "00:18:05",
+      "end_timecode": "00:18:21",
+      "start_seconds": 1085.1034479999998,
+      "end_seconds": 1101.965517,
+      "duration_seconds": 16.86206900000002,
+      "video_filename": "strangersinthenight1944_scene_3_16s_1080p.mp4",
+      "keyframe_filename": "strangersinthenight1944_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/strangersinthenight1944_scene_3_16s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/strangersinthenight1944_scene_3_thumb.jpg",
+      "transcription": "Mrs. Blake? Yes, Mr. Meadows. Oh, would you help? I called you Sergeant. Oh, yes. Mr. does sound a little strange. All right, then. I called you Johnny. I don't see any reason why you shouldn't. Sit here. Have some tea with me. Thank you.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'Strangers In The Night (1944) Dir: Anthony Mann Featuring Virginia Grey - Film Noir' (1944), dialogue centers on \"Mrs. Blake? Yes, Mr. Meadows. Oh, would you help? I called you Sergeant. Oh, yes. Mr. does sound a little strange. All right, then. I...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "shock1946_scene_1",
+      "movie_id": "shock1946",
+      "scene_number": 1,
+      "start_timecode": "00:20:28",
+      "end_timecode": "00:20:59",
+      "start_seconds": 1228.722622,
+      "end_seconds": 1259.128,
+      "duration_seconds": 30.405377999999985,
+      "video_filename": "shock1946_scene_1_30s_1080p.mp4",
+      "keyframe_filename": "shock1946_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/shock1946_scene_1_30s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/shock1946_scene_1_thumb.jpg",
+      "transcription": "No. She came up the back way. She wanted to surprise us, remember. You're not sorry. Are you? I wish I'd call the police. I lost my head. I didn't mean to kill her. There was no premeditation. But now I've concealed her body. I've shipped the trunk to my lodge. And you know, as well as I do, there's only one answer for that. I shouldn't have listened to you, Elaine. Think, darling.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'Shock (1946) Vincent Price, Lynn Bari, Frank Latimore' (1946), dialogue centers on \"No. She came up the back way. She wanted to surprise us, remember. You're not sorry. Are you? I wish I'd call the police. I lost my...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "dutch angle framing",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "shock1946_scene_2",
+      "movie_id": "shock1946",
+      "scene_number": 2,
+      "start_timecode": "00:21:25",
+      "end_timecode": "00:21:50",
+      "start_seconds": 1285.154,
+      "end_seconds": 1310.6795,
+      "duration_seconds": 25.525499999999994,
+      "video_filename": "shock1946_scene_2_25s_1080p.mp4",
+      "keyframe_filename": "shock1946_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/shock1946_scene_2_25s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/shock1946_scene_2_thumb.jpg",
+      "transcription": "She'll talk only if you let her. You mean too much to me. It's the only way out, Dick. It's the one and only way out for us. If I don't know Elaine, I've got to think.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'Shock (1946) Vincent Price, Lynn Bari, Frank Latimore' (1946), dialogue centers on \"She'll talk only if you let her. You mean too much to me. It's the only way out, Dick. It's the one and only way out for us. If I don't...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "dutch angle framing",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "shock1946_scene_3",
+      "movie_id": "shock1946",
+      "scene_number": 3,
+      "start_timecode": "00:32:51",
+      "end_timecode": "00:33:16",
+      "start_seconds": 1971.5897559999999,
+      "end_seconds": 1996.614756,
+      "duration_seconds": 25.02500000000009,
+      "video_filename": "shock1946_scene_3_25s_1080p.mp4",
+      "keyframe_filename": "shock1946_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/shock1946_scene_3_25s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/shock1946_scene_3_thumb.jpg",
+      "transcription": "Who's there? Why, Mr. Edwards, you shouldn't be in here. Come, I'll take you back. Don't I?",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, femme fatale.",
+      "synopsis": "In a fatalistic exchange from 'Shock (1946) Vincent Price, Lynn Bari, Frank Latimore' (1946), dialogue centers on \"Who's there? Why, Mr. Edwards, you shouldn't be in here. Come, I'll take you back. Don't I?\" framed against interrogation / standoff, femme fatale.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "femme fatale",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "femme fatale",
+        "dutch angle framing",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "kisstomorrowgoodbye1950_scene_2",
+      "movie_id": "kisstomorrowgoodbye1950",
+      "scene_number": 2,
+      "start_timecode": "00:18:04",
+      "end_timecode": "00:18:30",
+      "start_seconds": 1084.957756,
+      "end_seconds": 1110.733511,
+      "duration_seconds": 25.775755000000004,
+      "video_filename": "kisstomorrowgoodbye1950_scene_2_25s_1080p.mp4",
+      "keyframe_filename": "kisstomorrowgoodbye1950_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/kisstomorrowgoodbye1950_scene_2_25s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/kisstomorrowgoodbye1950_scene_2_thumb.jpg",
+      "transcription": "Oh, I'm alone. You're not alone, baby. You're not alone at all.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'Kiss Tomorrow Goodbye (1950) James Cagney, Ward Bond - Film Noir Full Movie' (1950), dialogue centers on \"Oh, I'm alone. You're not alone, baby. You're not alone at all.\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "dutch angle framing",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "kisstomorrowgoodbye1950_scene_3",
+      "movie_id": "kisstomorrowgoodbye1950",
+      "scene_number": 3,
+      "start_timecode": "00:18:36",
+      "end_timecode": "00:18:50",
+      "start_seconds": 1116.489256,
+      "end_seconds": 1130.253,
+      "duration_seconds": 13.763743999999974,
+      "video_filename": "kisstomorrowgoodbye1950_scene_3_13s_1080p.mp4",
+      "keyframe_filename": "kisstomorrowgoodbye1950_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/kisstomorrowgoodbye1950_scene_3_13s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/kisstomorrowgoodbye1950_scene_3_thumb.jpg",
+      "transcription": "But it's fine, I'm sorry.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, femme fatale.",
+      "synopsis": "In a paranoid exchange from 'Kiss Tomorrow Goodbye (1950) James Cagney, Ward Bond - Film Noir Full Movie' (1950), dialogue centers on \"But it's fine, I'm sorry.\" framed against fedora & trenchcoat, femme fatale.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "femme fatale",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "film noir",
+        "fedora & trenchcoat",
+        "femme fatale",
+        "dutch angle framing",
+        "paranoid"
       ]
     }
   ]
