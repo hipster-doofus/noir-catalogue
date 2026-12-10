@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T17:39:28.872774+00:00",
-  "total_movies": 213,
-  "total_scenes": 855,
+  "updated_at": "2026-12-10T19:12:49.598305+00:00",
+  "total_movies": 216,
+  "total_scenes": 864,
   "genre": "film noir",
   "source": "Internet Archive",
   "category": "feature_films",
@@ -2141,6 +2141,36 @@
       "video_url": "https://archive.org/download/kisstomorrowgoodbye1950/Kiss Tomorrow Goodbye  (1950, USA) Featuring James Cagney, Ward Bond  - Film Noir Full Movie.mp4",
       "license": "Open Archive",
       "description": "Kiss Tomorrow Goodbye is a 1950 film noir starring James Cagney, directed by Gordon Douglas, produced by William Cagney and based on the novel by Horace McCoy. The film was banned in Ohio as \"a sordid, sadistic presentation of brutality and an extreme presentation of crime with explicit steps in commission. Supporting Cagney are Luther Adler as a crooked lawyer, and Ward Bond and Barton MacLane as two crooked cops. Wikipedia: https://en.wikipedia.org/wiki/Kiss_Tomorrow_Goodbye_(film) Suggested Film Noirs: http://bit.ly/2tLevkl The Internet Archive is an excellent choice for entire full length Netflix & YouTube style uploads of drama, mystery, thriller & crime noir movies from the UK & USA for free. Download complete online British & American classic black & white films from the 1940s & 1950s."
+    },
+    {
+      "title": "Ruthless (1948) Dir: Edgar G. Ulmer, Starring Louis Hayward, Raymond Burr, Zachary Scott",
+      "year": 1948,
+      "director": "Unknown Director",
+      "archive_id": "ruthless1948",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/ruthless1948/Ruthless (1948, USA) Dir Edgar G. Ulmer Starring Raymond Burr, Zachary Scott - Film Noir Full Movie.mp4",
+      "license": "Open Archive",
+      "description": "\u00a0 Ruthless is a 1948 American drama Film Noir directed by Edgar G. Ulmer starring Raymond Burr, Zachary Scott, Sydney Greenstreet, Louis Hayward, Diana Lynn. \u00a0 Some may not consider Ruthless to be a fully qualified noir but in actuality, it contains many of the characteristics generally found in movies of this type such as: use of shadows, cutting dialogue, flashbacks, inhumanity, corruption, fatal ending, and so on. \u00a0 Find out more about the movie here ."
+    },
+    {
+      "title": "Sleep, My Love (1948, USA) Directed by Douglas Sirk, Featuring Claudette Colbert, Robert Cummings, Don Ameche, Raymond Burr",
+      "year": 1948,
+      "director": "Unknown Director",
+      "archive_id": "sleepmylove1948",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/sleepmylove1948/Sleep, My Love (1948)  Claudette Colbert, Robert Cummings, Don Ameche, Rita Johnson_x264.ia.mp4",
+      "license": "Open Archive",
+      "description": "Sleep, My Love is a 1948 American film noir directed by Douglas Sirk and starring Claudette Colbert, Robert Cummings, Raymond Burr and Don Ameche. Wikipedia: https://en.wikipedia.org/wiki/Sleep,_My_Love Suggested Film Noirs: http://bit.ly/2tLevkl The Internet Archive is an excellent choice for entire full length Netflix & YouTube style uploads of drama, mystery, thriller & crime noir movies from the UK & USA for free. Download complete online British & American classic black & white films from the 1940s & 1950s."
+    },
+    {
+      "title": "Walk A Crooked Mile (1948, USA) Louis Hayward, Dennis O' Keefe - Film Noir Full Movie",
+      "year": 1948,
+      "director": "Unknown Director",
+      "archive_id": "walkacrookedmile1948_202002",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/walkacrookedmile1948_202002/Walk a Crooked Mile (1948, USA) Featuring Louis Hayward, Dennis O'Keefe - Film Noir Full Movie.mp4",
+      "license": "Open Archive",
+      "description": "Walk a Crooked Mile is a 1948 anti-communist film noir crime film directed by Gordon Douglas and starring Louis Hayward, Dennis O'Keefe, Raymond Burr.The film was originally titled FBI vs Scotland Yard but this was changed at the request of J. Edgar Hoover. Wikipedia: https://en.wikipedia.org/wiki/Walk_a_Crooked_Mile#Cast Suggested Film Noirs: http://bit.ly/2tLevkl The Internet Archive is an excellent choice for entire full length Netflix & YouTube style uploads of drama, mystery, thriller & crime noir movies from the UK & USA for free. Download complete online British & American classic black & white films from the 1940s & 1950s."
     }
   ],
   "scenes": [
@@ -26549,6 +26579,276 @@
         "fedora & trenchcoat",
         "femme fatale",
         "dutch angle framing",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "ruthless1948_scene_1",
+      "movie_id": "ruthless1948",
+      "scene_number": 1,
+      "start_timecode": "00:21:29",
+      "end_timecode": "00:21:57",
+      "start_seconds": 1289.05,
+      "end_seconds": 1317.953875,
+      "duration_seconds": 28.903875,
+      "video_filename": "ruthless1948_scene_1_28s_1080p.mp4",
+      "keyframe_filename": "ruthless1948_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/ruthless1948_scene_1_28s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/ruthless1948_scene_1_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a wide atmospheric establishing shot showing deep architectural shadows, accented by fedora & trenchcoat, femme fatale.",
+      "synopsis": "An atmospheric 29-second sequence from 'Ruthless (1948) Dir: Edgar G. Ulmer, Starring Louis Hayward, Raymond Burr, Zachary Scott' (1948) driven by fedora & trenchcoat, femme fatale and a fatalistic tone.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "femme fatale",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "fedora & trenchcoat",
+        "femme fatale",
+        "telephone / late-night call",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "ruthless1948_scene_2",
+      "movie_id": "ruthless1948",
+      "scene_number": 2,
+      "start_timecode": "00:26:22",
+      "end_timecode": "00:27:14",
+      "start_seconds": 1582.968625,
+      "end_seconds": 1634.019625,
+      "duration_seconds": 51.051000000000045,
+      "video_filename": "ruthless1948_scene_2_51s_1080p.mp4",
+      "keyframe_filename": "ruthless1948_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/ruthless1948_scene_2_51s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/ruthless1948_scene_2_thumb.jpg",
+      "transcription": "Hi, Hoss. Hello, Vic. Well, I join you for a breath of air. Come out this way, it's quiet. It's good to have you home, Vic. It's good to be home. How was Dartmouth? Well, if I'd signed kind of disloyal, I'd wish I'd stayed here and gone to Harvard. And your father, a darkness man? I'd have seen Martha more often. Did you notice tonight? No, just what? She wasn't wearing my fraternity pen. Oh, maybe I've been away so long that we've drifted apart. Of course, some people would say that it was just a boy and girl affair when I left for college. Maybe she feels that way. I don't know. I've done everything I can. I ride every week. Doesn't she answer you? If you can call them answers. But she doesn't tell me where I stand. I tell you, Hoss, I can't study because of her. I'm way behind in my subjects. Why don't you have a talk with her? I can't.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'Ruthless (1948) Dir: Edgar G. Ulmer, Starring Louis Hayward, Raymond Burr, Zachary Scott' (1948), dialogue centers on \"Hi, Hoss. Hello, Vic. Well, I join you for a breath of air. Come out this way, it's quiet. It's good to have you home, Vic. It's good to...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "ruthless1948_scene_3",
+      "movie_id": "ruthless1948",
+      "scene_number": 3,
+      "start_timecode": "00:28:57",
+      "end_timecode": "00:29:17",
+      "start_seconds": 1737.74825,
+      "end_seconds": 1757.26775,
+      "duration_seconds": 19.519499999999994,
+      "video_filename": "ruthless1948_scene_3_19s_1080p.mp4",
+      "keyframe_filename": "ruthless1948_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/ruthless1948_scene_3_19s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/ruthless1948_scene_3_thumb.jpg",
+      "transcription": "Or he's dying. And I was thinking of transferring to Harvard. Well, Hossant, the case of the best men wins. I guess you're it. Say you're happy for us, Vic. Promise me you'll see us often.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'Ruthless (1948) Dir: Edgar G. Ulmer, Starring Louis Hayward, Raymond Burr, Zachary Scott' (1948), dialogue centers on \"Or he's dying. And I was thinking of transferring to Harvard. Well, Hossant, the case of the best men wins. I guess you're it. Say...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "sleepmylove1948_scene_1",
+      "movie_id": "sleepmylove1948",
+      "scene_number": 1,
+      "start_timecode": "00:08:37",
+      "end_timecode": "00:09:20",
+      "start_seconds": 517.25,
+      "end_seconds": 560.875,
+      "duration_seconds": 43.625,
+      "video_filename": "sleepmylove1948_scene_1_43s_1080p.mp4",
+      "keyframe_filename": "sleepmylove1948_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/sleepmylove1948_scene_1_43s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/sleepmylove1948_scene_1_thumb.jpg",
+      "transcription": "Terribly sorry, Sergeant, getting up with this unearthly arm. That's all right, Mr. Courtland. Happens all the time in the best of cities. Well, I'll be running alone. And take care of that arm of yours. But, oh, yes, thank you very much. You've been very kind. I'm really quite all right now, thank you. You mustn't let me keep you. Are you sure, honey, because I wouldn't mind in the least? I really wouldn't. Oh, yes, I'm quite sure. Thank you again. Goodbye.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, femme fatale.",
+      "synopsis": "In a paranoid exchange from 'Sleep, My Love (1948, USA) Directed by Douglas Sirk, Featuring Claudette Colbert, Robert Cummings, Don Ameche, Raymond Burr' (1948), dialogue centers on \"Terribly sorry, Sergeant, getting up with this unearthly arm. That's all right, Mr. Courtland. Happens all the time in the best of...\" framed against interrogation / standoff, femme fatale.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "femme fatale",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "sleepmylove1948_scene_2",
+      "movie_id": "sleepmylove1948",
+      "scene_number": 2,
+      "start_timecode": "00:12:18",
+      "end_timecode": "00:12:46",
+      "start_seconds": 738.0,
+      "end_seconds": 766.125,
+      "duration_seconds": 28.125,
+      "video_filename": "sleepmylove1948_scene_2_28s_1080p.mp4",
+      "keyframe_filename": "sleepmylove1948_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/sleepmylove1948_scene_2_28s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/sleepmylove1948_scene_2_thumb.jpg",
+      "transcription": "I'm going with you. I'm going with you. Call me when you're coming, Bobby. I'll meet you with a couple of attacks. Yes, yes, I will. Don't forget what I told you. No one, uh, Barbie and I were gone. Go. No. magazine. Anything. Perhaps coffee. No coffee, thanks.",
+      "visual_description": "Features a wide atmospheric establishing shot showing deep architectural shadows, accented by dutch angle framing, cigarette smoke.",
+      "synopsis": "In a melancholic exchange from 'Sleep, My Love (1948, USA) Directed by Douglas Sirk, Featuring Claudette Colbert, Robert Cummings, Don Ameche, Raymond Burr' (1948), dialogue centers on \"I'm going with you. I'm going with you. Call me when you're coming, Bobby. I'll meet you with a couple of attacks. Yes, yes, I will....\" framed against dutch angle framing, cigarette smoke.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "dutch angle framing",
+        "cigarette smoke",
+        "femme fatale"
+      ],
+      "tags": [
+        "film noir",
+        "dutch angle framing",
+        "cigarette smoke",
+        "femme fatale",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "sleepmylove1948_scene_3",
+      "movie_id": "sleepmylove1948",
+      "scene_number": 3,
+      "start_timecode": "00:19:58",
+      "end_timecode": "00:20:08",
+      "start_seconds": 1198.125,
+      "end_seconds": 1208.625,
+      "duration_seconds": 10.5,
+      "video_filename": "sleepmylove1948_scene_3_10s_1080p.mp4",
+      "keyframe_filename": "sleepmylove1948_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/sleepmylove1948_scene_3_10s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/sleepmylove1948_scene_3_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, telephone / late-night call.",
+      "synopsis": "An atmospheric 10-second sequence from 'Sleep, My Love (1948, USA) Directed by Douglas Sirk, Featuring Claudette Colbert, Robert Cummings, Don Ameche, Raymond Burr' (1948) driven by femme fatale, telephone / late-night call and a melancholic tone.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "telephone / late-night call",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "telephone / late-night call",
+        "interrogation / standoff",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "walkacrookedmile1948_202002_scene_1",
+      "movie_id": "walkacrookedmile1948_202002",
+      "scene_number": 1,
+      "start_timecode": "00:28:46",
+      "end_timecode": "00:29:18",
+      "start_seconds": 1726.25,
+      "end_seconds": 1758.5,
+      "duration_seconds": 32.25,
+      "video_filename": "walkacrookedmile1948_202002_scene_1_32s_1080p.mp4",
+      "keyframe_filename": "walkacrookedmile1948_202002_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/walkacrookedmile1948_202002_scene_1_32s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/walkacrookedmile1948_202002_scene_1_thumb.jpg",
+      "transcription": "There, they established the fact that the painting was consigned to London, England. They decided not to intercept this painting. They reasoned that such an act would be certain to alarm Braun before his contacts at Lakeview could be uncovered. That same afternoon, Igor Braun packed his bags for what seemed an extended journey. He went to the San Francisco airport and boarded a plane for Los Angeles.",
+      "visual_description": "Features a wide atmospheric establishing shot showing deep architectural shadows, accented by fedora & trenchcoat, femme fatale.",
+      "synopsis": "In a fatalistic exchange from 'Walk A Crooked Mile (1948, USA) Louis Hayward, Dennis O' Keefe - Film Noir Full Movie' (1948), dialogue centers on \"There, they established the fact that the painting was consigned to London, England. They decided not to intercept this painting. They...\" framed against fedora & trenchcoat, femme fatale.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "femme fatale",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "fedora & trenchcoat",
+        "femme fatale",
+        "telephone / late-night call",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "walkacrookedmile1948_202002_scene_2",
+      "movie_id": "walkacrookedmile1948_202002",
+      "scene_number": 2,
+      "start_timecode": "00:33:36",
+      "end_timecode": "00:33:46",
+      "start_seconds": 2016.25,
+      "end_seconds": 2026.5,
+      "duration_seconds": 10.25,
+      "video_filename": "walkacrookedmile1948_202002_scene_2_10s_1080p.mp4",
+      "keyframe_filename": "walkacrookedmile1948_202002_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/walkacrookedmile1948_202002_scene_2_10s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/walkacrookedmile1948_202002_scene_2_thumb.jpg",
+      "transcription": "Since that time, another formula has found its way in the wrong hands. Until a week ago, this formula had not been conceived.",
+      "visual_description": "Features a wide atmospheric establishing shot showing deep architectural shadows, accented by telephone / late-night call, interrogation / standoff.",
+      "synopsis": "In a paranoid exchange from 'Walk A Crooked Mile (1948, USA) Louis Hayward, Dennis O' Keefe - Film Noir Full Movie' (1948), dialogue centers on \"Since that time, another formula has found its way in the wrong hands. Until a week ago, this formula had not been conceived.\" framed against telephone / late-night call, interrogation / standoff.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "telephone / late-night call",
+        "interrogation / standoff",
+        "femme fatale"
+      ],
+      "tags": [
+        "film noir",
+        "telephone / late-night call",
+        "interrogation / standoff",
+        "femme fatale",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "walkacrookedmile1948_202002_scene_3",
+      "movie_id": "walkacrookedmile1948_202002",
+      "scene_number": 3,
+      "start_timecode": "00:37:25",
+      "end_timecode": "00:37:34",
+      "start_seconds": 2245.875,
+      "end_seconds": 2254.625,
+      "duration_seconds": 8.75,
+      "video_filename": "walkacrookedmile1948_202002_scene_3_8s_1080p.mp4",
+      "keyframe_filename": "walkacrookedmile1948_202002_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/walkacrookedmile1948_202002_scene_3_8s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/walkacrookedmile1948_202002_scene_3_thumb.jpg",
+      "transcription": "through which they could observe and photograph every move made at the Friday conference, but which could not be seen through from the conference room side.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, telephone / late-night call.",
+      "synopsis": "In a paranoid exchange from 'Walk A Crooked Mile (1948, USA) Louis Hayward, Dennis O' Keefe - Film Noir Full Movie' (1948), dialogue centers on \"through which they could observe and photograph every move made at the Friday conference, but which could not be seen through from the...\" framed against interrogation / standoff, telephone / late-night call.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "femme fatale"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "femme fatale",
         "paranoid"
       ]
     }
