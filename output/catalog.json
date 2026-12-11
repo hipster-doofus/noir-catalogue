@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-10T19:12:49.598305+00:00",
-  "total_movies": 216,
-  "total_scenes": 864,
+  "updated_at": "2026-12-11T20:28:31.755390+00:00",
+  "total_movies": 219,
+  "total_scenes": 873,
   "genre": "film noir",
   "source": "Internet Archive",
   "category": "feature_films",
@@ -2171,6 +2171,36 @@
       "video_url": "https://archive.org/download/walkacrookedmile1948_202002/Walk a Crooked Mile (1948, USA) Featuring Louis Hayward, Dennis O'Keefe - Film Noir Full Movie.mp4",
       "license": "Open Archive",
       "description": "Walk a Crooked Mile is a 1948 anti-communist film noir crime film directed by Gordon Douglas and starring Louis Hayward, Dennis O'Keefe, Raymond Burr.The film was originally titled FBI vs Scotland Yard but this was changed at the request of J. Edgar Hoover. Wikipedia: https://en.wikipedia.org/wiki/Walk_a_Crooked_Mile#Cast Suggested Film Noirs: http://bit.ly/2tLevkl The Internet Archive is an excellent choice for entire full length Netflix & YouTube style uploads of drama, mystery, thriller & crime noir movies from the UK & USA for free. Download complete online British & American classic black & white films from the 1940s & 1950s."
+    },
+    {
+      "title": "Big Town After Dark (1947, USA) Phillip Reed, Hillary Brooke - Film Noir Full Movie",
+      "year": 1947,
+      "director": "Unknown Director",
+      "archive_id": "bigtownafterdark1947_202002",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/bigtownafterdark1947_202002/Big Town After Dark (1947, USA) Featuring Phillip Reed, Hillary Brooks - Film Noir Full Movie (2).mp4",
+      "license": "Open Archive",
+      "description": "Big Town After Dark is a 1947 American film noir drama film directed by William C. Thomas and written by Whitman Chambers. The film stars Phillip Reed, Hillary Brooke, Richard Travis, Ann Gillis, Vince Barnett, Joe Sawyer and Robert Kent. Wikipedia: https://en.wikipedia.org/wiki/Big_Town_After_Dark Suggested Film Noirs: http://bit.ly/2tLevkl The Internet Archive is an excellent choice for entire full length Netflix & YouTube style uploads of drama, mystery, thriller & crime noir movies from the UK & USA for free. Download complete online British & American classic black & white films from the 1940s & 1950s."
+    },
+    {
+      "title": "The Lady from Shanghai (1947) Orson Welles, Rita Hayworth, Everett Sloane",
+      "year": 1947,
+      "director": "Unknown Director",
+      "archive_id": "the-lady-from-shanghai-1947",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/the-lady-from-shanghai-1947/The Lady from Shanghai 1947   Rita Hayworth, Orson Welles, Everett Sloane, Ted de Corsia, Glenn Anders, Director_ Orson Welles (uncredited)_x264.ia.mp4",
+      "license": "Open Archive",
+      "description": "\u00a0 The Lady from Shanghai is a 1947 American FILM NOlR directed by Orson Welles and starring Welles, his estranged wife Rita Hayworth, and Everett Sloane. It is based on the novel If I Die Before I Wake by Sherwood King. \u00a0 Although it initially received mixed reviews, it has grown in stature over the years, and many critics have praised its set designs and camerawork. In 2018, it was selected for the United States National Film Registry as \"culturally, historically, or aesthetically significant You can find out more about this movie from Wikipedia . A detailed article from online blog Film Noir Board may still be available. \u00a0"
+    },
+    {
+      "title": "Father Brown The Detective (1954 Mys. Detec. Alec Guiness)",
+      "year": 1954,
+      "director": "Producer: Paul Finder Moss (producer, as Paul F. Moss) / Director: Robert Hamer/ Writers: G.K. Chesterton (stories),Thelma Schnee (adaptation), Robert Hamer(screenplay) / Starring: Alec Guiness, Joan Greenwood, Peter Finch",
+      "archive_id": "father-brown-the-detective-1954-mys.-detec.-alec-guiness",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/father-brown-the-detective-1954-mys.-detec.-alec-guiness/Father Brown The Detective (1954 Mys.Detec. Alec Guiness).ia.mp4",
+      "license": "Open Archive",
+      "description": "PLOT : Works of art are disappearing, stolen by a master thief, a master of disguise. Father Brown has two goals: to catch the thief and to save his soul. --IMDb TRIVIA : 01) Sir Alec Guinness was spotted in costume while walking home through the French countryside. A young boy ran up to him, yelling \"Mon p\u00e8re! Mon p\u00e8re!\" (\"My father! My father!\") Guinness did not speak French, so he could not correct his mistake, but was touched that the boy apparently immediately bonded to him on the assumption that he was a priest. Soon after this movie was released, Guinness converted to Catholicism. 02) Loosly based on the short story \"The Blue Cross\" by G.K. Chesterton (1874-1936) first published in 1910. 03) The parable about the woman and the onion Fr. Brown relates to Flambeau is from \"The Brothers Karamazov\" by Fyodor Dosteovsky (1821-1881) .--IMDb **Uploaded for educational purposes only; I own zero rights to this film and receive zero for the upload, other than the joy of sharing a great movie with all present & future generations.--def gp - ddh**"
     }
   ],
   "scenes": [
@@ -26850,6 +26880,276 @@
         "telephone / late-night call",
         "femme fatale",
         "paranoid"
+      ]
+    },
+    {
+      "scene_id": "bigtownafterdark1947_202002_scene_1",
+      "movie_id": "bigtownafterdark1947_202002",
+      "scene_number": 1,
+      "start_timecode": "00:31:13",
+      "end_timecode": "00:31:42",
+      "start_seconds": 1873.955956,
+      "end_seconds": 1902.684685,
+      "duration_seconds": 28.72872899999993,
+      "video_filename": "bigtownafterdark1947_202002_scene_1_28s_1080p.mp4",
+      "keyframe_filename": "bigtownafterdark1947_202002_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/bigtownafterdark1947_202002_scene_1_28s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/bigtownafterdark1947_202002_scene_1_thumb.jpg",
+      "transcription": "Okay, Susan, start talking. About Steve? Oh, I think he's wonderful. You didn't mind if I was taking the outline, did you? Why should I mind? Well, I thought maybe there was an understanding between you two or more. What I'm understanding between me and Steve is that I'm quitting 13 days from today. Susan, would you be interested in knowing that your night with Mona Lawrence cost Mr. Peabody $50,000? Never mind. Well, I don't see what I did that was wrong.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'Big Town After Dark (1947, USA) Phillip Reed, Hillary Brooke - Film Noir Full Movie' (1947), dialogue centers on \"Okay, Susan, start talking. About Steve? Oh, I think he's wonderful. You didn't mind if I was taking the outline, did you? Why should I...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "bigtownafterdark1947_202002_scene_2",
+      "movie_id": "bigtownafterdark1947_202002",
+      "scene_number": 2,
+      "start_timecode": "00:33:07",
+      "end_timecode": "00:33:18",
+      "start_seconds": 1987.0690690000001,
+      "end_seconds": 1998.08008,
+      "duration_seconds": 11.01101099999994,
+      "video_filename": "bigtownafterdark1947_202002_scene_2_11s_1080p.mp4",
+      "keyframe_filename": "bigtownafterdark1947_202002_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/bigtownafterdark1947_202002_scene_2_11s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/bigtownafterdark1947_202002_scene_2_thumb.jpg",
+      "transcription": "Excuse me a minute. Now young lady, just exactly what happened last night.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'Big Town After Dark (1947, USA) Phillip Reed, Hillary Brooke - Film Noir Full Movie' (1947), dialogue centers on \"Excuse me a minute. Now young lady, just exactly what happened last night.\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "nightclub / jazz bar"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "nightclub / jazz bar",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "bigtownafterdark1947_202002_scene_3",
+      "movie_id": "bigtownafterdark1947_202002",
+      "scene_number": 3,
+      "start_timecode": "00:33:38",
+      "end_timecode": "00:33:52",
+      "start_seconds": 2018.900901,
+      "end_seconds": 2032.314314,
+      "duration_seconds": 13.413412999999991,
+      "video_filename": "bigtownafterdark1947_202002_scene_3_13s_1080p.mp4",
+      "keyframe_filename": "bigtownafterdark1947_202002_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/bigtownafterdark1947_202002_scene_3_13s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/bigtownafterdark1947_202002_scene_3_thumb.jpg",
+      "transcription": "And I spent most of the time telling her about my new job, so there it is. You should have phoned the office this morning instead of sitting around chatting with your friend. I never seem to do anything right. It wasn't your fault, forget it. It was my fault, and I'll never forget it.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a melancholic exchange from 'Big Town After Dark (1947, USA) Phillip Reed, Hillary Brooke - Film Noir Full Movie' (1947), dialogue centers on \"And I spent most of the time telling her about my new job, so there it is. You should have phoned the office this morning instead of...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "the-lady-from-shanghai-1947_scene_1",
+      "movie_id": "the-lady-from-shanghai-1947",
+      "scene_number": 1,
+      "start_timecode": "00:33:23",
+      "end_timecode": "00:33:48",
+      "start_seconds": 2003.375,
+      "end_seconds": 2028.375,
+      "duration_seconds": 25.0,
+      "video_filename": "the-lady-from-shanghai-1947_scene_1_25s_1080p.mp4",
+      "keyframe_filename": "the-lady-from-shanghai-1947_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/the-lady-from-shanghai-1947_scene_1_25s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/the-lady-from-shanghai-1947_scene_1_thumb.jpg",
+      "transcription": "That is a fair face to the land, surely, but you can't hide the hunger and guilt. It's a bright, guilty world. Where's you, baby? What's your guess, Michael? Think the world's coming to an end?",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, dutch angle framing.",
+      "synopsis": "In a fatalistic exchange from 'The Lady from Shanghai (1947) Orson Welles, Rita Hayworth, Everett Sloane' (1947), dialogue centers on \"That is a fair face to the land, surely, but you can't hide the hunger and guilt. It's a bright, guilty world. Where's you, baby? What's...\" framed against femme fatale, dutch angle framing.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "dutch angle framing",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "dutch angle framing",
+        "fedora & trenchcoat",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "the-lady-from-shanghai-1947_scene_2",
+      "movie_id": "the-lady-from-shanghai-1947",
+      "scene_number": 2,
+      "start_timecode": "00:39:45",
+      "end_timecode": "00:40:00",
+      "start_seconds": 2385.125,
+      "end_seconds": 2400.625,
+      "duration_seconds": 15.5,
+      "video_filename": "the-lady-from-shanghai-1947_scene_2_15s_1080p.mp4",
+      "keyframe_filename": "the-lady-from-shanghai-1947_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/the-lady-from-shanghai-1947_scene_2_15s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/the-lady-from-shanghai-1947_scene_2_thumb.jpg",
+      "transcription": "The car's down there. Mr. Banister's waiting to take you into the city. To San Francisco. But you're not going with him. You're going with me. Michael.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, femme fatale.",
+      "synopsis": "In a melancholic exchange from 'The Lady from Shanghai (1947) Orson Welles, Rita Hayworth, Everett Sloane' (1947), dialogue centers on \"The car's down there. Mr. Banister's waiting to take you into the city. To San Francisco. But you're not going with him. You're going...\" framed against fedora & trenchcoat, femme fatale.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "femme fatale",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "film noir",
+        "fedora & trenchcoat",
+        "femme fatale",
+        "dutch angle framing",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "the-lady-from-shanghai-1947_scene_3",
+      "movie_id": "the-lady-from-shanghai-1947",
+      "scene_number": 3,
+      "start_timecode": "00:41:56",
+      "end_timecode": "00:42:18",
+      "start_seconds": 2516.75,
+      "end_seconds": 2538.125,
+      "duration_seconds": 21.375,
+      "video_filename": "the-lady-from-shanghai-1947_scene_3_21s_1080p.mp4",
+      "keyframe_filename": "the-lady-from-shanghai-1947_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/the-lady-from-shanghai-1947_scene_3_21s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/the-lady-from-shanghai-1947_scene_3_thumb.jpg",
+      "transcription": "What for? $5,000. I thought I'd take a girl on a sailor on quite a nice little trip. I'll meet you at your office. Do. It's a little paper I'd like you to sign. There's nothing very binding or important, really. Just a confession of murder. Here's to crime.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, interrogation / standoff.",
+      "synopsis": "In a paranoid exchange from 'The Lady from Shanghai (1947) Orson Welles, Rita Hayworth, Everett Sloane' (1947), dialogue centers on \"What for? $5,000. I thought I'd take a girl on a sailor on quite a nice little trip. I'll meet you at your office. Do. It's a little...\" framed against fedora & trenchcoat, interrogation / standoff.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "femme fatale"
+      ],
+      "tags": [
+        "film noir",
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "femme fatale",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "father-brown-the-detective-1954-mys.-detec.-alec-guiness_scene_1",
+      "movie_id": "father-brown-the-detective-1954-mys.-detec.-alec-guiness",
+      "scene_number": 1,
+      "start_timecode": "00:18:41",
+      "end_timecode": "00:19:05",
+      "start_seconds": 1121.3146219999999,
+      "end_seconds": 1145.338622,
+      "duration_seconds": 24.024,
+      "video_filename": "father-brown-the-detective-1954-mys.-detec.-alec-guiness_scene_1_24s_1080p.mp4",
+      "keyframe_filename": "father-brown-the-detective-1954-mys.-detec.-alec-guiness_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/father-brown-the-detective-1954-mys.-detec.-alec-guiness_scene_1_24s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/father-brown-the-detective-1954-mys.-detec.-alec-guiness_scene_1_thumb.jpg",
+      "transcription": "Well, the brown, brawling, and on Sunday. Sunday is the only day Charlie finds his convenient to give me instruction. Well, I'm done with the track week, do you see? A not unprofitable occupation you will observe.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, femme fatale.",
+      "synopsis": "In a fatalistic exchange from 'Father Brown The Detective (1954 Mys. Detec. Alec Guiness)' (1954), dialogue centers on \"Well, the brown, brawling, and on Sunday. Sunday is the only day Charlie finds his convenient to give me instruction. Well, I'm done...\" framed against fedora & trenchcoat, femme fatale.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "femme fatale",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "film noir",
+        "fedora & trenchcoat",
+        "femme fatale",
+        "dutch angle framing",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "father-brown-the-detective-1954-mys.-detec.-alec-guiness_scene_2",
+      "movie_id": "father-brown-the-detective-1954-mys.-detec.-alec-guiness",
+      "scene_number": 2,
+      "start_timecode": "00:25:37",
+      "end_timecode": "00:26:01",
+      "start_seconds": 1537.855756,
+      "end_seconds": 1561.129,
+      "duration_seconds": 23.273243999999977,
+      "video_filename": "father-brown-the-detective-1954-mys.-detec.-alec-guiness_scene_2_23s_1080p.mp4",
+      "keyframe_filename": "father-brown-the-detective-1954-mys.-detec.-alec-guiness_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/father-brown-the-detective-1954-mys.-detec.-alec-guiness_scene_2_23s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/father-brown-the-detective-1954-mys.-detec.-alec-guiness_scene_2_thumb.jpg",
+      "transcription": "Don't get a bit choppy further out! Don't share the sufferings about whether...",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'Father Brown The Detective (1954 Mys. Detec. Alec Guiness)' (1954), dialogue centers on \"Don't get a bit choppy further out! Don't share the sufferings about whether...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "father-brown-the-detective-1954-mys.-detec.-alec-guiness_scene_3",
+      "movie_id": "father-brown-the-detective-1954-mys.-detec.-alec-guiness",
+      "scene_number": 3,
+      "start_timecode": "00:27:48",
+      "end_timecode": "00:28:23",
+      "start_seconds": 1668.986756,
+      "end_seconds": 1703.521256,
+      "duration_seconds": 34.53449999999998,
+      "video_filename": "father-brown-the-detective-1954-mys.-detec.-alec-guiness_scene_3_34s_1080p.mp4",
+      "keyframe_filename": "father-brown-the-detective-1954-mys.-detec.-alec-guiness_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/father-brown-the-detective-1954-mys.-detec.-alec-guiness_scene_3_34s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/father-brown-the-detective-1954-mys.-detec.-alec-guiness_scene_3_thumb.jpg",
+      "transcription": "Sir, our father seemed disturbed father by that gentleman. He told me he was a motor sales Very looks as if he might be if what motor salesman would agree that the Jaguar has a single downdraft carburetor Keep moving, please. I'm afraid that particular headers escapes me There never was a Martin except with twin horizontal automatic choke carburetters. No, no It's not what he pretends to be Well, I should let it alarm you keep moving, please turn back the gangway",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, femme fatale.",
+      "synopsis": "In a fatalistic exchange from 'Father Brown The Detective (1954 Mys. Detec. Alec Guiness)' (1954), dialogue centers on \"Sir, our father seemed disturbed father by that gentleman. He told me he was a motor sales Very looks as if he might be if what motor...\" framed against fedora & trenchcoat, femme fatale.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "femme fatale",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "fedora & trenchcoat",
+        "femme fatale",
+        "interrogation / standoff",
+        "fatalistic"
       ]
     }
   ]
