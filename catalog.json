@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-11T20:28:31.755390+00:00",
-  "total_movies": 219,
-  "total_scenes": 873,
+  "updated_at": "2026-12-12T19:15:23.402521+00:00",
+  "total_movies": 222,
+  "total_scenes": 882,
   "genre": "film noir",
   "source": "Internet Archive",
   "category": "feature_films",
@@ -2201,6 +2201,36 @@
       "video_url": "https://archive.org/download/father-brown-the-detective-1954-mys.-detec.-alec-guiness/Father Brown The Detective (1954 Mys.Detec. Alec Guiness).ia.mp4",
       "license": "Open Archive",
       "description": "PLOT : Works of art are disappearing, stolen by a master thief, a master of disguise. Father Brown has two goals: to catch the thief and to save his soul. --IMDb TRIVIA : 01) Sir Alec Guinness was spotted in costume while walking home through the French countryside. A young boy ran up to him, yelling \"Mon p\u00e8re! Mon p\u00e8re!\" (\"My father! My father!\") Guinness did not speak French, so he could not correct his mistake, but was touched that the boy apparently immediately bonded to him on the assumption that he was a priest. Soon after this movie was released, Guinness converted to Catholicism. 02) Loosly based on the short story \"The Blue Cross\" by G.K. Chesterton (1874-1936) first published in 1910. 03) The parable about the woman and the onion Fr. Brown relates to Flambeau is from \"The Brothers Karamazov\" by Fyodor Dosteovsky (1821-1881) .--IMDb **Uploaded for educational purposes only; I own zero rights to this film and receive zero for the upload, other than the joy of sharing a great movie with all present & future generations.--def gp - ddh**"
+    },
+    {
+      "title": "Open Secret",
+      "year": 1948,
+      "director": "Harry Brandt Productions",
+      "archive_id": "OpenSecret",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/OpenSecret/Open Secret (1948).mp4",
+      "license": "Open Archive",
+      "description": "Title: Open Secret Summary: Newlyweds come to visit groom's friend, only to discover him missing; and their investigation uncovers evidence of a ring of anti-semites terrorizing the neighborhood. Directed by: John Reinhardt Actors: John Ireland, Jane Randolph, Sheldon Leonard Production Company: Harry Brandt Productions Release Date: 14 February 1948 (USA) Aspect Ratio: 1.37 : 1 Newlyweds come to visit groom's friend, only to discover him missing; and their investigation uncovers evidence of a ring of anti-semites terrorizing the neighborhood."
+    },
+    {
+      "title": "Beware, My Lovely (1952) Ida Lupino, Robert Ryan - Film Noir Full Movie",
+      "year": 1952,
+      "director": "Unknown Director",
+      "archive_id": "bewaremylovely1952_202001",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/bewaremylovely1952_202001/Beware, My Lovely  (1952, USA) Featuring Ida Lupino, Robert Ryan - Film Noir Full Movie.mp4",
+      "license": "Open Archive",
+      "description": "Beware, My Lovely is a 1952 film noir crime film directed by Harry Horner starring Ida Lupino, Robert Ryan and Taylor Holmes. the film is based on the 1950 play The Man by Mel Dinelli who also wrote the screenplay Wikipedia: https://en.wikipedia.org/wiki/Beware,_My_Lovely Suggested Film Noirs: http://bit.ly/2tLevkl The Internet Archive is an excellent choice for entire full length Netflix & YouTube style uploads of drama, mystery, thriller & crime noir movies from the UK & USA for free. Download complete online British & American classic black & white films from the 1940s & 1950s."
+    },
+    {
+      "title": "Odds Against Tomorrow (1959) Harry Belafonte, Robert Ryan, Gloria Grahame, Shelley Winters",
+      "year": 1959,
+      "director": "Unknown Director",
+      "archive_id": "oddsagainsttomorrow1959",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/oddsagainsttomorrow1959/Odds Against Tomorrow  (1959, USA) Featuring Harry Belafonte. - Film Noir Full Movie.mp4",
+      "license": "Open Archive",
+      "description": "Odds Against Tomorrow is a 1959 film noir produced and directed by Robert Wise and starring Harry Belafonte, Robert Ryan, Gloria Grahame, Shelley Winters. He selected Abraham Polonsky to write the script, which is based on a novel of the same name by William P. McGivern. Blacklisted in those years, Polonsky had to use a front and John O. Killens was credited. Polonsky's screenwriting credit was restored in 1996 in his own name. Wikipedia: https://en.wikipedia.org/wiki/Odds_Against_Tomorrow Suggested Film Noirs: http://bit.ly/2tLevkl The Internet Archive is an excellent choice for entire full length Netflix & YouTube style uploads of drama, mystery, thriller & crime noir movies from the UK & USA for free. Download complete online British & American classic black & white films from the 1940s & 1950s."
     }
   ],
   "scenes": [
@@ -27149,6 +27179,276 @@
         "fedora & trenchcoat",
         "femme fatale",
         "interrogation / standoff",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "OpenSecret_scene_1",
+      "movie_id": "OpenSecret",
+      "scene_number": 1,
+      "start_timecode": "00:09:37",
+      "end_timecode": "00:09:58",
+      "start_seconds": 577.584263,
+      "end_seconds": 598.725135,
+      "duration_seconds": 21.140871999999995,
+      "video_filename": "OpenSecret_scene_1_21s_1080p.mp4",
+      "keyframe_filename": "OpenSecret_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/OpenSecret_scene_1_21s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/OpenSecret_scene_1_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by telephone / late-night call, interrogation / standoff.",
+      "synopsis": "An atmospheric 21-second sequence from 'Open Secret' (1948) driven by telephone / late-night call, interrogation / standoff and a melancholic tone.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "telephone / late-night call",
+        "interrogation / standoff",
+        "cigarette smoke"
+      ],
+      "tags": [
+        "film noir",
+        "telephone / late-night call",
+        "interrogation / standoff",
+        "cigarette smoke",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "OpenSecret_scene_2",
+      "movie_id": "OpenSecret",
+      "scene_number": 2,
+      "start_timecode": "00:11:52",
+      "end_timecode": "00:12:07",
+      "start_seconds": 712.5451869999999,
+      "end_seconds": 727.774631,
+      "duration_seconds": 15.229444,
+      "video_filename": "OpenSecret_scene_2_15s_1080p.mp4",
+      "keyframe_filename": "OpenSecret_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/OpenSecret_scene_2_15s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/OpenSecret_scene_2_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "An atmospheric 15-second sequence from 'Open Secret' (1948) driven by femme fatale, interrogation / standoff and a fatalistic tone.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "OpenSecret_scene_3",
+      "movie_id": "OpenSecret",
+      "scene_number": 3,
+      "start_timecode": "00:13:12",
+      "end_timecode": "00:14:01",
+      "start_seconds": 792.900541,
+      "end_seconds": 841.79507,
+      "duration_seconds": 48.894529000000034,
+      "video_filename": "OpenSecret_scene_3_48s_1080p.mp4",
+      "keyframe_filename": "OpenSecret_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/OpenSecret_scene_3_48s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/OpenSecret_scene_3_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "An atmospheric 49-second sequence from 'Open Secret' (1948) driven by femme fatale, interrogation / standoff and a fatalistic tone.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "bewaremylovely1952_202001_scene_1",
+      "movie_id": "bewaremylovely1952_202001",
+      "scene_number": 1,
+      "start_timecode": "00:17:20",
+      "end_timecode": "00:17:33",
+      "start_seconds": 1040.241625,
+      "end_seconds": 1053.7551250000001,
+      "duration_seconds": 13.513500000000022,
+      "video_filename": "bewaremylovely1952_202001_scene_1_13s_1080p.mp4",
+      "keyframe_filename": "bewaremylovely1952_202001_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/bewaremylovely1952_202001_scene_1_13s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/bewaremylovely1952_202001_scene_1_thumb.jpg",
+      "transcription": "Well, if you tell me where the closet is, I'll take it out. Oh, it's the first door on the right at the top of the stairs. Wouldn't want you running upstairs on my account.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, dutch angle framing.",
+      "synopsis": "In a paranoid exchange from 'Beware, My Lovely (1952) Ida Lupino, Robert Ryan - Film Noir Full Movie' (1952), dialogue centers on \"Well, if you tell me where the closet is, I'll take it out. Oh, it's the first door on the right at the top of the stairs. Wouldn't want...\" framed against femme fatale, dutch angle framing.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "femme fatale",
+        "dutch angle framing",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "dutch angle framing",
+        "interrogation / standoff",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "bewaremylovely1952_202001_scene_2",
+      "movie_id": "bewaremylovely1952_202001",
+      "scene_number": 2,
+      "start_timecode": "00:18:36",
+      "end_timecode": "00:18:51",
+      "start_seconds": 1116.067375,
+      "end_seconds": 1131.582875,
+      "duration_seconds": 15.515499999999975,
+      "video_filename": "bewaremylovely1952_202001_scene_2_15s_1080p.mp4",
+      "keyframe_filename": "bewaremylovely1952_202001_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/bewaremylovely1952_202001_scene_2_15s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/bewaremylovely1952_202001_scene_2_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, telephone / late-night call.",
+      "synopsis": "An atmospheric 16-second sequence from 'Beware, My Lovely (1952) Ida Lupino, Robert Ryan - Film Noir Full Movie' (1952) driven by femme fatale, telephone / late-night call and a paranoid tone.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "femme fatale",
+        "telephone / late-night call",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "telephone / late-night call",
+        "interrogation / standoff",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "bewaremylovely1952_202001_scene_3",
+      "movie_id": "bewaremylovely1952_202001",
+      "scene_number": 3,
+      "start_timecode": "00:21:14",
+      "end_timecode": "00:21:29",
+      "start_seconds": 1274.3505,
+      "end_seconds": 1289.866,
+      "duration_seconds": 15.515499999999975,
+      "video_filename": "bewaremylovely1952_202001_scene_3_15s_1080p.mp4",
+      "keyframe_filename": "bewaremylovely1952_202001_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/bewaremylovely1952_202001_scene_3_15s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/bewaremylovely1952_202001_scene_3_thumb.jpg",
+      "transcription": "You need the work, and I certainly need someone to help me. You mean maybe I could come back? Yes, we might even have a regular day every week. Perhaps even two. Oh, that'd be fine. But it won't work out that way.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a paranoid exchange from 'Beware, My Lovely (1952) Ida Lupino, Robert Ryan - Film Noir Full Movie' (1952), dialogue centers on \"You need the work, and I certainly need someone to help me. You mean maybe I could come back? Yes, we might even have a regular day...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "oddsagainsttomorrow1959_scene_1",
+      "movie_id": "oddsagainsttomorrow1959",
+      "scene_number": 1,
+      "start_timecode": "00:11:01",
+      "end_timecode": "00:11:18",
+      "start_seconds": 661.0,
+      "end_seconds": 678.25,
+      "duration_seconds": 17.25,
+      "video_filename": "oddsagainsttomorrow1959_scene_1_17s_1080p.mp4",
+      "keyframe_filename": "oddsagainsttomorrow1959_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/oddsagainsttomorrow1959_scene_1_17s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/oddsagainsttomorrow1959_scene_1_thumb.jpg",
+      "transcription": "Straight. Just tell me one thing, Johnny. How come Bronco hasn't knocked your teeth in for not paying off? Because I've paid him under the weak interest. Well, that can't leave you much. Just to... You ever gonna pay it off? I never were at this streak.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a melancholic exchange from 'Odds Against Tomorrow (1959) Harry Belafonte, Robert Ryan, Gloria Grahame, Shelley Winters' (1959), dialogue centers on \"Straight. Just tell me one thing, Johnny. How come Bronco hasn't knocked your teeth in for not paying off? Because I've paid him under...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "dutch angle framing",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "oddsagainsttomorrow1959_scene_2",
+      "movie_id": "oddsagainsttomorrow1959",
+      "scene_number": 2,
+      "start_timecode": "00:18:47",
+      "end_timecode": "00:19:01",
+      "start_seconds": 1127.625,
+      "end_seconds": 1141.625,
+      "duration_seconds": 14.0,
+      "video_filename": "oddsagainsttomorrow1959_scene_2_14s_1080p.mp4",
+      "keyframe_filename": "oddsagainsttomorrow1959_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/oddsagainsttomorrow1959_scene_2_14s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/oddsagainsttomorrow1959_scene_2_thumb.jpg",
+      "transcription": "Okay.",
+      "visual_description": "Features a wide atmospheric establishing shot showing deep architectural shadows, accented by dutch angle framing, low-key chiaroscuro.",
+      "synopsis": "In a melancholic exchange from 'Odds Against Tomorrow (1959) Harry Belafonte, Robert Ryan, Gloria Grahame, Shelley Winters' (1959), dialogue centers on \"Okay.\" framed against dutch angle framing, low-key chiaroscuro.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "dutch angle framing",
+        "low-key chiaroscuro",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "dutch angle framing",
+        "low-key chiaroscuro",
+        "interrogation / standoff",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "oddsagainsttomorrow1959_scene_3",
+      "movie_id": "oddsagainsttomorrow1959",
+      "scene_number": 3,
+      "start_timecode": "00:22:39",
+      "end_timecode": "00:22:57",
+      "start_seconds": 1359.75,
+      "end_seconds": 1377.5,
+      "duration_seconds": 17.75,
+      "video_filename": "oddsagainsttomorrow1959_scene_3_17s_1080p.mp4",
+      "keyframe_filename": "oddsagainsttomorrow1959_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/oddsagainsttomorrow1959_scene_3_17s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/oddsagainsttomorrow1959_scene_3_thumb.jpg",
+      "transcription": "Cause my baby's not around What's the matter pretty baby? Tell me what's your daddy done?",
+      "visual_description": "Features an intimate close-up shot focusing on facial expression and shadow, accented by nightclub / jazz bar, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'Odds Against Tomorrow (1959) Harry Belafonte, Robert Ryan, Gloria Grahame, Shelley Winters' (1959), dialogue centers on \"Cause my baby's not around What's the matter pretty baby? Tell me what's your daddy done?\" framed against nightclub / jazz bar, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "nightclub / jazz bar",
+        "interrogation / standoff",
+        "femme fatale"
+      ],
+      "tags": [
+        "film noir",
+        "nightclub / jazz bar",
+        "interrogation / standoff",
+        "femme fatale",
         "fatalistic"
       ]
     }
