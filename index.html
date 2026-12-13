@@ -272,7 +272,7 @@
 
       if (SUPABASE_URL && SUPABASE_ANON_KEY) {
         try {
-          const res = await fetch(`${SUPABASE_URL}/rest/v1/scenes?select=*,movies(title,release_year,director)&order=created_at.desc&limit=120`, {
+          const res = await fetch(`${SUPABASE_URL}/rest/v1/scenes?select=*,movies(title,release_year,director)&order=created_at.desc&limit=5000`, {
             headers: {
               "apikey": SUPABASE_ANON_KEY,
               "Authorization": `Bearer ${SUPABASE_ANON_KEY}`
