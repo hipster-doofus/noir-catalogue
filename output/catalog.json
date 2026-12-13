@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-13T05:49:13.391315+00:00",
-  "total_movies": 224,
-  "total_scenes": 895,
-  "genre": "sci-fi",
-  "source": "Any / Blended",
+  "updated_at": "2026-12-13T18:49:37.818033+00:00",
+  "total_movies": 227,
+  "total_scenes": 904,
+  "genre": "film noir",
+  "source": "Internet Archive",
   "category": "feature_films",
   "movies": [
     {
@@ -2251,6 +2251,36 @@
       "video_url": "https://archive.org/download/frankenstein-created-woman/Frankenstein Created Woman.mp4",
       "license": "Open Archive",
       "description": "After being reanimated, Baron Frankenstein transfers the soul of an executed young man into the body of his lover, prompting her to kill the men who wronged them."
+    },
+    {
+      "title": "Phantom Lady (1944) Directed By Robert Siodmak, Starring Franchot Tone, Ella Raines, Alan Curtis",
+      "year": 1944,
+      "director": "Unknown Director",
+      "archive_id": "phantom-lady-1944",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/phantom-lady-1944/Phantom Lady (1944)  Directed by Robert Siodmak, Starring Franchot Tone, Ella Raines, Alan Curtis.ia.mp4",
+      "license": "Open Archive",
+      "description": "Phantom Lady is a 1944 American FILM NOlR directed by Robert Siodmak and starring Franchot Tone, Ella Raines, and Alan Curtis. IThe film was Siodmak's first Hollywood noir and was based on the novel of the same name written by Cornell Woolrich but published under the pseudonym William Irish. \u00a0 You can find out more about this movie from Wikipedia and read an article from FILM NOlR of the Week . A detailed article from online blog Film Noir Board may still be available."
+    },
+    {
+      "title": "The Reckless Moment (1949) Joan Bennett, James Mason - Film Noir Full Movie",
+      "year": 1949,
+      "director": "Unknown Director",
+      "archive_id": "therecklessmoment1949",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/therecklessmoment1949/The Reckless Moment (1949, USA) Featuring Joan Bennett, James Mason - Film Noir Full Movie.mp4",
+      "license": "Open Archive",
+      "description": "The Reckless Moment is a 1949 American film noir melodrama directed by Max Oph\u00fcls, produced by Walter Wanger, with Burnett Guffey as cinematographer. It starred Joan Bennett and James Mason, The film is based on The Blank Wall (1947), a novel written by Elisabeth Sanxay Holding. Wikipedia: https://en.wikipedia.org/wiki/The_Reckless_Moment Suggested Film Noirs: http://bit.ly/2tLevkl The Internet Archive is an excellent choice for entire full length Netflix & YouTube style uploads of drama, mystery, thriller & crime noir movies from the UK & USA for free. Download complete online British & American classic black & white films from the 1940s & 1950s."
+    },
+    {
+      "title": "The Naked City (1948) Dir: Jules Dassin, Starring Barry Fitzgerald, Howard Duff, Dorothy Hart",
+      "year": 1948,
+      "director": "Unknown Director",
+      "archive_id": "thenakedcity1948_202003",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/thenakedcity1948_202003/The Naked City (1948, USA) Director Jules Dassin Starring Barry Fitzgerald, Howard Duff - Film Noir.mp4",
+      "license": "Open Archive",
+      "description": "The Naked City is a 1948 American film noir directed by Jules Dassin, featuring Barry Fitzgerald and Howard Duff. The movie, shot partially in documentary style, was filmed on location on the streets of New York City and features landmarks such as the Williamsburg Bridge. \u00a0 The film received two Academy Awards, one for cinematography for William H. Daniels, and another for film editing to Paul Weatherwax.\u00a0 \u00a0 A degree of patience is required with this film because while it starts out as a generally talkative mystery story, thanks to a final cops-and-robbers \"chase\" through East Side Manhattan and on the Williamsburg Bridge, it is whipped up to a roaring 'Hitchcock' end. \u00a0 In 2007, The Naked City was selected for preservation in the United States National Film Registry by the Library of Congress as being \"culturally, historically, or aesthetically significant\". Find out more about the movie here ."
     }
   ],
   "scenes": [
@@ -27859,6 +27889,276 @@
         "interrogation / standoff",
         "telephone / late-night call",
         "dutch angle framing",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "phantom-lady-1944_scene_1",
+      "movie_id": "phantom-lady-1944",
+      "scene_number": 1,
+      "start_timecode": "00:18:21",
+      "end_timecode": "00:18:36",
+      "start_seconds": 1101.3600000000001,
+      "end_seconds": 1116.12,
+      "duration_seconds": 14.759999999999991,
+      "video_filename": "phantom-lady-1944_scene_1_14s_1080p.mp4",
+      "keyframe_filename": "phantom-lady-1944_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/phantom-lady-1944_scene_1_14s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/phantom-lady-1944_scene_1_thumb.jpg",
+      "transcription": "come down here try again forget about me look at him",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a paranoid exchange from 'Phantom Lady (1944) Directed By Robert Siodmak, Starring Franchot Tone, Ella Raines, Alan Curtis' (1944), dialogue centers on \"come down here try again forget about me look at him\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "nightclub / jazz bar"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "nightclub / jazz bar",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "phantom-lady-1944_scene_2",
+      "movie_id": "phantom-lady-1944",
+      "scene_number": 2,
+      "start_timecode": "00:23:24",
+      "end_timecode": "00:23:36",
+      "start_seconds": 1404.3600000000001,
+      "end_seconds": 1416.6,
+      "duration_seconds": 12.240000000000009,
+      "video_filename": "phantom-lady-1944_scene_2_12s_1080p.mp4",
+      "keyframe_filename": "phantom-lady-1944_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/phantom-lady-1944_scene_2_12s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/phantom-lady-1944_scene_2_thumb.jpg",
+      "transcription": "The defense also asked you to believe that if he was at Ensemble's bar at five minutes after eight, then he couldn't possibly have been in his own apartment two minutes before.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, femme fatale.",
+      "synopsis": "In a fatalistic exchange from 'Phantom Lady (1944) Directed By Robert Siodmak, Starring Franchot Tone, Ella Raines, Alan Curtis' (1944), dialogue centers on \"The defense also asked you to believe that if he was at Ensemble's bar at five minutes after eight, then he couldn't possibly have been...\" framed against interrogation / standoff, femme fatale.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "femme fatale",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "femme fatale",
+        "dutch angle framing",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "phantom-lady-1944_scene_3",
+      "movie_id": "phantom-lady-1944",
+      "scene_number": 3,
+      "start_timecode": "00:25:16",
+      "end_timecode": "00:25:32",
+      "start_seconds": 1516.92,
+      "end_seconds": 1532.52,
+      "duration_seconds": 15.600000000000023,
+      "video_filename": "phantom-lady-1944_scene_3_15s_1080p.mp4",
+      "keyframe_filename": "phantom-lady-1944_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/phantom-lady-1944_scene_3_15s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/phantom-lady-1944_scene_3_thumb.jpg",
+      "transcription": "reached a verdict. We have your honor. Do you find the defendant guilty or not guilty of the charge made against him? I didn't hear the verdict. What did you expect?",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'Phantom Lady (1944) Directed By Robert Siodmak, Starring Franchot Tone, Ella Raines, Alan Curtis' (1944), dialogue centers on \"reached a verdict. We have your honor. Do you find the defendant guilty or not guilty of the charge made against him? I didn't hear the...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "dutch angle framing",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "therecklessmoment1949_scene_1",
+      "movie_id": "therecklessmoment1949",
+      "scene_number": 1,
+      "start_timecode": "00:30:02",
+      "end_timecode": "00:30:11",
+      "start_seconds": 1802.52,
+      "end_seconds": 1811.64,
+      "duration_seconds": 9.120000000000001,
+      "video_filename": "therecklessmoment1949_scene_1_9s_1080p.mp4",
+      "keyframe_filename": "therecklessmoment1949_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/therecklessmoment1949_scene_1_9s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/therecklessmoment1949_scene_1_thumb.jpg",
+      "transcription": "Let us happy. You don't seem to understand. The man in these letters were written to us, being murdered. Police will be greatly interested.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a paranoid exchange from 'The Reckless Moment (1949) Joan Bennett, James Mason - Film Noir Full Movie' (1949), dialogue centers on \"Let us happy. You don't seem to understand. The man in these letters were written to us, being murdered. Police will be greatly interested.\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "therecklessmoment1949_scene_2",
+      "movie_id": "therecklessmoment1949",
+      "scene_number": 2,
+      "start_timecode": "00:37:53",
+      "end_timecode": "00:38:04",
+      "start_seconds": 2273.88,
+      "end_seconds": 2284.2,
+      "duration_seconds": 10.319999999999993,
+      "video_filename": "therecklessmoment1949_scene_2_10s_1080p.mp4",
+      "keyframe_filename": "therecklessmoment1949_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/therecklessmoment1949_scene_2_10s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/therecklessmoment1949_scene_2_thumb.jpg",
+      "transcription": "I have a call to make. It's a call I can't make at the house. I understand.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'The Reckless Moment (1949) Joan Bennett, James Mason - Film Noir Full Movie' (1949), dialogue centers on \"I have a call to make. It's a call I can't make at the house. I understand.\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "therecklessmoment1949_scene_3",
+      "movie_id": "therecklessmoment1949",
+      "scene_number": 3,
+      "start_timecode": "00:41:51",
+      "end_timecode": "00:42:23",
+      "start_seconds": 2511.84,
+      "end_seconds": 2543.64,
+      "duration_seconds": 31.799999999999955,
+      "video_filename": "therecklessmoment1949_scene_3_31s_1080p.mp4",
+      "keyframe_filename": "therecklessmoment1949_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/therecklessmoment1949_scene_3_31s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/therecklessmoment1949_scene_3_thumb.jpg",
+      "transcription": "Hello, did you remember to put my father-in-law's razor blade? Did we? Yes. And here's your change. And three makes a dollar. Are you ready? Yes. Bye, Mrs. Hopper. Goodbye, Mr....",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, femme fatale.",
+      "synopsis": "In a melancholic exchange from 'The Reckless Moment (1949) Joan Bennett, James Mason - Film Noir Full Movie' (1949), dialogue centers on \"Hello, did you remember to put my father-in-law's razor blade? Did we? Yes. And here's your change. And three makes a dollar. Are you...\" framed against interrogation / standoff, femme fatale.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "femme fatale",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "thenakedcity1948_202003_scene_1",
+      "movie_id": "thenakedcity1948_202003",
+      "scene_number": 1,
+      "start_timecode": "00:19:51",
+      "end_timecode": "00:20:04",
+      "start_seconds": 1191.0,
+      "end_seconds": 1204.138125,
+      "duration_seconds": 13.138125,
+      "video_filename": "thenakedcity1948_202003_scene_1_13s_1080p.mp4",
+      "keyframe_filename": "thenakedcity1948_202003_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/thenakedcity1948_202003_scene_1_13s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/thenakedcity1948_202003_scene_1_thumb.jpg",
+      "transcription": "110 maldul, bring Mr. Niles the chair. There's a sergeant in it. How do you deal? I've never been on a police station before. Why don't you want to see me in the tent? Just a routine check on something.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, femme fatale.",
+      "synopsis": "In a paranoid exchange from 'The Naked City (1948) Dir: Jules Dassin, Starring Barry Fitzgerald, Howard Duff, Dorothy Hart' (1948), dialogue centers on \"110 maldul, bring Mr. Niles the chair. There's a sergeant in it. How do you deal? I've never been on a police station before. Why don't...\" framed against interrogation / standoff, femme fatale.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "femme fatale",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "thenakedcity1948_202003_scene_2",
+      "movie_id": "thenakedcity1948_202003",
+      "scene_number": 2,
+      "start_timecode": "00:27:29",
+      "end_timecode": "00:27:37",
+      "start_seconds": 1649.20775,
+      "end_seconds": 1657.71625,
+      "duration_seconds": 8.508500000000026,
+      "video_filename": "thenakedcity1948_202003_scene_2_8s_1080p.mp4",
+      "keyframe_filename": "thenakedcity1948_202003_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/thenakedcity1948_202003_scene_2_8s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/thenakedcity1948_202003_scene_2_thumb.jpg",
+      "transcription": "But I'm only a small-time liar, Lieutenant. An important thing's I'm straight as a die. Ask me anything you want. Jean was my friend. I want to help you.",
+      "visual_description": "Features an intimate close-up shot focusing on facial expression and shadow, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'The Naked City (1948) Dir: Jules Dassin, Starring Barry Fitzgerald, Howard Duff, Dorothy Hart' (1948), dialogue centers on \"But I'm only a small-time liar, Lieutenant. An important thing's I'm straight as a die. Ask me anything you want. Jean was my friend. I...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "thenakedcity1948_202003_scene_3",
+      "movie_id": "thenakedcity1948_202003",
+      "scene_number": 3,
+      "start_timecode": "00:27:42",
+      "end_timecode": "00:27:56",
+      "start_seconds": 1662.345875,
+      "end_seconds": 1676.860375,
+      "duration_seconds": 14.514499999999998,
+      "video_filename": "thenakedcity1948_202003_scene_3_14s_1080p.mp4",
+      "keyframe_filename": "thenakedcity1948_202003_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/thenakedcity1948_202003_scene_3_14s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/thenakedcity1948_202003_scene_3_thumb.jpg",
+      "transcription": "Where do you get the money? I play a sharp game of braids with Park Avenue friends. I take a flyer on the stock market on inside tips. When I'm hard up, I borrow money. That's the truth.",
+      "visual_description": "Features an intimate close-up shot focusing on facial expression and shadow, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'The Naked City (1948) Dir: Jules Dassin, Starring Barry Fitzgerald, Howard Duff, Dorothy Hart' (1948), dialogue centers on \"Where do you get the money? I play a sharp game of braids with Park Avenue friends. I take a flyer on the stock market on inside tips....\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
         "fatalistic"
       ]
     }
