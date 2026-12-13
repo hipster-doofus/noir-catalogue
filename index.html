@@ -275,7 +275,7 @@
         const url =
           `${SUPABASE_URL}/rest/v1/scenes` +
           `?select=*,movies(title,release_year,director)` +
-          `&order=created_at.desc,id.desc` +
+          `&order=created_at.desc,scene_id.desc` +
           `&limit=${pageSize}&offset=${offset}`;
 
         const res = await fetch(url, {
