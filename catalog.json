@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-12T19:15:23.402521+00:00",
-  "total_movies": 222,
-  "total_scenes": 882,
-  "genre": "film noir",
-  "source": "Internet Archive",
+  "updated_at": "2026-12-13T05:49:13.391315+00:00",
+  "total_movies": 224,
+  "total_scenes": 895,
+  "genre": "sci-fi",
+  "source": "Any / Blended",
   "category": "feature_films",
   "movies": [
     {
@@ -2231,6 +2231,26 @@
       "video_url": "https://archive.org/download/oddsagainsttomorrow1959/Odds Against Tomorrow  (1959, USA) Featuring Harry Belafonte. - Film Noir Full Movie.mp4",
       "license": "Open Archive",
       "description": "Odds Against Tomorrow is a 1959 film noir produced and directed by Robert Wise and starring Harry Belafonte, Robert Ryan, Gloria Grahame, Shelley Winters. He selected Abraham Polonsky to write the script, which is based on a novel of the same name by William P. McGivern. Blacklisted in those years, Polonsky had to use a front and John O. Killens was credited. Polonsky's screenwriting credit was restored in 1996 in his own name. Wikipedia: https://en.wikipedia.org/wiki/Odds_Against_Tomorrow Suggested Film Noirs: http://bit.ly/2tLevkl The Internet Archive is an excellent choice for entire full length Netflix & YouTube style uploads of drama, mystery, thriller & crime noir movies from the UK & USA for free. Download complete online British & American classic black & white films from the 1940s & 1950s."
+    },
+    {
+      "title": "World On A Wire (1973)",
+      "year": 1973,
+      "director": "Rainer Werner Fassbiner",
+      "archive_id": "world-on-a-wire-1973-welt-am-draht-original-title-crime-mystery-sci-fi-r-w-fassbinder-360p",
+      "source_provider": "Any / Blended",
+      "video_url": "https://archive.org/download/world-on-a-wire-1973-welt-am-draht-original-title-crime-mystery-sci-fi-r-w-fassbinder-360p/World on a Wire  1973 Welt am Draht  original title  Crime Mystery SciFi  R W  Fassbinder_360p.mp4",
+      "license": "Open Archive",
+      "description": "A cybernetics engineer (Klaus Lowitsch) begins observing odd phenomena in the computer generated virtual reality program that he oversees."
+    },
+    {
+      "title": "Frankenstein Created Woman",
+      "year": 1967,
+      "director": "Terence Fisher",
+      "archive_id": "frankenstein-created-woman",
+      "source_provider": "Any / Blended",
+      "video_url": "https://archive.org/download/frankenstein-created-woman/Frankenstein Created Woman.mp4",
+      "license": "Open Archive",
+      "description": "After being reanimated, Baron Frankenstein transfers the soul of an executed young man into the body of his lover, prompting her to kill the men who wronged them."
     }
   ],
   "scenes": [
@@ -27449,6 +27469,396 @@
         "nightclub / jazz bar",
         "interrogation / standoff",
         "femme fatale",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "house-of-dracula_scene_1",
+      "movie_id": "house-of-dracula",
+      "scene_number": 1,
+      "start_timecode": "00:26:39",
+      "end_timecode": "00:27:00",
+      "start_seconds": 1599.0,
+      "end_seconds": 1620.421421,
+      "duration_seconds": 21.421421,
+      "video_filename": "house-of-dracula_scene_1_21s_1080p.mp4",
+      "keyframe_filename": "house-of-dracula_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/house-of-dracula_scene_1_21s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/house-of-dracula_scene_1_thumb.jpg",
+      "transcription": "To whom death would be a merciful release, and man sit in judgment of her life and death. The evil he creates he can also destroy. That would be murder.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, femme fatale.",
+      "synopsis": "In a paranoid exchange from 'House of Dracula - 1945' (1945), dialogue centers on \"To whom death would be a merciful release, and man sit in judgment of her life and death. The evil he creates he can also destroy. That...\" framed against fedora & trenchcoat, femme fatale.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "femme fatale",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "sci-fi",
+        "fedora & trenchcoat",
+        "femme fatale",
+        "telephone / late-night call",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "house-of-dracula_scene_2",
+      "movie_id": "house-of-dracula",
+      "scene_number": 2,
+      "start_timecode": "00:27:01",
+      "end_timecode": "00:27:05",
+      "start_seconds": 1621.422422,
+      "end_seconds": 1625.526527,
+      "duration_seconds": 4.104105000000001,
+      "video_filename": "house-of-dracula_scene_2_4s_1080p.mp4",
+      "keyframe_filename": "house-of-dracula_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/house-of-dracula_scene_2_4s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/house-of-dracula_scene_2_thumb.jpg",
+      "transcription": "You",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by telephone / late-night call, femme fatale.",
+      "synopsis": "In a fatalistic exchange from 'House of Dracula - 1945' (1945), dialogue centers on \"You\" framed against telephone / late-night call, femme fatale.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "telephone / late-night call",
+        "femme fatale",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "sci-fi",
+        "telephone / late-night call",
+        "femme fatale",
+        "interrogation / standoff",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "house-of-dracula_scene_3",
+      "movie_id": "house-of-dracula",
+      "scene_number": 3,
+      "start_timecode": "00:27:05",
+      "end_timecode": "00:29:09",
+      "start_seconds": 1625.526527,
+      "end_seconds": 1749.05005,
+      "duration_seconds": 123.523523,
+      "video_filename": "house-of-dracula_scene_3_123s_1080p.mp4",
+      "keyframe_filename": "house-of-dracula_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/house-of-dracula_scene_3_123s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/house-of-dracula_scene_3_thumb.jpg",
+      "transcription": "Think what you're doing, Doctor, to bring him back again, Doctor, but unleash worse than murder upon humanity. That helpless body is man's responsibility. Man's responsibility is to his fellow man. That's your right, Nina. Frankenstein's monster must never wreak havoc again. I didn't hear you come in. Please go on. You like it? It breathes the spirit of the night. They played it the evening we met at the concert. I'd forgotten. Until I saw you again. Perhaps I wanted you to remember.",
+      "visual_description": "Features a wide atmospheric establishing shot showing deep architectural shadows, accented by femme fatale, cigarette smoke.",
+      "synopsis": "In a fatalistic exchange from 'House of Dracula - 1945' (1945), dialogue centers on \"Think what you're doing, Doctor, to bring him back again, Doctor, but unleash worse than murder upon humanity. That helpless body is...\" framed against femme fatale, cigarette smoke.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "cigarette smoke",
+        "low-key chiaroscuro"
+      ],
+      "tags": [
+        "sci-fi",
+        "femme fatale",
+        "cigarette smoke",
+        "low-key chiaroscuro",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "world-on-a-wire-1973-welt-am-draht-original-title-crime-mystery-sci-fi-r-w-fassbinder-360p_scene_1",
+      "movie_id": "world-on-a-wire-1973-welt-am-draht-original-title-crime-mystery-sci-fi-r-w-fassbinder-360p",
+      "scene_number": 1,
+      "start_timecode": "00:16:11",
+      "end_timecode": "00:16:27",
+      "start_seconds": 971.7094,
+      "end_seconds": 987.325,
+      "duration_seconds": 15.615599999999972,
+      "video_filename": "world-on-a-wire-1973-welt-am-draht-original-title-crime-mystery-sci-fi-r-w-fassbinder-360p_scene_1_15s_1080p.mp4",
+      "keyframe_filename": "world-on-a-wire-1973-welt-am-draht-original-title-crime-mystery-sci-fi-r-w-fassbinder-360p_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/world-on-a-wire-1973-welt-am-draht-original-title-crime-mystery-sci-fi-r-w-fassbinder-360p_scene_1_15s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/world-on-a-wire-1973-welt-am-draht-original-title-crime-mystery-sci-fi-r-w-fassbinder-360p_scene_1_thumb.jpg",
+      "transcription": "If you liked what our lips worked, rest of us angstest.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, dutch angle framing.",
+      "synopsis": "In a tense / suspense exchange from 'World On A Wire (1973)' (1973), dialogue centers on \"If you liked what our lips worked, rest of us angstest.\" framed against interrogation / standoff, dutch angle framing.",
+      "mood": "Tense / Suspense",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "dutch angle framing",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "sci-fi",
+        "interrogation / standoff",
+        "dutch angle framing",
+        "telephone / late-night call",
+        "tense"
+      ]
+    },
+    {
+      "scene_id": "world-on-a-wire-1973-welt-am-draht-original-title-crime-mystery-sci-fi-r-w-fassbinder-360p_scene_2",
+      "movie_id": "world-on-a-wire-1973-welt-am-draht-original-title-crime-mystery-sci-fi-r-w-fassbinder-360p",
+      "scene_number": 2,
+      "start_timecode": "00:18:20",
+      "end_timecode": "00:18:37",
+      "start_seconds": 1100.1377,
+      "end_seconds": 1117.2548,
+      "duration_seconds": 17.117099999999994,
+      "video_filename": "world-on-a-wire-1973-welt-am-draht-original-title-crime-mystery-sci-fi-r-w-fassbinder-360p_scene_2_17s_1080p.mp4",
+      "keyframe_filename": "world-on-a-wire-1973-welt-am-draht-original-title-crime-mystery-sci-fi-r-w-fassbinder-360p_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/world-on-a-wire-1973-welt-am-draht-original-title-crime-mystery-sci-fi-r-w-fassbinder-360p_scene_2_17s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/world-on-a-wire-1973-welt-am-draht-original-title-crime-mystery-sci-fi-r-w-fassbinder-360p_scene_2_thumb.jpg",
+      "transcription": "And it has to be about it. I've never had a degree. I have to do it. I want to know if I have an understanding. I will have to admit that you are an equal.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, telephone / late-night call.",
+      "synopsis": "In a paranoid exchange from 'World On A Wire (1973)' (1973), dialogue centers on \"And it has to be about it. I've never had a degree. I have to do it. I want to know if I have an understanding. I will have to admit...\" framed against fedora & trenchcoat, telephone / late-night call.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "telephone / late-night call",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "sci-fi",
+        "fedora & trenchcoat",
+        "telephone / late-night call",
+        "dutch angle framing",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "world-on-a-wire-1973-welt-am-draht-original-title-crime-mystery-sci-fi-r-w-fassbinder-360p_scene_3",
+      "movie_id": "world-on-a-wire-1973-welt-am-draht-original-title-crime-mystery-sci-fi-r-w-fassbinder-360p",
+      "scene_number": 3,
+      "start_timecode": "00:18:55",
+      "end_timecode": "00:19:19",
+      "start_seconds": 1135.6732,
+      "end_seconds": 1159.9975,
+      "duration_seconds": 24.324299999999994,
+      "video_filename": "world-on-a-wire-1973-welt-am-draht-original-title-crime-mystery-sci-fi-r-w-fassbinder-360p_scene_3_24s_1080p.mp4",
+      "keyframe_filename": "world-on-a-wire-1973-welt-am-draht-original-title-crime-mystery-sci-fi-r-w-fassbinder-360p_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/world-on-a-wire-1973-welt-am-draht-original-title-crime-mystery-sci-fi-r-w-fassbinder-360p_scene_3_24s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/world-on-a-wire-1973-welt-am-draht-original-title-crime-mystery-sci-fi-r-w-fassbinder-360p_scene_3_thumb.jpg",
+      "transcription": "We're going to be able to do that now in a computer. Yeah, I still don't. Be it as in. It's the mix, man. Adieu!",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, dutch angle framing.",
+      "synopsis": "In a paranoid exchange from 'World On A Wire (1973)' (1973), dialogue centers on \"We're going to be able to do that now in a computer. Yeah, I still don't. Be it as in. It's the mix, man. Adieu!\" framed against fedora & trenchcoat, dutch angle framing.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "dutch angle framing",
+        "femme fatale"
+      ],
+      "tags": [
+        "sci-fi",
+        "fedora & trenchcoat",
+        "dutch angle framing",
+        "femme fatale",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "world-on-a-wire-1973-welt-am-draht-original-title-crime-mystery-sci-fi-r-w-fassbinder-360p_scene_4",
+      "movie_id": "world-on-a-wire-1973-welt-am-draht-original-title-crime-mystery-sci-fi-r-w-fassbinder-360p",
+      "scene_number": 4,
+      "start_timecode": "00:19:48",
+      "end_timecode": "00:20:25",
+      "start_seconds": 1188.9263999999998,
+      "end_seconds": 1225.4629,
+      "duration_seconds": 36.536500000000046,
+      "video_filename": "world-on-a-wire-1973-welt-am-draht-original-title-crime-mystery-sci-fi-r-w-fassbinder-360p_scene_4_36s_1080p.mp4",
+      "keyframe_filename": "world-on-a-wire-1973-welt-am-draht-original-title-crime-mystery-sci-fi-r-w-fassbinder-360p_scene_4_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/world-on-a-wire-1973-welt-am-draht-original-title-crime-mystery-sci-fi-r-w-fassbinder-360p_scene_4_36s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/world-on-a-wire-1973-welt-am-draht-original-title-crime-mystery-sci-fi-r-w-fassbinder-360p_scene_4_thumb.jpg",
+      "transcription": "That is what I mentioned. I mentioned because... ...it was from Tem, and wiping down his legs. And... ...how does he cover and XML into supposed items? That's it. So when am I being so Send the side... ...you can check the subject. Or three lot or three? Yes, How... Like that? Yes. I have to put it in opinion! Good night.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, dutch angle framing.",
+      "synopsis": "In a fatalistic exchange from 'World On A Wire (1973)' (1973), dialogue centers on \"That is what I mentioned. I mentioned because... ...it was from Tem, and wiping down his legs. And... ...how does he cover and XML into...\" framed against interrogation / standoff, dutch angle framing.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "dutch angle framing",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "sci-fi",
+        "interrogation / standoff",
+        "dutch angle framing",
+        "telephone / late-night call",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "world-on-a-wire-1973-welt-am-draht-original-title-crime-mystery-sci-fi-r-w-fassbinder-360p_scene_5",
+      "movie_id": "world-on-a-wire-1973-welt-am-draht-original-title-crime-mystery-sci-fi-r-w-fassbinder-360p",
+      "scene_number": 5,
+      "start_timecode": "00:25:12",
+      "end_timecode": "00:25:35",
+      "start_seconds": 1512.5497,
+      "end_seconds": 1535.3725,
+      "duration_seconds": 22.822799999999916,
+      "video_filename": "world-on-a-wire-1973-welt-am-draht-original-title-crime-mystery-sci-fi-r-w-fassbinder-360p_scene_5_22s_1080p.mp4",
+      "keyframe_filename": "world-on-a-wire-1973-welt-am-draht-original-title-crime-mystery-sci-fi-r-w-fassbinder-360p_scene_5_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/world-on-a-wire-1973-welt-am-draht-original-title-crime-mystery-sci-fi-r-w-fassbinder-360p_scene_5_22s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/world-on-a-wire-1973-welt-am-draht-original-title-crime-mystery-sci-fi-r-w-fassbinder-360p_scene_5_thumb.jpg",
+      "transcription": "I need you in the oven. I'm a chef of strong. I've never been getting eaten in the oven of Doctor's house. To be light-fried, I'm a hero for hanging on. I've never had any time to wear his knee to handle something like this. He's a darling's business, doesn't he?",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, femme fatale.",
+      "synopsis": "In a paranoid exchange from 'World On A Wire (1973)' (1973), dialogue centers on \"I need you in the oven. I'm a chef of strong. I've never been getting eaten in the oven of Doctor's house. To be light-fried, I'm a hero...\" framed against interrogation / standoff, femme fatale.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "femme fatale",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "sci-fi",
+        "interrogation / standoff",
+        "femme fatale",
+        "dutch angle framing",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "frankenstein-created-woman_scene_1",
+      "movie_id": "frankenstein-created-woman",
+      "scene_number": 1,
+      "start_timecode": "00:25:49",
+      "end_timecode": "00:26:21",
+      "start_seconds": 1549.471471,
+      "end_seconds": 1581.703704,
+      "duration_seconds": 32.23223300000001,
+      "video_filename": "frankenstein-created-woman_scene_1_32s_1080p.mp4",
+      "keyframe_filename": "frankenstein-created-woman_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/frankenstein-created-woman_scene_1_32s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/frankenstein-created-woman_scene_1_thumb.jpg",
+      "transcription": "and veal and all. Have you finished? I suppose I have. Then settle the bill over here. Keep the change. Gentlemen, up to that head.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, dutch angle framing.",
+      "synopsis": "In a fatalistic exchange from 'Frankenstein Created Woman' (1967), dialogue centers on \"and veal and all. Have you finished? I suppose I have. Then settle the bill over here. Keep the change. Gentlemen, up to that head.\" framed against fedora & trenchcoat, dutch angle framing.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "dutch angle framing",
+        "femme fatale"
+      ],
+      "tags": [
+        "sci-fi",
+        "fedora & trenchcoat",
+        "dutch angle framing",
+        "femme fatale",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "frankenstein-created-woman_scene_2",
+      "movie_id": "frankenstein-created-woman",
+      "scene_number": 2,
+      "start_timecode": "00:30:43",
+      "end_timecode": "00:30:56",
+      "start_seconds": 1843.965966,
+      "end_seconds": 1856.578579,
+      "duration_seconds": 12.61261300000001,
+      "video_filename": "frankenstein-created-woman_scene_2_12s_1080p.mp4",
+      "keyframe_filename": "frankenstein-created-woman_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/frankenstein-created-woman_scene_2_12s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/frankenstein-created-woman_scene_2_thumb.jpg",
+      "transcription": "You",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, fedora & trenchcoat.",
+      "synopsis": "In a fatalistic exchange from 'Frankenstein Created Woman' (1967), dialogue centers on \"You\" framed against interrogation / standoff, fedora & trenchcoat.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "sci-fi",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "telephone / late-night call",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "frankenstein-created-woman_scene_3",
+      "movie_id": "frankenstein-created-woman",
+      "scene_number": 3,
+      "start_timecode": "00:31:58",
+      "end_timecode": "00:32:18",
+      "start_seconds": 1918.5405409999998,
+      "end_seconds": 1938.3603600000001,
+      "duration_seconds": 19.819819000000052,
+      "video_filename": "frankenstein-created-woman_scene_3_19s_1080p.mp4",
+      "keyframe_filename": "frankenstein-created-woman_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/frankenstein-created-woman_scene_3_19s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/frankenstein-created-woman_scene_3_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a wide atmospheric establishing shot showing deep architectural shadows, accented by fedora & trenchcoat, telephone / late-night call.",
+      "synopsis": "An atmospheric 20-second sequence from 'Frankenstein Created Woman' (1967) driven by fedora & trenchcoat, telephone / late-night call and a paranoid tone.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "telephone / late-night call",
+        "femme fatale"
+      ],
+      "tags": [
+        "sci-fi",
+        "fedora & trenchcoat",
+        "telephone / late-night call",
+        "femme fatale",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "frankenstein-created-woman_scene_4",
+      "movie_id": "frankenstein-created-woman",
+      "scene_number": 4,
+      "start_timecode": "00:32:52",
+      "end_timecode": "00:33:07",
+      "start_seconds": 1972.894895,
+      "end_seconds": 1987.9099099999999,
+      "duration_seconds": 15.015014999999948,
+      "video_filename": "frankenstein-created-woman_scene_4_15s_1080p.mp4",
+      "keyframe_filename": "frankenstein-created-woman_scene_4_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/frankenstein-created-woman_scene_4_15s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/frankenstein-created-woman_scene_4_thumb.jpg",
+      "transcription": ". . . . . . . .",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, telephone / late-night call.",
+      "synopsis": "In a paranoid exchange from 'Frankenstein Created Woman' (1967), dialogue centers on \". . . . . . . .\" framed against fedora & trenchcoat, telephone / late-night call.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "telephone / late-night call",
+        "femme fatale"
+      ],
+      "tags": [
+        "sci-fi",
+        "fedora & trenchcoat",
+        "telephone / late-night call",
+        "femme fatale",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "frankenstein-created-woman_scene_5",
+      "movie_id": "frankenstein-created-woman",
+      "scene_number": 5,
+      "start_timecode": "00:34:58",
+      "end_timecode": "00:35:43",
+      "start_seconds": 2098.620621,
+      "end_seconds": 2143.9659659999998,
+      "duration_seconds": 45.34534499999995,
+      "video_filename": "frankenstein-created-woman_scene_5_45s_1080p.mp4",
+      "keyframe_filename": "frankenstein-created-woman_scene_5_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/frankenstein-created-woman_scene_5_45s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/frankenstein-created-woman_scene_5_thumb.jpg",
+      "transcription": "I should have thought the whole thing was perfectly clear even to someone as muddled-headed as you are, hence. However, if you wish, I will explain it to you step by step. Yes. Yes, please explain. First of all, I have established, beyond doubt, that the soul does not leave the body at the instant of death. Now, you understand that? Yes. Yes. Thank you, Agree. Yes. Gourd. And secondly, I have succeeded in creating a frame of force so strong that nothing can penetrate. If not uncompenerated, then nothing can leave it. Agreed? I suppose so. There's no supposition about it. It is a fact you saw for yourself. Oh, it's all right. Oh, there you are then. I am. Where am I?",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, telephone / late-night call.",
+      "synopsis": "In a fatalistic exchange from 'Frankenstein Created Woman' (1967), dialogue centers on \"I should have thought the whole thing was perfectly clear even to someone as muddled-headed as you are, hence. However, if you wish, I...\" framed against interrogation / standoff, telephone / late-night call.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "sci-fi",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "dutch angle framing",
         "fatalistic"
       ]
     }
