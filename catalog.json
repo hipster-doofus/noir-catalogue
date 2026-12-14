@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-13T18:49:37.818033+00:00",
-  "total_movies": 227,
-  "total_scenes": 904,
+  "updated_at": "2026-12-14T20:24:13.578839+00:00",
+  "total_movies": 230,
+  "total_scenes": 913,
   "genre": "film noir",
   "source": "Internet Archive",
   "category": "feature_films",
@@ -2281,6 +2281,36 @@
       "video_url": "https://archive.org/download/thenakedcity1948_202003/The Naked City (1948, USA) Director Jules Dassin Starring Barry Fitzgerald, Howard Duff - Film Noir.mp4",
       "license": "Open Archive",
       "description": "The Naked City is a 1948 American film noir directed by Jules Dassin, featuring Barry Fitzgerald and Howard Duff. The movie, shot partially in documentary style, was filmed on location on the streets of New York City and features landmarks such as the Williamsburg Bridge. \u00a0 The film received two Academy Awards, one for cinematography for William H. Daniels, and another for film editing to Paul Weatherwax.\u00a0 \u00a0 A degree of patience is required with this film because while it starts out as a generally talkative mystery story, thanks to a final cops-and-robbers \"chase\" through East Side Manhattan and on the Williamsburg Bridge, it is whipped up to a roaring 'Hitchcock' end. \u00a0 In 2007, The Naked City was selected for preservation in the United States National Film Registry by the Library of Congress as being \"culturally, historically, or aesthetically significant\". Find out more about the movie here ."
+    },
+    {
+      "title": "No Way Out (1950) Richard Widmark, Linda Darnell, Sidney Poitier - Film Noir Full Movie",
+      "year": 1950,
+      "director": "Unknown Director",
+      "archive_id": "nowayout1950",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/nowayout1950/No Way Out (1950, USA) Stars Richard Widmark, Linda Darnell, Sidney Poitier - Film Noir Full Movie.mp4",
+      "license": "Open Archive",
+      "description": "No Way Out is a 1950 American film noir directed by Joseph L. Mankiewicz, and starring Richard Widmark, Linda Darnell, Stephen McNally and Sidney Poitier. Wikipedia: https://en.wikipedia.org/wiki/No_Way_Out_(1950_film) Suggested Film Noirs: http://bit.ly/2tLevkl The Internet Archive is an excellent choice for entire full length Netflix & YouTube style uploads of drama, mystery, thriller & crime noir movies from the UK & USA for free. Download complete online British & American classic black & white films from the 1940s & 1950s."
+    },
+    {
+      "title": "Nightfall (1957) Anne Bancroft, Aldo Ray, Brian Keith - Film Noir",
+      "year": 1957,
+      "director": "Unknown Director",
+      "archive_id": "nightfall1957",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/nightfall1957/Nightfall (1957, USA) Featuring Anne Bancroft, Aldo Ray, Brian Keith - Film Noir Full Movie.mp4",
+      "license": "Open Archive",
+      "description": "Nightfall is a 1957 American crime film noir directed by Jacques Tourneur and written by Stirling Silliphant. It features Aldo Ray, Brian Keith, and Anne Bancroft. The low-budget film is remembered today for camera work by cinematographer Burnett Guffey. It uses flashbacks as a device to tell the story, which was based on a 1948 novel by David Goodis. Wikipedia: https://en.wikipedia.org/wiki/Nightfall_(1957_film) Suggested Film Noirs: http://bit.ly/2tLevkl The Internet Archive is an excellent choice for entire full length Netflix & YouTube style uploads of drama, mystery, thriller & crime noir movies from the UK & USA for free. Download complete online British & American classic black & white films from the 1940s & 1950s."
+    },
+    {
+      "title": "Elevator to the Gallows (1958)",
+      "year": 1958,
+      "director": "Louis Malle",
+      "archive_id": "elevator-to-the-gallows-58",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/elevator-to-the-gallows-58/Elevator to the Gallows1958.mp4",
+      "license": "Open Archive",
+      "description": "For his feature debut, twenty-four-year-old Louis Malle brought together a mesmerizing performance by Jeanne Moreau, evocative cinematography by Henri Deca\u00eb, and a now legendary jazz score by Miles Davis. Taking place over the course of one restless Paris night, Malle\u2019s richly atmospheric crime thriller stars Moreau and Maurice Ronet as lovers whose plan to murder her husband (his boss) goes awry, setting off a chain of events that seals their fate. A career touchstone for its director and female star, Elevator to the Gallows was an astonishing beginning to Malle\u2019s eclectic body of work, and it established Moreau as one of the most captivating actors ever to grace the screen. Directed by Louis Malle Screenplay by Louis Malle and Roger Nimier Based on the novel by No\u00ebl Calef Produced by Jean Thuillier Cinematography by Henri Deca\u00eb Camera Operators: Jean Rabier and Andr\u00e9 Villard Music by Miles Davis Editing by L\u00e9onide Azar Production Design by Jean Mandaroux and Rino Mondellini Makeup by Boris de Fast Sound by Raymond Gauguier Starring Jeanne Moreau, Maurice Ronet, Georges Poujouly, Yori Bertin, Jean Wall, Lino Ventura, Iv\u00e1n Petrovich, and Elga Andersen"
     }
   ],
   "scenes": [
@@ -28159,6 +28189,276 @@
         "femme fatale",
         "interrogation / standoff",
         "fedora & trenchcoat",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "nowayout1950_scene_1",
+      "movie_id": "nowayout1950",
+      "scene_number": 1,
+      "start_timecode": "00:15:33",
+      "end_timecode": "00:15:42",
+      "start_seconds": 933.041875,
+      "end_seconds": 942.301125,
+      "duration_seconds": 9.259250000000009,
+      "video_filename": "nowayout1950_scene_1_9s_1080p.mp4",
+      "keyframe_filename": "nowayout1950_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/nowayout1950_scene_1_9s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/nowayout1950_scene_1_thumb.jpg",
+      "transcription": "When you first saw him, he was gasping for breath in shock. Yeah, a possible blood clot to the lung. A possibility? There are a half dozen more. Is there anything else I should have done?",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, cigarette smoke.",
+      "synopsis": "In a melancholic exchange from 'No Way Out (1950) Richard Widmark, Linda Darnell, Sidney Poitier - Film Noir Full Movie' (1950), dialogue centers on \"When you first saw him, he was gasping for breath in shock. Yeah, a possible blood clot to the lung. A possibility? There are a half...\" framed against interrogation / standoff, cigarette smoke.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "cigarette smoke",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "cigarette smoke",
+        "dutch angle framing",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "nowayout1950_scene_2",
+      "movie_id": "nowayout1950",
+      "scene_number": 2,
+      "start_timecode": "00:23:37",
+      "end_timecode": "00:23:59",
+      "start_seconds": 1417.6509999999998,
+      "end_seconds": 1439.547875,
+      "duration_seconds": 21.896875000000023,
+      "video_filename": "nowayout1950_scene_2_21s_1080p.mp4",
+      "keyframe_filename": "nowayout1950_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/nowayout1950_scene_2_21s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/nowayout1950_scene_2_thumb.jpg",
+      "transcription": "Sam Morland, M.D., means something different now, means master of double-talk. Let's hope that this doesn't start something. You've got a couple of important appropriations coming up against strong opposition, and the difference between winning and losing can be the fact that Brooks is an",
+      "visual_description": "Features an intimate close-up shot focusing on facial expression and shadow, accented by fedora & trenchcoat, interrogation / standoff.",
+      "synopsis": "In a paranoid exchange from 'No Way Out (1950) Richard Widmark, Linda Darnell, Sidney Poitier - Film Noir Full Movie' (1950), dialogue centers on \"Sam Morland, M.D., means something different now, means master of double-talk. Let's hope that this doesn't start something. You've got...\" framed against fedora & trenchcoat, interrogation / standoff.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "femme fatale"
+      ],
+      "tags": [
+        "film noir",
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "femme fatale",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "nowayout1950_scene_3",
+      "movie_id": "nowayout1950",
+      "scene_number": 3,
+      "start_timecode": "00:25:13",
+      "end_timecode": "00:25:23",
+      "start_seconds": 1513.2465,
+      "end_seconds": 1523.882125,
+      "duration_seconds": 10.635625000000005,
+      "video_filename": "nowayout1950_scene_3_10s_1080p.mp4",
+      "keyframe_filename": "nowayout1950_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/nowayout1950_scene_3_10s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/nowayout1950_scene_3_thumb.jpg",
+      "transcription": "So that's the slug that gave me the business, huh?",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, telephone / late-night call.",
+      "synopsis": "In a melancholic exchange from 'No Way Out (1950) Richard Widmark, Linda Darnell, Sidney Poitier - Film Noir Full Movie' (1950), dialogue centers on \"So that's the slug that gave me the business, huh?\" framed against femme fatale, telephone / late-night call.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "telephone / late-night call",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "telephone / late-night call",
+        "interrogation / standoff",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "nightfall1957_scene_1",
+      "movie_id": "nightfall1957",
+      "scene_number": 1,
+      "start_timecode": "00:18:23",
+      "end_timecode": "00:18:43",
+      "start_seconds": 1103.232875,
+      "end_seconds": 1123.002625,
+      "duration_seconds": 19.769750000000045,
+      "video_filename": "nightfall1957_scene_1_19s_1080p.mp4",
+      "keyframe_filename": "nightfall1957_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/nightfall1957_scene_1_19s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/nightfall1957_scene_1_thumb.jpg",
+      "transcription": "Now, put yourself in my place. I'm real hungry for that cash. I'm so hungry for it. I'm even liable to cut you in for a slice. $50,000. How's that sound? Sounds great, but I tell you, I don't know where it is.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, femme fatale.",
+      "synopsis": "In a paranoid exchange from 'Nightfall (1957) Anne Bancroft, Aldo Ray, Brian Keith - Film Noir' (1957), dialogue centers on \"Now, put yourself in my place. I'm real hungry for that cash. I'm so hungry for it. I'm even liable to cut you in for a slice. $50,000....\" framed against interrogation / standoff, femme fatale.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "femme fatale",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "femme fatale",
+        "dutch angle framing",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "nightfall1957_scene_2",
+      "movie_id": "nightfall1957",
+      "scene_number": 2,
+      "start_timecode": "00:22:23",
+      "end_timecode": "00:22:35",
+      "start_seconds": 1343.34775,
+      "end_seconds": 1355.6100000000001,
+      "duration_seconds": 12.262249999999995,
+      "video_filename": "nightfall1957_scene_2_12s_1080p.mp4",
+      "keyframe_filename": "nightfall1957_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/nightfall1957_scene_2_12s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/nightfall1957_scene_2_thumb.jpg",
+      "transcription": "The highways are expected to become icy and very dangerous.",
+      "visual_description": "Features a wide atmospheric establishing shot showing deep architectural shadows, accented by femme fatale, cigarette smoke.",
+      "synopsis": "In a melancholic exchange from 'Nightfall (1957) Anne Bancroft, Aldo Ray, Brian Keith - Film Noir' (1957), dialogue centers on \"The highways are expected to become icy and very dangerous.\" framed against femme fatale, cigarette smoke.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "cigarette smoke",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "cigarette smoke",
+        "fedora & trenchcoat",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "nightfall1957_scene_3",
+      "movie_id": "nightfall1957",
+      "scene_number": 3,
+      "start_timecode": "00:27:07",
+      "end_timecode": "00:27:15",
+      "start_seconds": 1627.13125,
+      "end_seconds": 1635.13925,
+      "duration_seconds": 8.007999999999925,
+      "video_filename": "nightfall1957_scene_3_8s_1080p.mp4",
+      "keyframe_filename": "nightfall1957_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/nightfall1957_scene_3_8s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/nightfall1957_scene_3_thumb.jpg",
+      "transcription": "I'll have to take your tie, it won't make much of a sling, but it'll do temporarily.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by dutch angle framing, interrogation / standoff.",
+      "synopsis": "In a melancholic exchange from 'Nightfall (1957) Anne Bancroft, Aldo Ray, Brian Keith - Film Noir' (1957), dialogue centers on \"I'll have to take your tie, it won't make much of a sling, but it'll do temporarily.\" framed against dutch angle framing, interrogation / standoff.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "dutch angle framing",
+        "interrogation / standoff",
+        "cigarette smoke"
+      ],
+      "tags": [
+        "film noir",
+        "dutch angle framing",
+        "interrogation / standoff",
+        "cigarette smoke",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "elevator-to-the-gallows-58_scene_1",
+      "movie_id": "elevator-to-the-gallows-58",
+      "scene_number": 1,
+      "start_timecode": "00:06:58",
+      "end_timecode": "00:07:29",
+      "start_seconds": 418.0,
+      "end_seconds": 449.656625,
+      "duration_seconds": 31.656625,
+      "video_filename": "elevator-to-the-gallows-58_scene_1_31s_1080p.mp4",
+      "keyframe_filename": "elevator-to-the-gallows-58_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/elevator-to-the-gallows-58_scene_1_31s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/elevator-to-the-gallows-58_scene_1_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "An atmospheric 32-second sequence from 'Elevator to the Gallows (1958)' (1958) driven by femme fatale, interrogation / standoff and a paranoid tone.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "elevator-to-the-gallows-58_scene_2",
+      "movie_id": "elevator-to-the-gallows-58",
+      "scene_number": 2,
+      "start_timecode": "00:15:07",
+      "end_timecode": "00:15:30",
+      "start_seconds": 907.6141250000001,
+      "end_seconds": 930.26175,
+      "duration_seconds": 22.647625000000005,
+      "video_filename": "elevator-to-the-gallows-58_scene_2_22s_1080p.mp4",
+      "keyframe_filename": "elevator-to-the-gallows-58_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/elevator-to-the-gallows-58_scene_2_22s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/elevator-to-the-gallows-58_scene_2_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, femme fatale.",
+      "synopsis": "An atmospheric 23-second sequence from 'Elevator to the Gallows (1958)' (1958) driven by interrogation / standoff, femme fatale and a melancholic tone.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "femme fatale",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "femme fatale",
+        "telephone / late-night call",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "elevator-to-the-gallows-58_scene_3",
+      "movie_id": "elevator-to-the-gallows-58",
+      "scene_number": 3,
+      "start_timecode": "00:17:10",
+      "end_timecode": "00:17:29",
+      "start_seconds": 1030.236625,
+      "end_seconds": 1049.1305,
+      "duration_seconds": 18.89387499999998,
+      "video_filename": "elevator-to-the-gallows-58_scene_3_18s_1080p.mp4",
+      "keyframe_filename": "elevator-to-the-gallows-58_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/elevator-to-the-gallows-58_scene_3_18s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/elevator-to-the-gallows-58_scene_3_thumb.jpg",
+      "transcription": "Hey! You know what? You know what? I've got it there. See that is what you're telling me! Aah! Aah! Aah! Aah! Aah! Aah! Aah! Aah! Aah! Aah! Aah! Aah! Aah! Aah! Aah! Aah! Aah! Aah! Aah! Aah!",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, fedora & trenchcoat.",
+      "synopsis": "In a fatalistic exchange from 'Elevator to the Gallows (1958)' (1958), dialogue centers on \"Hey! You know what? You know what? I've got it there. See that is what you're telling me! Aah! Aah! Aah! Aah! Aah! Aah! Aah! Aah! Aah!...\" framed against femme fatale, fedora & trenchcoat.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "fedora & trenchcoat",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "dutch angle framing",
         "fatalistic"
       ]
     }
