@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16T00:04:56.887779+00:00",
-  "total_movies": 233,
-  "total_scenes": 922,
+  "updated_at": "2026-12-16T15:07:08.412937+00:00",
+  "total_movies": 236,
+  "total_scenes": 931,
   "genre": "film noir",
   "source": "Internet Archive",
   "category": "feature_films",
@@ -2341,6 +2341,36 @@
       "video_url": "https://archive.org/download/WalkTheDarkStreet/WalkTheDarkStreet1956.mp4",
       "license": "Open Archive",
       "description": "Check out the IMDb page for this film for more details. http://www.imdb.com/title/tt0049932/"
+    },
+    {
+      "title": "Ride The Pink Horse (1947) Robert Montgomery, Thomas Gomez, Wanda Hendrix",
+      "year": 1947,
+      "director": "Unknown Director",
+      "archive_id": "ride-the-pink-horse-1947",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/ride-the-pink-horse-1947/Ride the Pink Horse (1947) Robert Montgomery, Thomas Gomez, Wanda Hendrix.ia.mp4",
+      "license": "Open Archive",
+      "description": "Ride the Pink Horse is a 1947 FILM NOlR crime film produced by Universal Studios. It was directed by Robert Montgomery, who also stars in it, from a screenplay by Ben Hecht and Charles Lederer, which was based on the 1946 novel of the same title by Dorothy B. Hughes. Thomas Gomez was nominated for a Best Supporting Actor Oscar for his performance. Wanda Hendrix also stars. \u00a0 You can find out more about this movie from Wikipedia . A detailed article from online blog The Film Board may still be available.\u00a0"
+    },
+    {
+      "title": "Nightmare Alley (1947) [720p High Res.] Tyrone Power, Joan Blondell, Coleen Gray, Helen Walker",
+      "year": 1947,
+      "director": "Unknown Director",
+      "archive_id": "nightmare-alley-1947-720p",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/nightmare-alley-1947-720p/Nightmare Alley (1947) [720p High Res.] Tyrone Power, Joan Blondell, Coleen Grey,  Helen Walker.ia.mp4",
+      "license": "Open Archive",
+      "description": "Nightmare Alley is a 1947 FILM NOlR directed by Edmund Goulding, starring Tyrone Power, Joan Blondell, Coleen Gray and Helen Walker. The film is based on the 1946 novel of the same title, written by William Lindsay Gresham. \u00a0 To make the film more believable, the producers built a full working carnival on ten acres (40,000 m 2 ) of the 20th Century Fox lot. They also hired over 100 sideshow attractions and carnival people to add further authenticity. \u00a0 Despite a strong promotion campaign, the film was not a financial success upon its original release, due in part to protests against some of the scandalous content. The film has since found acclaim and is regarded as a classic. \u00a0 You can find out more about this movie from Wikipedia and there are also reviews from the movie blogs D for Doom and Slant ."
+    },
+    {
+      "title": "Niagara (1953) Torrentes de Paix\u00e3o",
+      "year": 1953,
+      "director": "Henry Hathaway",
+      "archive_id": "niagara-1953-torrentes-de-paixao",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/niagara-1953-torrentes-de-paixao/Niagara 1953 full movie on Fmovies.ia.mp4",
+      "license": "Open Archive",
+      "description": "Durante a visita de dois casais \u00e0s cataratas do Niagara, fortes tens\u00f5es surgem entre Rose e seu marido, George. A situa\u00e7\u00e3o se agrava quando o segundo casal acaba se envolvendo na hist\u00f3ria."
     }
   ],
   "scenes": [
@@ -28760,6 +28790,276 @@
         "nightclub / jazz bar",
         "interrogation / standoff",
         "melancholic"
+      ]
+    },
+    {
+      "scene_id": "ride-the-pink-horse-1947_scene_1",
+      "movie_id": "ride-the-pink-horse-1947",
+      "scene_number": 1,
+      "start_timecode": "00:18:59",
+      "end_timecode": "00:19:27",
+      "start_seconds": 1139.0,
+      "end_seconds": 1167.875,
+      "duration_seconds": 28.875,
+      "video_filename": "ride-the-pink-horse-1947_scene_1_28s_1080p.mp4",
+      "keyframe_filename": "ride-the-pink-horse-1947_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/ride-the-pink-horse-1947_scene_1_28s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/ride-the-pink-horse-1947_scene_1_thumb.jpg",
+      "transcription": "Jonathan's friend. She sends you his love. Mr. Lock, Mr. Gagan. Mr. Gagan. How do you do? Care to have a drink with us?",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, nightclub / jazz bar.",
+      "synopsis": "In a fatalistic exchange from 'Ride The Pink Horse (1947) Robert Montgomery, Thomas Gomez, Wanda Hendrix' (1947), dialogue centers on \"Jonathan's friend. She sends you his love. Mr. Lock, Mr. Gagan. Mr. Gagan. How do you do? Care to have a drink with us?\" framed against femme fatale, nightclub / jazz bar.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "nightclub / jazz bar",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "nightclub / jazz bar",
+        "interrogation / standoff",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "ride-the-pink-horse-1947_scene_2",
+      "movie_id": "ride-the-pink-horse-1947",
+      "scene_number": 2,
+      "start_timecode": "00:19:27",
+      "end_timecode": "00:19:45",
+      "start_seconds": 1167.875,
+      "end_seconds": 1185.25,
+      "duration_seconds": 17.375,
+      "video_filename": "ride-the-pink-horse-1947_scene_2_17s_1080p.mp4",
+      "keyframe_filename": "ride-the-pink-horse-1947_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/ride-the-pink-horse-1947_scene_2_17s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/ride-the-pink-horse-1947_scene_2_thumb.jpg",
+      "transcription": "I was thirsty maybe he could use a little company He looks lonely. I'm a friend of Frank Hugo. I told mr. Lock about your message He's got to talk on the phone with Frank in an hour. We thought you might care to expand it No, I don't",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, fedora & trenchcoat.",
+      "synopsis": "In a paranoid exchange from 'Ride The Pink Horse (1947) Robert Montgomery, Thomas Gomez, Wanda Hendrix' (1947), dialogue centers on \"I was thirsty maybe he could use a little company He looks lonely. I'm a friend of Frank Hugo. I told mr. Lock about your message He's...\" framed against femme fatale, fedora & trenchcoat.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "femme fatale",
+        "fedora & trenchcoat",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "ride-the-pink-horse-1947_scene_3",
+      "movie_id": "ride-the-pink-horse-1947",
+      "scene_number": 3,
+      "start_timecode": "00:19:52",
+      "end_timecode": "00:20:01",
+      "start_seconds": 1192.0,
+      "end_seconds": 1201.25,
+      "duration_seconds": 9.25,
+      "video_filename": "ride-the-pink-horse-1947_scene_3_9s_1080p.mp4",
+      "keyframe_filename": "ride-the-pink-horse-1947_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/ride-the-pink-horse-1947_scene_3_9s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/ride-the-pink-horse-1947_scene_3_thumb.jpg",
+      "transcription": "No, thanks. If your business is important, I could tell it to Frank and expedite matters, perhaps. No, I don't think so.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, fedora & trenchcoat.",
+      "synopsis": "In a paranoid exchange from 'Ride The Pink Horse (1947) Robert Montgomery, Thomas Gomez, Wanda Hendrix' (1947), dialogue centers on \"No, thanks. If your business is important, I could tell it to Frank and expedite matters, perhaps. No, I don't think so.\" framed against femme fatale, fedora & trenchcoat.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "femme fatale",
+        "fedora & trenchcoat",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "nightmare-alley-1947-720p_scene_1",
+      "movie_id": "nightmare-alley-1947-720p",
+      "scene_number": 1,
+      "start_timecode": "00:34:52",
+      "end_timecode": "00:35:08",
+      "start_seconds": 2092.889378,
+      "end_seconds": 2108.5299999999997,
+      "duration_seconds": 15.640622000000008,
+      "video_filename": "nightmare-alley-1947-720p_scene_1_15s_1080p.mp4",
+      "keyframe_filename": "nightmare-alley-1947-720p_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/nightmare-alley-1947-720p_scene_1_15s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/nightmare-alley-1947-720p_scene_1_thumb.jpg",
+      "transcription": "We didn't do anything wrong. We've got decent women in this town, daughters and growing girls. Come on. Just a moment, Sheriff. Molly. The chair. Get out of that contraption.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, nightclub / jazz bar.",
+      "synopsis": "In a fatalistic exchange from 'Nightmare Alley (1947) [720p High Res.] Tyrone Power, Joan Blondell, Coleen Gray, Helen Walker' (1947), dialogue centers on \"We didn't do anything wrong. We've got decent women in this town, daughters and growing girls. Come on. Just a moment, Sheriff. Molly....\" framed against femme fatale, nightclub / jazz bar.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "nightclub / jazz bar",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "nightclub / jazz bar",
+        "interrogation / standoff",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "nightmare-alley-1947-720p_scene_2",
+      "movie_id": "nightmare-alley-1947-720p",
+      "scene_number": 2,
+      "start_timecode": "00:35:10",
+      "end_timecode": "00:35:42",
+      "start_seconds": 2110.907378,
+      "end_seconds": 2142.814244,
+      "duration_seconds": 31.906866000000036,
+      "video_filename": "nightmare-alley-1947-720p_scene_2_31s_1080p.mp4",
+      "keyframe_filename": "nightmare-alley-1947-720p_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/nightmare-alley-1947-720p_scene_2_31s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/nightmare-alley-1947-720p_scene_2_thumb.jpg",
+      "transcription": "Now you can see the reason, Marshall, for the costume this young lady is forced to wear. The electricity would ignite any ordinary fabric. And only by wearing the thinnest covering, can she avoid bursting into flame. That's right, Chief. Thousands of bolts occur and cover her body like a sheep. You can't pull the wool over my eyes with a lot of sparks. I've done business with you carnival crooks before. Get that geek in here, you can talk to the judge.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, nightclub / jazz bar.",
+      "synopsis": "In a paranoid exchange from 'Nightmare Alley (1947) [720p High Res.] Tyrone Power, Joan Blondell, Coleen Gray, Helen Walker' (1947), dialogue centers on \"Now you can see the reason, Marshall, for the costume this young lady is forced to wear. The electricity would ignite any ordinary...\" framed against femme fatale, nightclub / jazz bar.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "femme fatale",
+        "nightclub / jazz bar",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "nightclub / jazz bar",
+        "fedora & trenchcoat",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "nightmare-alley-1947-720p_scene_3",
+      "movie_id": "nightmare-alley-1947-720p",
+      "scene_number": 3,
+      "start_timecode": "00:35:42",
+      "end_timecode": "00:36:18",
+      "start_seconds": 2142.814244,
+      "end_seconds": 2178.975378,
+      "duration_seconds": 36.16113399999995,
+      "video_filename": "nightmare-alley-1947-720p_scene_3_36s_1080p.mp4",
+      "keyframe_filename": "nightmare-alley-1947-720p_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/nightmare-alley-1947-720p_scene_3_36s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/nightmare-alley-1947-720p_scene_3_thumb.jpg",
+      "transcription": "Go get that geek put a shirt or something on him first wait a minute Let me take a crack at that hick you daffy you want to fix the whole show slip me a couple of bills You can't bribe these guys. Come on. Come on. Give me the dough. It won't work. I'm not gonna bribe him That's what they say. No, no, no, we're not bothering any of the town folk Excuse me Marshall huh? Now look young fella. I don't want any more of you so if so Apardon me sir, but there seem to be several bills coming out of your pocket another minute in you'd have lost your money Marshall",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a melancholic exchange from 'Nightmare Alley (1947) [720p High Res.] Tyrone Power, Joan Blondell, Coleen Gray, Helen Walker' (1947), dialogue centers on \"Go get that geek put a shirt or something on him first wait a minute Let me take a crack at that hick you daffy you want to fix the...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "cigarette smoke"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "cigarette smoke",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "niagara-1953-torrentes-de-paixao_scene_1",
+      "movie_id": "niagara-1953-torrentes-de-paixao",
+      "scene_number": 1,
+      "start_timecode": "00:24:21",
+      "end_timecode": "00:24:44",
+      "start_seconds": 1461.279289,
+      "end_seconds": 1484.802811,
+      "duration_seconds": 23.523521999999986,
+      "video_filename": "niagara-1953-torrentes-de-paixao_scene_1_23s_1080p.mp4",
+      "keyframe_filename": "niagara-1953-torrentes-de-paixao_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/niagara-1953-torrentes-de-paixao_scene_1_23s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/niagara-1953-torrentes-de-paixao_scene_1_thumb.jpg",
+      "transcription": "Got myself a ringside table Look at those couple of colors. I never heard of before This is my husband. Mr. Lomas. Hello You got yourself quite a girl. Well, she'll do for a while. Hi. We better be going",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'Niagara (1953) Torrentes de Paix\u00e3o' (1953), dialogue centers on \"Got myself a ringside table Look at those couple of colors. I never heard of before This is my husband. Mr. Lomas. Hello You got...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "niagara-1953-torrentes-de-paixao_scene_2",
+      "movie_id": "niagara-1953-torrentes-de-paixao",
+      "scene_number": 2,
+      "start_timecode": "00:32:53",
+      "end_timecode": "00:33:02",
+      "start_seconds": 1973.7918,
+      "end_seconds": 1982.4254329999999,
+      "duration_seconds": 8.633633000000032,
+      "video_filename": "niagara-1953-torrentes-de-paixao_scene_2_8s_1080p.mp4",
+      "keyframe_filename": "niagara-1953-torrentes-de-paixao_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/niagara-1953-torrentes-de-paixao_scene_2_8s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/niagara-1953-torrentes-de-paixao_scene_2_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, dutch angle framing.",
+      "synopsis": "An atmospheric 9-second sequence from 'Niagara (1953) Torrentes de Paix\u00e3o' (1953) driven by femme fatale, dutch angle framing and a paranoid tone.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "femme fatale",
+        "dutch angle framing",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "dutch angle framing",
+        "fedora & trenchcoat",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "niagara-1953-torrentes-de-paixao_scene_3",
+      "movie_id": "niagara-1953-torrentes-de-paixao",
+      "scene_number": 3,
+      "start_timecode": "00:34:13",
+      "end_timecode": "00:34:22",
+      "start_seconds": 2053.997,
+      "end_seconds": 2062.6306329999998,
+      "duration_seconds": 8.633633000000032,
+      "video_filename": "niagara-1953-torrentes-de-paixao_scene_3_8s_1080p.mp4",
+      "keyframe_filename": "niagara-1953-torrentes-de-paixao_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/niagara-1953-torrentes-de-paixao_scene_3_8s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/niagara-1953-torrentes-de-paixao_scene_3_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, interrogation / standoff.",
+      "synopsis": "An atmospheric 9-second sequence from 'Niagara (1953) Torrentes de Paix\u00e3o' (1953) driven by fedora & trenchcoat, interrogation / standoff and a paranoid tone.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "femme fatale"
+      ],
+      "tags": [
+        "film noir",
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "femme fatale",
+        "paranoid"
       ]
     }
   ]
