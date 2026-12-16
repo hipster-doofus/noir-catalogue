@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-14T20:24:13.578839+00:00",
-  "total_movies": 230,
-  "total_scenes": 913,
+  "updated_at": "2026-12-16T00:04:56.887779+00:00",
+  "total_movies": 233,
+  "total_scenes": 922,
   "genre": "film noir",
   "source": "Internet Archive",
   "category": "feature_films",
@@ -2311,6 +2311,36 @@
       "video_url": "https://archive.org/download/elevator-to-the-gallows-58/Elevator to the Gallows1958.mp4",
       "license": "Open Archive",
       "description": "For his feature debut, twenty-four-year-old Louis Malle brought together a mesmerizing performance by Jeanne Moreau, evocative cinematography by Henri Deca\u00eb, and a now legendary jazz score by Miles Davis. Taking place over the course of one restless Paris night, Malle\u2019s richly atmospheric crime thriller stars Moreau and Maurice Ronet as lovers whose plan to murder her husband (his boss) goes awry, setting off a chain of events that seals their fate. A career touchstone for its director and female star, Elevator to the Gallows was an astonishing beginning to Malle\u2019s eclectic body of work, and it established Moreau as one of the most captivating actors ever to grace the screen. Directed by Louis Malle Screenplay by Louis Malle and Roger Nimier Based on the novel by No\u00ebl Calef Produced by Jean Thuillier Cinematography by Henri Deca\u00eb Camera Operators: Jean Rabier and Andr\u00e9 Villard Music by Miles Davis Editing by L\u00e9onide Azar Production Design by Jean Mandaroux and Rino Mondellini Makeup by Boris de Fast Sound by Raymond Gauguier Starring Jeanne Moreau, Maurice Ronet, Georges Poujouly, Yori Bertin, Jean Wall, Lino Ventura, Iv\u00e1n Petrovich, and Elga Andersen"
+    },
+    {
+      "title": "Strange Illusion",
+      "year": 1945,
+      "director": "Edgar G. Ulmer",
+      "archive_id": "Strange_Illusion",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/Strange_Illusion/Strange_Illusion.mp4",
+      "license": "Open Archive",
+      "description": "\"Adolescent believes that his widowed mother's suitor may have murdered his father. Stylish cheapie by the recognized master of stylish cheapies.\" - noir expert Spencer Selby"
+    },
+    {
+      "title": "Kiss Me Deadly (1955, ) Dir: Robert Aldrich Featuring Ralph Meeker - Film Noir",
+      "year": 1955,
+      "director": "Unknown Director",
+      "archive_id": "kissmedeadly1955_202001",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/kissmedeadly1955_202001/Kiss Me Deadly (1955, USA) Directed by Robert Aldrich Featuring Ralph Meeker - Film Noir Full Movie.mp4",
+      "license": "Open Archive",
+      "description": "Kiss Me Deadly is an independently made 1955 American film noir, produced and directed by Robert Aldrich, and starring Ralph Meeker, Albert Dekker, Paul Stewart, Juano Hernandez, Wesley Addy, and with Maxine Cooper and Cloris Leachman in their feature film debuts.The screenplay was written by Aldrich and A.I. Bezzerides, based on Mickey Spillane's crime novel Kiss Me, Deadly. Wikipedia: https://en.wikipedia.org/wiki/Kiss_Me_Deadly Suggested Film Noirs: http://bit.ly/2tLevkl The Internet Archive is an excellent choice for entire full length Netflix & YouTube style uploads of drama, mystery, thriller & crime noir movies from the UK & USA for free. Download complete online British & American classic black & white films from the 1940s & 1950s."
+    },
+    {
+      "title": "Walk the Dark Street (1956)",
+      "year": 1950,
+      "director": "Unknown Director",
+      "archive_id": "WalkTheDarkStreet",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/WalkTheDarkStreet/WalkTheDarkStreet1956.mp4",
+      "license": "Open Archive",
+      "description": "Check out the IMDb page for this film for more details. http://www.imdb.com/title/tt0049932/"
     }
   ],
   "scenes": [
@@ -28460,6 +28490,276 @@
         "fedora & trenchcoat",
         "dutch angle framing",
         "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "Strange_Illusion_scene_1",
+      "movie_id": "Strange_Illusion",
+      "scene_number": 1,
+      "start_timecode": "00:09:08",
+      "end_timecode": "00:09:56",
+      "start_seconds": 548.0,
+      "end_seconds": 596.7487,
+      "duration_seconds": 48.7487,
+      "video_filename": "Strange_Illusion_scene_1_48s_1080p.mp4",
+      "keyframe_filename": "Strange_Illusion_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/Strange_Illusion_scene_1_48s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/Strange_Illusion_scene_1_thumb.jpg",
+      "transcription": "Well, he's fine looking man, nice talkin' too, but things actin' my place to venture an opinion, no sir, you don't like it. Why do you see how it is? Being with the judge so many years, I got to know just what folks he like and do like, and I kind of suspect this Mr. Curtis wouldn't be on the list, no sir. I say, but don't you take no pre congested ideas for me Mr. Paul, take constant, like the judge used to say, to an exact undoing fluids on a page, not sir. That's right man. I better take you back upstairs, should I run you a bastard? Never mind, I'll just take a shower.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, interrogation / standoff.",
+      "synopsis": "In a paranoid exchange from 'Strange Illusion' (1945), dialogue centers on \"Well, he's fine looking man, nice talkin' too, but things actin' my place to venture an opinion, no sir, you don't like it. Why do you...\" framed against fedora & trenchcoat, interrogation / standoff.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "Strange_Illusion_scene_2",
+      "movie_id": "Strange_Illusion",
+      "scene_number": 2,
+      "start_timecode": "00:16:16",
+      "end_timecode": "00:16:34",
+      "start_seconds": 976.2278,
+      "end_seconds": 994.446,
+      "duration_seconds": 18.218200000000024,
+      "video_filename": "Strange_Illusion_scene_2_18s_1080p.mp4",
+      "keyframe_filename": "Strange_Illusion_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/Strange_Illusion_scene_2_18s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/Strange_Illusion_scene_2_thumb.jpg",
+      "transcription": "from India but has such a divine taste don't you like it nice girls are supposed to take jewelry from strange man he's not a strange man",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'Strange Illusion' (1945), dialogue centers on \"from India but has such a divine taste don't you like it nice girls are supposed to take jewelry from strange man he's not a strange man\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "Strange_Illusion_scene_3",
+      "movie_id": "Strange_Illusion",
+      "scene_number": 3,
+      "start_timecode": "00:16:34",
+      "end_timecode": "00:16:44",
+      "start_seconds": 994.446,
+      "end_seconds": 1004.2558,
+      "duration_seconds": 9.809799999999996,
+      "video_filename": "Strange_Illusion_scene_3_9s_1080p.mp4",
+      "keyframe_filename": "Strange_Illusion_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/Strange_Illusion_scene_3_9s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/Strange_Illusion_scene_3_thumb.jpg",
+      "transcription": "What's wrong? You're as white as a sheet. I feel. I do. Come on.",
+      "visual_description": "Features an intimate close-up shot focusing on facial expression and shadow, accented by interrogation / standoff, fedora & trenchcoat.",
+      "synopsis": "In a paranoid exchange from 'Strange Illusion' (1945), dialogue centers on \"What's wrong? You're as white as a sheet. I feel. I do. Come on.\" framed against interrogation / standoff, fedora & trenchcoat.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "femme fatale"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "femme fatale",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "kissmedeadly1955_202001_scene_1",
+      "movie_id": "kissmedeadly1955_202001",
+      "scene_number": 1,
+      "start_timecode": "00:25:56",
+      "end_timecode": "00:26:01",
+      "start_seconds": 1556.0,
+      "end_seconds": 1561.005,
+      "duration_seconds": 5.005,
+      "video_filename": "kissmedeadly1955_202001_scene_1_5s_1080p.mp4",
+      "keyframe_filename": "kissmedeadly1955_202001_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/kissmedeadly1955_202001_scene_1_5s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/kissmedeadly1955_202001_scene_1_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a stark silhouette framed against a bright doorway or window, accented by fedora & trenchcoat, cigarette smoke.",
+      "synopsis": "An atmospheric 5-second sequence from 'Kiss Me Deadly (1955, ) Dir: Robert Aldrich Featuring Ralph Meeker - Film Noir' (1955) driven by fedora & trenchcoat, cigarette smoke and a paranoid tone.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "cigarette smoke",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "fedora & trenchcoat",
+        "cigarette smoke",
+        "interrogation / standoff",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "kissmedeadly1955_202001_scene_2",
+      "movie_id": "kissmedeadly1955_202001",
+      "scene_number": 2,
+      "start_timecode": "00:26:01",
+      "end_timecode": "00:26:07",
+      "start_seconds": 1561.005,
+      "end_seconds": 1567.76175,
+      "duration_seconds": 6.756749999999999,
+      "video_filename": "kissmedeadly1955_202001_scene_2_6s_1080p.mp4",
+      "keyframe_filename": "kissmedeadly1955_202001_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/kissmedeadly1955_202001_scene_2_6s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/kissmedeadly1955_202001_scene_2_thumb.jpg",
+      "transcription": "Have fun, yeah, how much?",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, telephone / late-night call.",
+      "synopsis": "In a paranoid exchange from 'Kiss Me Deadly (1955, ) Dir: Robert Aldrich Featuring Ralph Meeker - Film Noir' (1955), dialogue centers on \"Have fun, yeah, how much?\" framed against interrogation / standoff, telephone / late-night call.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "fedora & trenchcoat",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "kissmedeadly1955_202001_scene_3",
+      "movie_id": "kissmedeadly1955_202001",
+      "scene_number": 3,
+      "start_timecode": "00:26:07",
+      "end_timecode": "00:27:45",
+      "start_seconds": 1567.76175,
+      "end_seconds": 1665.734625,
+      "duration_seconds": 97.97287499999999,
+      "video_filename": "kissmedeadly1955_202001_scene_3_97s_1080p.mp4",
+      "keyframe_filename": "kissmedeadly1955_202001_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/kissmedeadly1955_202001_scene_3_97s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/kissmedeadly1955_202001_scene_3_thumb.jpg",
+      "transcription": "Damn like always",
+      "visual_description": "Features an intimate close-up shot focusing on facial expression and shadow, accented by femme fatale, fedora & trenchcoat.",
+      "synopsis": "In a paranoid exchange from 'Kiss Me Deadly (1955, ) Dir: Robert Aldrich Featuring Ralph Meeker - Film Noir' (1955), dialogue centers on \"Damn like always\" framed against femme fatale, fedora & trenchcoat.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "femme fatale",
+        "fedora & trenchcoat",
+        "cigarette smoke"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "cigarette smoke",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "WalkTheDarkStreet_scene_1",
+      "movie_id": "WalkTheDarkStreet",
+      "scene_number": 1,
+      "start_timecode": "00:17:32",
+      "end_timecode": "00:18:20",
+      "start_seconds": 1052.8,
+      "end_seconds": 1100.7,
+      "duration_seconds": 47.89999999999998,
+      "video_filename": "WalkTheDarkStreet_scene_1_47s_1080p.mp4",
+      "keyframe_filename": "WalkTheDarkStreet_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/WalkTheDarkStreet_scene_1_47s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/WalkTheDarkStreet_scene_1_thumb.jpg",
+      "transcription": "Well, I don't get it, for a man who's hunted big stuff isn't this somewhat tame. Tame isn't the word, what we'll have to do from now on. Began going on the blink about a year ago, the doctor told me to cut out all strenuous activity, especially hunting. You know what the first one they make me? It's a strangle. Might as well stop living. What I wouldn't do for one more hunt. It's got to be the best hunt, the best game in the world. Hey, wait a minute. How about you and me, Lodden? In what way? I thought you just said the dark told you. Not game. You and me hunting each other with two camera guns.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, telephone / late-night call.",
+      "synopsis": "In a fatalistic exchange from 'Walk the Dark Street (1956)' (1950), dialogue centers on \"Well, I don't get it, for a man who's hunted big stuff isn't this somewhat tame. Tame isn't the word, what we'll have to do from now on....\" framed against interrogation / standoff, telephone / late-night call.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "fedora & trenchcoat",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "WalkTheDarkStreet_scene_2",
+      "movie_id": "WalkTheDarkStreet",
+      "scene_number": 2,
+      "start_timecode": "00:22:01",
+      "end_timecode": "00:22:51",
+      "start_seconds": 1321.5,
+      "end_seconds": 1371.5,
+      "duration_seconds": 50.0,
+      "video_filename": "WalkTheDarkStreet_scene_2_50s_1080p.mp4",
+      "keyframe_filename": "WalkTheDarkStreet_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/WalkTheDarkStreet_scene_2_50s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/WalkTheDarkStreet_scene_2_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a wide atmospheric establishing shot showing deep architectural shadows, accented by interrogation / standoff, fedora & trenchcoat.",
+      "synopsis": "An atmospheric 50-second sequence from 'Walk the Dark Street (1956)' (1950) driven by interrogation / standoff, fedora & trenchcoat and a fatalistic tone.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "telephone / late-night call",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "WalkTheDarkStreet_scene_3",
+      "movie_id": "WalkTheDarkStreet",
+      "scene_number": 3,
+      "start_timecode": "00:23:26",
+      "end_timecode": "00:23:35",
+      "start_seconds": 1406.5,
+      "end_seconds": 1415.4,
+      "duration_seconds": 8.899999999999977,
+      "video_filename": "WalkTheDarkStreet_scene_3_8s_1080p.mp4",
+      "keyframe_filename": "WalkTheDarkStreet_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/WalkTheDarkStreet_scene_3_8s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/WalkTheDarkStreet_scene_3_thumb.jpg",
+      "transcription": "Like to dance I can take it or leave it I get off tonight a 30",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, nightclub / jazz bar.",
+      "synopsis": "In a melancholic exchange from 'Walk the Dark Street (1956)' (1950), dialogue centers on \"Like to dance I can take it or leave it I get off tonight a 30\" framed against femme fatale, nightclub / jazz bar.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "nightclub / jazz bar",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "nightclub / jazz bar",
+        "interrogation / standoff",
+        "melancholic"
       ]
     }
   ]
