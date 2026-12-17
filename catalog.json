@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16T15:07:08.412937+00:00",
-  "total_movies": 236,
-  "total_scenes": 931,
+  "updated_at": "2026-12-17T10:49:16.486923+00:00",
+  "total_movies": 239,
+  "total_scenes": 940,
   "genre": "film noir",
   "source": "Internet Archive",
   "category": "feature_films",
@@ -2371,6 +2371,36 @@
       "video_url": "https://archive.org/download/niagara-1953-torrentes-de-paixao/Niagara 1953 full movie on Fmovies.ia.mp4",
       "license": "Open Archive",
       "description": "Durante a visita de dois casais \u00e0s cataratas do Niagara, fortes tens\u00f5es surgem entre Rose e seu marido, George. A situa\u00e7\u00e3o se agrava quando o segundo casal acaba se envolvendo na hist\u00f3ria."
+    },
+    {
+      "title": "Scarlet Street",
+      "year": 1945,
+      "director": "Fritz Lang, Walter Wanger",
+      "archive_id": "ScarletStreet",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/ScarletStreet/Scarlet_Street.mp4",
+      "license": "Open Archive",
+      "description": "German director Fritz Lang is best known for the highly influential films from relatively early in his career, especially Metropolis (1927) and M (1931). But he also had a brief Hollywood heyday during the mid 1940s, when he made some of his best films. Scarlet Street has been claimed by film noir. This attribution is understandable. The lighting is dark, with heavy use of shadows. The characters are all shady as well. Kitty is certainly a femme fatale, although hints are dropped that she is an inherently decent person who has become completely corrupted by Johnny. Being the most naive, Robinson is also the most sympathetic. But even he eventually turns to crime to fulfill his passions. But while Scarlet Street has elements of film noir, it is in reality a black comedy. While Robinson plays it straight throughout, Bennett and Duryea camp it up marvelously. Bennett laughs when Robinson claims to be a painter: \"And here I had you pegged as a cashier!\" She also has to suppress laughter when Robinson reveals that he is married, and shock when Duryea passes her off as the mysterious painter."
+    },
+    {
+      "title": "1940 - Rebeca - Alfred Hitchcock",
+      "year": 1950,
+      "director": "Unknown Director",
+      "archive_id": "1940rebecaalfredhitchcock",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/1940rebecaalfredhitchcock/1940 - Rebeca - Alfred Hitchcock-c.ia.mp4",
+      "license": "Open Archive",
+      "description": "Rebeca Alfred Hitchcock"
+    },
+    {
+      "title": "Detour",
+      "year": 1945,
+      "director": "Producers Releasing Corporation",
+      "archive_id": "Detour_66",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/Detour_66/DetourPresentedByMoviePowder.mp4",
+      "license": "Open Archive",
+      "description": "In flashback, New York nightclub pianist Al Roberts hitchhikes to Hollywood to join his girl Sue. On a rainy night, the sleazy gambler he's riding with mysteriously dies; afraid of the police, Roberts takes the man's identity. But thanks to a blackmailing dame, Roberts' every move plunges him deeper into trouble... - IMDB Description"
     }
   ],
   "scenes": [
@@ -29059,6 +29089,276 @@
         "fedora & trenchcoat",
         "interrogation / standoff",
         "femme fatale",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "ScarletStreet_scene_1",
+      "movie_id": "ScarletStreet",
+      "scene_number": 1,
+      "start_timecode": "00:29:24",
+      "end_timecode": "00:29:38",
+      "start_seconds": 1764.64,
+      "end_seconds": 1778.8,
+      "duration_seconds": 14.159999999999997,
+      "video_filename": "ScarletStreet_scene_1_14s_1080p.mp4",
+      "keyframe_filename": "ScarletStreet_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/ScarletStreet_scene_1_14s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/ScarletStreet_scene_1_thumb.jpg",
+      "transcription": "Maybe I could paint that. If you put up the money for a studio apartment, then I'd have a place to live and you could paint that. Don't you see? This could paint my portrait.",
+      "visual_description": "Features an intimate close-up shot focusing on facial expression and shadow, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a melancholic exchange from 'Scarlet Street' (1945), dialogue centers on \"Maybe I could paint that. If you put up the money for a studio apartment, then I'd have a place to live and you could paint that. Don't...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "ScarletStreet_scene_2",
+      "movie_id": "ScarletStreet",
+      "scene_number": 2,
+      "start_timecode": "00:34:51",
+      "end_timecode": "00:35:09",
+      "start_seconds": 2091.52,
+      "end_seconds": 2109.04,
+      "duration_seconds": 17.52000000000004,
+      "video_filename": "ScarletStreet_scene_2_17s_1080p.mp4",
+      "keyframe_filename": "ScarletStreet_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/ScarletStreet_scene_2_17s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/ScarletStreet_scene_2_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, telephone / late-night call.",
+      "synopsis": "An atmospheric 18-second sequence from 'Scarlet Street' (1945) driven by interrogation / standoff, telephone / late-night call and a melancholic tone.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "dutch angle framing",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "ScarletStreet_scene_3",
+      "movie_id": "ScarletStreet",
+      "scene_number": 3,
+      "start_timecode": "00:39:31",
+      "end_timecode": "00:39:56",
+      "start_seconds": 2371.7200000000003,
+      "end_seconds": 2396.08,
+      "duration_seconds": 24.360000000000014,
+      "video_filename": "ScarletStreet_scene_3_24s_1080p.mp4",
+      "keyframe_filename": "ScarletStreet_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/ScarletStreet_scene_3_24s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/ScarletStreet_scene_3_thumb.jpg",
+      "transcription": "That's all I have left. You know where to get more, don't you lady like? Told me I hadn't sold any pictures for a long time. And I'm in hot for all this.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, telephone / late-night call.",
+      "synopsis": "In a melancholic exchange from 'Scarlet Street' (1945), dialogue centers on \"That's all I have left. You know where to get more, don't you lady like? Told me I hadn't sold any pictures for a long time. And I'm in...\" framed against femme fatale, telephone / late-night call.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "telephone / late-night call",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "telephone / late-night call",
+        "interrogation / standoff",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "1940rebecaalfredhitchcock_scene_1",
+      "movie_id": "1940rebecaalfredhitchcock",
+      "scene_number": 1,
+      "start_timecode": "00:28:07",
+      "end_timecode": "00:28:35",
+      "start_seconds": 1687.0,
+      "end_seconds": 1715.903878,
+      "duration_seconds": 28.903878,
+      "video_filename": "1940rebecaalfredhitchcock_scene_1_28s_1080p.mp4",
+      "keyframe_filename": "1940rebecaalfredhitchcock_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/1940rebecaalfredhitchcock_scene_1_28s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/1940rebecaalfredhitchcock_scene_1_thumb.jpg",
+      "transcription": "Or at least. Open back, sir, lovely. Perfectly lovely. Perfectly lovely. Welcome home, Mr. De Winter. Thank you, sir.",
+      "visual_description": "Features an intimate close-up shot focusing on facial expression and shadow, accented by femme fatale, fedora & trenchcoat.",
+      "synopsis": "In a melancholic exchange from '1940 - Rebeca - Alfred Hitchcock' (1950), dialogue centers on \"Or at least. Open back, sir, lovely. Perfectly lovely. Perfectly lovely. Welcome home, Mr. De Winter. Thank you, sir.\" framed against femme fatale, fedora & trenchcoat.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "fedora & trenchcoat",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "telephone / late-night call",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "1940rebecaalfredhitchcock_scene_2",
+      "movie_id": "1940rebecaalfredhitchcock",
+      "scene_number": 2,
+      "start_timecode": "00:31:46",
+      "end_timecode": "00:32:16",
+      "start_seconds": 1906.594378,
+      "end_seconds": 1936.7495,
+      "duration_seconds": 30.155122000000006,
+      "video_filename": "1940rebecaalfredhitchcock_scene_2_30s_1080p.mp4",
+      "keyframe_filename": "1940rebecaalfredhitchcock_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/1940rebecaalfredhitchcock_scene_2_30s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/1940rebecaalfredhitchcock_scene_2_thumb.jpg",
+      "transcription": "I hope you approve the new decoration of these rooms, Madam. Oh, I didn't know it'd been changed. I hope you haven't been to much travel. I only followed up Mr. de Winter's instructions. Well, what did it look like before? It had an old paper and different hangs. It was never used much, except for occasional visitors. Oh, then it wasn't Mr. de Winter's room originally. No, Madam. He's never used the East Wing before. Of course, there's no view of the sea from here.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a melancholic exchange from '1940 - Rebeca - Alfred Hitchcock' (1950), dialogue centers on \"I hope you approve the new decoration of these rooms, Madam. Oh, I didn't know it'd been changed. I hope you haven't been to much...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "1940rebecaalfredhitchcock_scene_3",
+      "movie_id": "1940rebecaalfredhitchcock",
+      "scene_number": 3,
+      "start_timecode": "00:39:50",
+      "end_timecode": "00:40:12",
+      "start_seconds": 2390.327633,
+      "end_seconds": 2412.099378,
+      "duration_seconds": 21.77174500000001,
+      "video_filename": "1940rebecaalfredhitchcock_scene_3_21s_1080p.mp4",
+      "keyframe_filename": "1940rebecaalfredhitchcock_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/1940rebecaalfredhitchcock_scene_3_21s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/1940rebecaalfredhitchcock_scene_3_thumb.jpg",
+      "transcription": "Mrs. Dewinter? Oh, I'm afraid you've made a mistake. Mrs. Dewinter's been dead for over a year. Avilla!",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by telephone / late-night call, femme fatale.",
+      "synopsis": "In a melancholic exchange from '1940 - Rebeca - Alfred Hitchcock' (1950), dialogue centers on \"Mrs. Dewinter? Oh, I'm afraid you've made a mistake. Mrs. Dewinter's been dead for over a year. Avilla!\" framed against telephone / late-night call, femme fatale.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "telephone / late-night call",
+        "femme fatale",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "telephone / late-night call",
+        "femme fatale",
+        "interrogation / standoff",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "Detour_66_scene_1",
+      "movie_id": "Detour_66",
+      "scene_number": 1,
+      "start_timecode": "00:38:54",
+      "end_timecode": "00:39:26",
+      "start_seconds": 2334.914095,
+      "end_seconds": 2366.440367,
+      "duration_seconds": 31.526272000000063,
+      "video_filename": "Detour_66_scene_1_31s_1080p.mp4",
+      "keyframe_filename": "Detour_66_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/Detour_66_scene_1_31s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/Detour_66_scene_1_thumb.jpg",
+      "transcription": "You fell that's how it happened, just like I told you. Sure, and then he made your present of his belongings. I explained why I was doing that. Doesn't make a difference one way or another. I'm not a morna. I like tasco even less than I like you. Yeah, I saw what you did to him. What do you mean? Scratches on his wrist. Sure, I scratched him. Well, so you did. So your idea was to drive the car a little way, maybe into San Bernardino and then leave it. You weren't going to sell it? Sell it. You think I'm crazy? Somebody else's car? See, all I want to do is leave it somewhere and forget I ever saw it.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, fedora & trenchcoat.",
+      "synopsis": "In a paranoid exchange from 'Detour' (1945), dialogue centers on \"You fell that's how it happened, just like I told you. Sure, and then he made your present of his belongings. I explained why I was...\" framed against femme fatale, fedora & trenchcoat.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "femme fatale",
+        "fedora & trenchcoat",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "Detour_66_scene_2",
+      "movie_id": "Detour_66",
+      "scene_number": 2,
+      "start_timecode": "00:42:11",
+      "end_timecode": "00:42:30",
+      "start_seconds": 2531.82819,
+      "end_seconds": 2550.218515,
+      "duration_seconds": 18.390325000000075,
+      "video_filename": "Detour_66_scene_2_18s_1080p.mp4",
+      "keyframe_filename": "Detour_66_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/Detour_66_scene_2_18s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/Detour_66_scene_2_thumb.jpg",
+      "transcription": "Oh boy, it sure feels good to be clean again. I must be ten pounds lighter. You must be.",
+      "visual_description": "Features a wide atmospheric establishing shot showing deep architectural shadows, accented by femme fatale, telephone / late-night call.",
+      "synopsis": "In a melancholic exchange from 'Detour' (1945), dialogue centers on \"Oh boy, it sure feels good to be clean again. I must be ten pounds lighter. You must be.\" framed against femme fatale, telephone / late-night call.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "telephone / late-night call",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "telephone / late-night call",
+        "interrogation / standoff",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "Detour_66_scene_3",
+      "movie_id": "Detour_66",
+      "scene_number": 3,
+      "start_timecode": "00:42:35",
+      "end_timecode": "00:42:44",
+      "start_seconds": 2555.472894,
+      "end_seconds": 2564.1050880000003,
+      "duration_seconds": 8.632194000000027,
+      "video_filename": "Detour_66_scene_3_8s_1080p.mp4",
+      "keyframe_filename": "Detour_66_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/Detour_66_scene_3_8s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/Detour_66_scene_3_thumb.jpg",
+      "transcription": "I wish that guy with a sax would give up, gets on my nerves.",
+      "visual_description": "Features a wide atmospheric establishing shot showing deep architectural shadows, accented by interrogation / standoff, telephone / late-night call.",
+      "synopsis": "In a paranoid exchange from 'Detour' (1945), dialogue centers on \"I wish that guy with a sax would give up, gets on my nerves.\" framed against interrogation / standoff, telephone / late-night call.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "cigarette smoke"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "cigarette smoke",
         "paranoid"
       ]
     }
