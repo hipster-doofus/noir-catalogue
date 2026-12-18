@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T10:49:16.486923+00:00",
-  "total_movies": 239,
-  "total_scenes": 940,
+  "updated_at": "2026-12-18T10:18:06.049214+00:00",
+  "total_movies": 240,
+  "total_scenes": 943,
   "genre": "film noir",
   "source": "Internet Archive",
   "category": "feature_films",
@@ -2401,6 +2401,16 @@
       "video_url": "https://archive.org/download/Detour_66/DetourPresentedByMoviePowder.mp4",
       "license": "Open Archive",
       "description": "In flashback, New York nightclub pianist Al Roberts hitchhikes to Hollywood to join his girl Sue. On a rainy night, the sleazy gambler he's riding with mysteriously dies; afraid of the police, Roberts takes the man's identity. But thanks to a blackmailing dame, Roberts' every move plunges him deeper into trouble... - IMDB Description"
+    },
+    {
+      "title": "The Second Woman",
+      "year": 1950,
+      "director": "Harry Popkin Productions",
+      "archive_id": "TheSecondWoman720p1950",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/TheSecondWoman720p1950/TheSecondWoman720p.mp4",
+      "license": "Open Archive",
+      "description": "Title: The Second Woman Summary: In flashback from a 'Rebecca'-style beginning: Ellen Foster, visiting her aunt on the California coast, meets neighbor Jeff Cohalan and his ultramodern clifftop house. Ellen is strongly ... Directed by: James V. Kern Actors: Production Company: Harry Popkin Productions Release Date: 7 July 1950 (USA) Aspect Ratio: 1.33 : 1 In flashback from a 'Rebecca'-style beginning: Ellen Foster, visiting her aunt on the California coast, meets neighbor Jeff Cohalan and his ultramodern clifftop house. Ellen is strongly attracted to Jeff, who's being plagued by unexplainable accidents, major and minor. Bad luck, persecution...or paranoia? Warned that Jeff could be dangerous, Ellen fears that he's in danger, as the menacing atmosphere darkens."
     }
   ],
   "scenes": [
@@ -29360,6 +29370,96 @@
         "telephone / late-night call",
         "cigarette smoke",
         "paranoid"
+      ]
+    },
+    {
+      "scene_id": "TheSecondWoman720p1950_scene_1",
+      "movie_id": "TheSecondWoman720p1950",
+      "scene_number": 1,
+      "start_timecode": "00:28:46",
+      "end_timecode": "00:28:58",
+      "start_seconds": 1726.7377,
+      "end_seconds": 1738.1491,
+      "duration_seconds": 11.4114,
+      "video_filename": "TheSecondWoman720p1950_scene_1_11s_1080p.mp4",
+      "keyframe_filename": "TheSecondWoman720p1950_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/TheSecondWoman720p1950_scene_1_11s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/TheSecondWoman720p1950_scene_1_thumb.jpg",
+      "transcription": "I want to talk to you. Did I see you around my place last week? Me? Me?",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, femme fatale.",
+      "synopsis": "In a fatalistic exchange from 'The Second Woman' (1950), dialogue centers on \"I want to talk to you. Did I see you around my place last week? Me? Me?\" framed against interrogation / standoff, femme fatale.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "femme fatale",
+        "nightclub / jazz bar"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "femme fatale",
+        "nightclub / jazz bar",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "TheSecondWoman720p1950_scene_2",
+      "movie_id": "TheSecondWoman720p1950",
+      "scene_number": 2,
+      "start_timecode": "00:29:08",
+      "end_timecode": "00:30:05",
+      "start_seconds": 1748.8598,
+      "end_seconds": 1805.9168,
+      "duration_seconds": 57.056999999999995,
+      "video_filename": "TheSecondWoman720p1950_scene_2_57s_1080p.mp4",
+      "keyframe_filename": "TheSecondWoman720p1950_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/TheSecondWoman720p1950_scene_2_57s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/TheSecondWoman720p1950_scene_2_thumb.jpg",
+      "transcription": "I wonder what that was all about. Oh, the morning after the dance, I went over to see if Jeff was all right and there was a collar behind a bush. Did you see him yourself? No. But Jeff did. Oh. Cigarette? Thank you. Did you ever compile any figures on the incidence of mental diseases for your insurance company? No. They weren't on our list. Interesting subject. Who's saying and who isn't? Hard to tell sometimes. You know anything about paranoia? In form of a hallucination, isn't it? It starts with an inability to withstand stresses. Normal person experiences misfortune, throws it off sooner or later. But if a person is psychotic to begin with, he may start to imagine things.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a melancholic exchange from 'The Second Woman' (1950), dialogue centers on \"I wonder what that was all about. Oh, the morning after the dance, I went over to see if Jeff was all right and there was a collar...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "TheSecondWoman720p1950_scene_3",
+      "movie_id": "TheSecondWoman720p1950",
+      "scene_number": 3,
+      "start_timecode": "00:36:52",
+      "end_timecode": "00:37:16",
+      "start_seconds": 2212.0225,
+      "end_seconds": 2236.0465,
+      "duration_seconds": 24.024,
+      "video_filename": "TheSecondWoman720p1950_scene_3_24s_1080p.mp4",
+      "keyframe_filename": "TheSecondWoman720p1950_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/TheSecondWoman720p1950_scene_3_24s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/TheSecondWoman720p1950_scene_3_thumb.jpg",
+      "transcription": "Oh, Jeff. What are you doing here? I heard the dog howling. I heard that too. I could tell where it came from. No. It's around here someplace, but I can't locate it. But Jeff, listen.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a melancholic exchange from 'The Second Woman' (1950), dialogue centers on \"Oh, Jeff. What are you doing here? I heard the dog howling. I heard that too. I could tell where it came from. No. It's around here...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "melancholic"
       ]
     }
   ]
