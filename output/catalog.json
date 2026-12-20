@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-18T10:18:06.049214+00:00",
-  "total_movies": 240,
-  "total_scenes": 943,
+  "updated_at": "2026-12-20T10:00:09.219992+00:00",
+  "total_movies": 243,
+  "total_scenes": 952,
   "genre": "film noir",
   "source": "Internet Archive",
   "category": "feature_films",
@@ -2411,6 +2411,36 @@
       "video_url": "https://archive.org/download/TheSecondWoman720p1950/TheSecondWoman720p.mp4",
       "license": "Open Archive",
       "description": "Title: The Second Woman Summary: In flashback from a 'Rebecca'-style beginning: Ellen Foster, visiting her aunt on the California coast, meets neighbor Jeff Cohalan and his ultramodern clifftop house. Ellen is strongly ... Directed by: James V. Kern Actors: Production Company: Harry Popkin Productions Release Date: 7 July 1950 (USA) Aspect Ratio: 1.33 : 1 In flashback from a 'Rebecca'-style beginning: Ellen Foster, visiting her aunt on the California coast, meets neighbor Jeff Cohalan and his ultramodern clifftop house. Ellen is strongly attracted to Jeff, who's being plagued by unexplainable accidents, major and minor. Bad luck, persecution...or paranoia? Warned that Jeff could be dangerous, Ellen fears that he's in danger, as the menacing atmosphere darkens."
+    },
+    {
+      "title": "1951 - Detective Story - Brigada 21 - William Wyler - VOSE",
+      "year": 1951,
+      "director": "Unknown Director",
+      "archive_id": "1951-detective-story-brigada-21-william-wyler-vose",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/1951-detective-story-brigada-21-william-wyler-vose/1951 - Detective Story - Brigada 21 - William Wyler - VOSE.mp4",
+      "license": "Open Archive",
+      "description": "For Academic / Educational Use Only derechonoir.wordpress.com"
+    },
+    {
+      "title": "Destination Murder",
+      "year": 1950,
+      "director": "Edward L. Cahn Productions",
+      "archive_id": "DestinationMurder5036",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/DestinationMurder5036/Taming_the_Wild_1936.mp4",
+      "license": "Open Archive",
+      "description": "Title: Destination Murder Summary: Laura Mansfield's father is killed, apparently by a telegraphic messenger. She spots Jackie Wales in a police lineup, but can't identify him positively. Later, she arranges to meet him, and... Directed by: Edward L. Cahn Actors: Production Company: Edward L. Cahn Productions Release Date: 9 June 1950 (USA) Aspect Ratio: 1.37 : 1 Laura Mansfield's father is killed, apparently by a telegraphic messenger. She spots Jackie Wales in a police lineup, but can't identify him positively. Later, she arranges to meet him, and is convinced he was the killer, but he was acting for someone else. She gets to know Jackie to find out who the boss is, taking a job in the Vogue Club, owned by a man named Armitage. Meanwhile, Alice, Armitage's greedy mistress, goes after Jackie and lures him into blackmailing the nightclub owner. Armitage discovers the betrayal, and kills the two, but Laura schemes to get closer so she can prove him guilty."
+    },
+    {
+      "title": "1956 - The Killing - Atraco perfecto - Stanley Kubrick - VOSE",
+      "year": 1956,
+      "director": "Unknown Director",
+      "archive_id": "1956-the-killing-atraco-perfecto-stanley-kubrick-vose",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/1956-the-killing-atraco-perfecto-stanley-kubrick-vose/1956 - The Killing - Atraco perfecto - Stanley Kubrick - VOSE.mp4",
+      "license": "Open Archive",
+      "description": "For Academic / Educational Use Only"
     }
   ],
   "scenes": [
@@ -29459,6 +29489,276 @@
         "femme fatale",
         "interrogation / standoff",
         "fedora & trenchcoat",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "1951-detective-story-brigada-21-william-wyler-vose_scene_1",
+      "movie_id": "1951-detective-story-brigada-21-william-wyler-vose",
+      "scene_number": 1,
+      "start_timecode": "00:08:20",
+      "end_timecode": "00:08:30",
+      "start_seconds": 500.784789,
+      "end_seconds": 510.669678,
+      "duration_seconds": 9.884888999999994,
+      "video_filename": "1951-detective-story-brigada-21-william-wyler-vose_scene_1_9s_1080p.mp4",
+      "keyframe_filename": "1951-detective-story-brigada-21-william-wyler-vose_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/1951-detective-story-brigada-21-william-wyler-vose_scene_1_9s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/1951-detective-story-brigada-21-william-wyler-vose_scene_1_thumb.jpg",
+      "transcription": "Well, that's Dax's car. He's inside. He ain't going to wear it. Don't let him out of your sight. Oh, okay.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, femme fatale.",
+      "synopsis": "In a melancholic exchange from '1951 - Detective Story - Brigada 21 - William Wyler - VOSE' (1951), dialogue centers on \"Well, that's Dax's car. He's inside. He ain't going to wear it. Don't let him out of your sight. Oh, okay.\" framed against fedora & trenchcoat, femme fatale.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "femme fatale",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "fedora & trenchcoat",
+        "femme fatale",
+        "interrogation / standoff",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "1951-detective-story-brigada-21-william-wyler-vose_scene_2",
+      "movie_id": "1951-detective-story-brigada-21-william-wyler-vose",
+      "scene_number": 2,
+      "start_timecode": "00:09:49",
+      "end_timecode": "00:10:18",
+      "start_seconds": 589.873878,
+      "end_seconds": 618.402411,
+      "duration_seconds": 28.528532999999996,
+      "video_filename": "1951-detective-story-brigada-21-william-wyler-vose_scene_2_28s_1080p.mp4",
+      "keyframe_filename": "1951-detective-story-brigada-21-william-wyler-vose_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/1951-detective-story-brigada-21-william-wyler-vose_scene_2_28s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/1951-detective-story-brigada-21-william-wyler-vose_scene_2_thumb.jpg",
+      "transcription": "Got something for me? Here's your story. He stole $480, isn't it, are they? Regular Jesse James. Who do you steal it from, his mother? The old little Arthur. Story worth a picture? It's not ripe yet. Wait for his second offense. Don't try running for a buzzer. You just about reached that railing and suddenly you'd put on wait. Bullets are supersonic. The word. I won't. Either way. Empty a pocket. What'd you do with the money, are they?",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, femme fatale.",
+      "synopsis": "In a paranoid exchange from '1951 - Detective Story - Brigada 21 - William Wyler - VOSE' (1951), dialogue centers on \"Got something for me? Here's your story. He stole $480, isn't it, are they? Regular Jesse James. Who do you steal it from, his mother?...\" framed against fedora & trenchcoat, femme fatale.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "femme fatale",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "fedora & trenchcoat",
+        "femme fatale",
+        "interrogation / standoff",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "1951-detective-story-brigada-21-william-wyler-vose_scene_3",
+      "movie_id": "1951-detective-story-brigada-21-william-wyler-vose",
+      "scene_number": 3,
+      "start_timecode": "00:14:46",
+      "end_timecode": "00:15:13",
+      "start_seconds": 886.5455440000001,
+      "end_seconds": 913.6976999999999,
+      "duration_seconds": 27.15215599999999,
+      "video_filename": "1951-detective-story-brigada-21-william-wyler-vose_scene_3_27s_1080p.mp4",
+      "keyframe_filename": "1951-detective-story-brigada-21-william-wyler-vose_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/1951-detective-story-brigada-21-william-wyler-vose_scene_3_27s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/1951-detective-story-brigada-21-william-wyler-vose_scene_3_thumb.jpg",
+      "transcription": "That's fine. Wrap up your squeals for today and get out of here. I don't want to see you for 24 hours. You won't. Mind if I shave? You've got to have the last word, don't you? A man after me on fire. I know. Alright, Joe. Hey, I, Jerry. How much do I owe you? It's under house. Thanks. That's very decent. I mean, very decent. You didn't kill anybody.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, nightclub / jazz bar.",
+      "synopsis": "In a fatalistic exchange from '1951 - Detective Story - Brigada 21 - William Wyler - VOSE' (1951), dialogue centers on \"That's fine. Wrap up your squeals for today and get out of here. I don't want to see you for 24 hours. You won't. Mind if I shave?...\" framed against femme fatale, nightclub / jazz bar.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "nightclub / jazz bar",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "nightclub / jazz bar",
+        "telephone / late-night call",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "DestinationMurder5036_scene_1",
+      "movie_id": "DestinationMurder5036",
+      "scene_number": 1,
+      "start_timecode": "00:12:16",
+      "end_timecode": "00:12:27",
+      "start_seconds": 736.4,
+      "end_seconds": 747.68,
+      "duration_seconds": 11.28,
+      "video_filename": "DestinationMurder5036_scene_1_11s_1080p.mp4",
+      "keyframe_filename": "DestinationMurder5036_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/DestinationMurder5036_scene_1_11s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/DestinationMurder5036_scene_1_thumb.jpg",
+      "transcription": "June! Hey, what's the matter? What's the matter? June! What's the matter? What's the matter? I don't know. I don't know. June, open the door. Maybe she fell and I hit her head on the tub. Here, give me a hand here. Go on.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, femme fatale.",
+      "synopsis": "In a melancholic exchange from 'Destination Murder' (1950), dialogue centers on \"June! Hey, what's the matter? What's the matter? June! What's the matter? What's the matter? I don't know. I don't know. June, open the...\" framed against interrogation / standoff, femme fatale.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "femme fatale",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "femme fatale",
+        "telephone / late-night call",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "DestinationMurder5036_scene_2",
+      "movie_id": "DestinationMurder5036",
+      "scene_number": 2,
+      "start_timecode": "00:19:18",
+      "end_timecode": "00:19:34",
+      "start_seconds": 1158.32,
+      "end_seconds": 1174.6399999999999,
+      "duration_seconds": 16.319999999999993,
+      "video_filename": "DestinationMurder5036_scene_2_16s_1080p.mp4",
+      "keyframe_filename": "DestinationMurder5036_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/DestinationMurder5036_scene_2_16s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/DestinationMurder5036_scene_2_thumb.jpg",
+      "transcription": "What does this Clayton do he's a lawyer much as I hate to admit it a pretty good one mother engaged him to look after her business and particularly me now I understand his attitude when he caught us together in the car I thought I'd interrupted a lover's quarrel",
+      "visual_description": "Features an intimate close-up shot focusing on facial expression and shadow, accented by cigarette smoke, interrogation / standoff.",
+      "synopsis": "In a paranoid exchange from 'Destination Murder' (1950), dialogue centers on \"What does this Clayton do he's a lawyer much as I hate to admit it a pretty good one mother engaged him to look after her business and...\" framed against cigarette smoke, interrogation / standoff.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "cigarette smoke",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "cigarette smoke",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "DestinationMurder5036_scene_3",
+      "movie_id": "DestinationMurder5036",
+      "scene_number": 3,
+      "start_timecode": "00:23:19",
+      "end_timecode": "00:23:30",
+      "start_seconds": 1399.04,
+      "end_seconds": 1410.08,
+      "duration_seconds": 11.040000000000077,
+      "video_filename": "DestinationMurder5036_scene_3_11s_1080p.mp4",
+      "keyframe_filename": "DestinationMurder5036_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/DestinationMurder5036_scene_3_11s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/DestinationMurder5036_scene_3_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, fedora & trenchcoat.",
+      "synopsis": "An atmospheric 11-second sequence from 'Destination Murder' (1950) driven by femme fatale, fedora & trenchcoat and a fatalistic tone.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "fedora & trenchcoat",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "telephone / late-night call",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "1956-the-killing-atraco-perfecto-stanley-kubrick-vose_scene_1",
+      "movie_id": "1956-the-killing-atraco-perfecto-stanley-kubrick-vose",
+      "scene_number": 1,
+      "start_timecode": "00:32:58",
+      "end_timecode": "00:33:29",
+      "start_seconds": 1978.5017440000001,
+      "end_seconds": 2009.783,
+      "duration_seconds": 31.281255999999985,
+      "video_filename": "1956-the-killing-atraco-perfecto-stanley-kubrick-vose_scene_1_31s_1080p.mp4",
+      "keyframe_filename": "1956-the-killing-atraco-perfecto-stanley-kubrick-vose_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/1956-the-killing-atraco-perfecto-stanley-kubrick-vose_scene_1_31s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/1956-the-killing-atraco-perfecto-stanley-kubrick-vose_scene_1_thumb.jpg",
+      "transcription": "It's beautiful, isn't it? Yeah, that's exactly what I wanted. Yeah, Pops, you could take care of a whole room for the people of that guy. They may not kill them all, but then they wouldn't be good for anything afterwards. I know you'd take care of it for me, Nicky. Say, how long you had this place? Almost a year. Yeah, that's picturesque enough, but there can't be much profit in it. There isn't. But then there isn't much trouble on you there. What are you thinking about? A job. You're kind of a job, a job of the rifle. What kind of money, Pops? $5,000. A little bit of a kill.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, fedora & trenchcoat.",
+      "synopsis": "In a fatalistic exchange from '1956 - The Killing - Atraco perfecto - Stanley Kubrick - VOSE' (1956), dialogue centers on \"It's beautiful, isn't it? Yeah, that's exactly what I wanted. Yeah, Pops, you could take care of a whole room for the people of that...\" framed against femme fatale, fedora & trenchcoat.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "fedora & trenchcoat",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "dutch angle framing",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "1956-the-killing-atraco-perfecto-stanley-kubrick-vose_scene_2",
+      "movie_id": "1956-the-killing-atraco-perfecto-stanley-kubrick-vose",
+      "scene_number": 2,
+      "start_timecode": "00:33:29",
+      "end_timecode": "00:33:49",
+      "start_seconds": 2009.783,
+      "end_seconds": 2029.052244,
+      "duration_seconds": 19.269243999999958,
+      "video_filename": "1956-the-killing-atraco-perfecto-stanley-kubrick-vose_scene_2_19s_1080p.mp4",
+      "keyframe_filename": "1956-the-killing-atraco-perfecto-stanley-kubrick-vose_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/1956-the-killing-atraco-perfecto-stanley-kubrick-vose_scene_2_19s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/1956-the-killing-atraco-perfecto-stanley-kubrick-vose_scene_2_thumb.jpg",
+      "transcription": "A horse. A horse. A four-legged horse. And for that I get five-sounds of it. Well, for that, Andy. I figured that'd be a gimmick. Well, a gimmick isn't as tough as you may think. You shoot the horse and if anything goes wrong, you don't squawk. And all I got to do is bumble for a horse. Yeah, that's a special kind of a horse, Nick. Uh-huh.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, dutch angle framing.",
+      "synopsis": "In a fatalistic exchange from '1956 - The Killing - Atraco perfecto - Stanley Kubrick - VOSE' (1956), dialogue centers on \"A horse. A horse. A four-legged horse. And for that I get five-sounds of it. Well, for that, Andy. I figured that'd be a gimmick. Well,...\" framed against femme fatale, dutch angle framing.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "dutch angle framing",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "dutch angle framing",
+        "fedora & trenchcoat",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "1956-the-killing-atraco-perfecto-stanley-kubrick-vose_scene_3",
+      "movie_id": "1956-the-killing-atraco-perfecto-stanley-kubrick-vose",
+      "scene_number": 3,
+      "start_timecode": "00:34:18",
+      "end_timecode": "00:34:27",
+      "start_seconds": 2058.081244,
+      "end_seconds": 2067.090244,
+      "duration_seconds": 9.009000000000015,
+      "video_filename": "1956-the-killing-atraco-perfecto-stanley-kubrick-vose_scene_3_9s_1080p.mp4",
+      "keyframe_filename": "1956-the-killing-atraco-perfecto-stanley-kubrick-vose_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/1956-the-killing-atraco-perfecto-stanley-kubrick-vose_scene_3_9s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/1956-the-killing-atraco-perfecto-stanley-kubrick-vose_scene_3_thumb.jpg",
+      "transcription": "One sitting in a car parked in that spot using a high-powered rifle with a telescopic sight should be able to bring down any given horse with a single shot, and a man with your eye would hardly need a telescopic sight.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, fedora & trenchcoat.",
+      "synopsis": "In a melancholic exchange from '1956 - The Killing - Atraco perfecto - Stanley Kubrick - VOSE' (1956), dialogue centers on \"One sitting in a car parked in that spot using a high-powered rifle with a telescopic sight should be able to bring down any given horse...\" framed against femme fatale, fedora & trenchcoat.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "fedora & trenchcoat",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "interrogation / standoff",
         "melancholic"
       ]
     }
