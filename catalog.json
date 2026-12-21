@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-20T10:00:09.219992+00:00",
-  "total_movies": 243,
-  "total_scenes": 952,
+  "updated_at": "2026-12-21T11:32:20.008934+00:00",
+  "total_movies": 246,
+  "total_scenes": 961,
   "genre": "film noir",
   "source": "Internet Archive",
   "category": "feature_films",
@@ -2441,6 +2441,36 @@
       "video_url": "https://archive.org/download/1956-the-killing-atraco-perfecto-stanley-kubrick-vose/1956 - The Killing - Atraco perfecto - Stanley Kubrick - VOSE.mp4",
       "license": "Open Archive",
       "description": "For Academic / Educational Use Only"
+    },
+    {
+      "title": "Fear in the Night",
+      "year": 1947,
+      "director": "L.B. Merman, William H. Pine, William C. Thomas",
+      "archive_id": "Fear_in_the_Night",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/Fear_in_the_Night/Fear_in_the_Night.mp4",
+      "license": "Open Archive",
+      "description": "A film noir shocker, based on the story Nightmare by Cornell Woorlich, in which average Joe Vince Grayson (De Forest Kelley) dreams he murders someone and wakes up to find it may not have been a dream. This is worth it for the clever plot twists alone."
+    },
+    {
+      "title": "VARIOUS Classic Film Noir - Crime, Drama, Mystery, Comedy, Romance",
+      "year": 1950,
+      "director": "Varied Production Companies, Directors & Stars, but all movies are Classic 40s-50s Film Noir (Movies you can watch with your children)",
+      "archive_id": "VariousClassicFilmNoir-CrimeDramaMysteryComedyRomance",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/VariousClassicFilmNoir-CrimeDramaMysteryComedyRomance/1951BehaveYourselfrkoRadioPictures.mp4",
+      "license": "Open Archive",
+      "description": "** ALL B/W FILMS - ALL PUBLIC DOMAIN ** (1941) Ellery Queen's Penthouse Mystery (Drama Crime Romance) COLUMBIA PICTURES CORP. (1945) Midnight Manhunt (Comedy Crime Mystery Romance) METROPOLIS PRODUCTIONS (1945) Treasure of Fear (Comedy Murder Mystery Romance) PARAMOUNT PICTURES (1947) Killer Dill (Comedy Crime Mystery Romance) SCREEN GUILD PRODUCTIONS - Nivel Pictures Corporation - Max M. King Production (1948) Secret Beyond the Door (Thriller Mystery Drama Romance - this is a most enjoyable thriller, but sadly, it is .. partially .. out of sync.) UNIVERSAL INTERNATIONAL (1951) Behave Yourself! (Comedy Crime Mystery Romance) RKO RADIO PICTURES ** I OWN NO RIGHTS TO ANY PART OF any one of these wonderful, relaxing Film Noir. I receive NO FINANCIAL GAIN, NOR GAIN IN ANY FORM, for this upload, nor for any other item I upload to archive.org. I upload for educational purposes, and for the enjoyment of all generations (present & future). I do so with the belief that the item is now in the Public Domain. If anything I upload is found to not be in the Public Domain, I do understand that it (sadly) may be pulled from this educational and priceless website. ** Should you have any problems with downloading, please inform this volunteer up-loader (DEF GP or DEF GP ddh), by posting message below. **Public Domain**"
+    },
+    {
+      "title": "Trapped",
+      "year": 1949,
+      "director": "Bryan Foy",
+      "archive_id": "Trapped_",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/Trapped_/Trapped.mp4",
+      "license": "Open Archive",
+      "description": "The film tells the story of the U.S. Treasury Department who, with the aid of a counterfeiter, try to track down and stop of counterfeiting ring. The counterfeiter, Tris Stewart (Lloyd Bridges) serving time in prison, is released under the agreement that he will assist in the capture of the phoney money printers."
     }
   ],
   "scenes": [
@@ -29760,6 +29790,276 @@
         "fedora & trenchcoat",
         "interrogation / standoff",
         "melancholic"
+      ]
+    },
+    {
+      "scene_id": "Fear_in_the_Night_scene_1",
+      "movie_id": "Fear_in_the_Night",
+      "scene_number": 1,
+      "start_timecode": "00:19:36",
+      "end_timecode": "00:19:45",
+      "start_seconds": 1176.88,
+      "end_seconds": 1185.6399999999999,
+      "duration_seconds": 8.759999999999991,
+      "video_filename": "Fear_in_the_Night_scene_1_8s_1080p.mp4",
+      "keyframe_filename": "Fear_in_the_Night_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/Fear_in_the_Night_scene_1_8s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/Fear_in_the_Night_scene_1_thumb.jpg",
+      "transcription": "Something made me say so, and somehow it seemed important.",
+      "visual_description": "Features a wide atmospheric establishing shot showing deep architectural shadows, accented by telephone / late-night call, cigarette smoke.",
+      "synopsis": "In a fatalistic exchange from 'Fear in the Night' (1947), dialogue centers on \"Something made me say so, and somehow it seemed important.\" framed against telephone / late-night call, cigarette smoke.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "telephone / late-night call",
+        "cigarette smoke",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "film noir",
+        "telephone / late-night call",
+        "cigarette smoke",
+        "dutch angle framing",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "Fear_in_the_Night_scene_2",
+      "movie_id": "Fear_in_the_Night",
+      "scene_number": 2,
+      "start_timecode": "00:25:54",
+      "end_timecode": "00:26:05",
+      "start_seconds": 1554.88,
+      "end_seconds": 1565.3200000000002,
+      "duration_seconds": 10.440000000000055,
+      "video_filename": "Fear_in_the_Night_scene_2_10s_1080p.mp4",
+      "keyframe_filename": "Fear_in_the_Night_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/Fear_in_the_Night_scene_2_10s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/Fear_in_the_Night_scene_2_thumb.jpg",
+      "transcription": "All day come on in",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, fedora & trenchcoat.",
+      "synopsis": "In a fatalistic exchange from 'Fear in the Night' (1947), dialogue centers on \"All day come on in\" framed against femme fatale, fedora & trenchcoat.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "fedora & trenchcoat",
+        "nightclub / jazz bar"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "nightclub / jazz bar",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "Fear_in_the_Night_scene_3",
+      "movie_id": "Fear_in_the_Night",
+      "scene_number": 3,
+      "start_timecode": "00:26:07",
+      "end_timecode": "00:26:16",
+      "start_seconds": 1567.48,
+      "end_seconds": 1576.72,
+      "duration_seconds": 9.240000000000009,
+      "video_filename": "Fear_in_the_Night_scene_3_9s_1080p.mp4",
+      "keyframe_filename": "Fear_in_the_Night_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/Fear_in_the_Night_scene_3_9s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/Fear_in_the_Night_scene_3_thumb.jpg",
+      "transcription": "I've had some light. Not that one. What is this, a rim? How do you know?",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a melancholic exchange from 'Fear in the Night' (1947), dialogue centers on \"I've had some light. Not that one. What is this, a rim? How do you know?\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "VariousClassicFilmNoir-CrimeDramaMysteryComedyRomance_scene_1",
+      "movie_id": "VariousClassicFilmNoir-CrimeDramaMysteryComedyRomance",
+      "scene_number": 1,
+      "start_timecode": "00:11:12",
+      "end_timecode": "00:11:52",
+      "start_seconds": 672.1231,
+      "end_seconds": 712.8638,
+      "duration_seconds": 40.7407,
+      "video_filename": "VariousClassicFilmNoir-CrimeDramaMysteryComedyRomance_scene_1_40s_1080p.mp4",
+      "keyframe_filename": "VariousClassicFilmNoir-CrimeDramaMysteryComedyRomance_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/VariousClassicFilmNoir-CrimeDramaMysteryComedyRomance_scene_1_40s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/VariousClassicFilmNoir-CrimeDramaMysteryComedyRomance_scene_1_thumb.jpg",
+      "transcription": "Daddy can close the door.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, femme fatale.",
+      "synopsis": "In a paranoid exchange from 'VARIOUS Classic Film Noir - Crime, Drama, Mystery, Comedy, Romance' (1950), dialogue centers on \"Daddy can close the door.\" framed against fedora & trenchcoat, femme fatale.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "femme fatale",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "fedora & trenchcoat",
+        "femme fatale",
+        "interrogation / standoff",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "VariousClassicFilmNoir-CrimeDramaMysteryComedyRomance_scene_2",
+      "movie_id": "VariousClassicFilmNoir-CrimeDramaMysteryComedyRomance",
+      "scene_number": 2,
+      "start_timecode": "00:20:41",
+      "end_timecode": "00:21:02",
+      "start_seconds": 1241.9924,
+      "end_seconds": 1262.4128,
+      "duration_seconds": 20.420399999999972,
+      "video_filename": "VariousClassicFilmNoir-CrimeDramaMysteryComedyRomance_scene_2_20s_1080p.mp4",
+      "keyframe_filename": "VariousClassicFilmNoir-CrimeDramaMysteryComedyRomance_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/VariousClassicFilmNoir-CrimeDramaMysteryComedyRomance_scene_2_20s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/VariousClassicFilmNoir-CrimeDramaMysteryComedyRomance_scene_2_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, dutch angle framing.",
+      "synopsis": "An atmospheric 20-second sequence from 'VARIOUS Classic Film Noir - Crime, Drama, Mystery, Comedy, Romance' (1950) driven by interrogation / standoff, dutch angle framing and a tense / suspense tone.",
+      "mood": "Tense / Suspense",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "dutch angle framing",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "dutch angle framing",
+        "telephone / late-night call",
+        "tense"
+      ]
+    },
+    {
+      "scene_id": "VariousClassicFilmNoir-CrimeDramaMysteryComedyRomance_scene_3",
+      "movie_id": "VariousClassicFilmNoir-CrimeDramaMysteryComedyRomance",
+      "scene_number": 3,
+      "start_timecode": "00:23:39",
+      "end_timecode": "00:24:13",
+      "start_seconds": 1419.5698,
+      "end_seconds": 1453.9041,
+      "duration_seconds": 34.334299999999985,
+      "video_filename": "VariousClassicFilmNoir-CrimeDramaMysteryComedyRomance_scene_3_34s_1080p.mp4",
+      "keyframe_filename": "VariousClassicFilmNoir-CrimeDramaMysteryComedyRomance_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/VariousClassicFilmNoir-CrimeDramaMysteryComedyRomance_scene_3_34s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/VariousClassicFilmNoir-CrimeDramaMysteryComedyRomance_scene_3_thumb.jpg",
+      "transcription": "Besides Archie and I already start getting acquainted. Yeah, but don't you think I better walk around the block maybe, and now? Never mind. I'll take them out when I go shopping. I don't mind at all. I don't take them. Who are you looking for, Mr. Jonas? Mr. Jonas.",
+      "visual_description": "Features a wide atmospheric establishing shot showing deep architectural shadows, accented by dutch angle framing, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'VARIOUS Classic Film Noir - Crime, Drama, Mystery, Comedy, Romance' (1950), dialogue centers on \"Besides Archie and I already start getting acquainted. Yeah, but don't you think I better walk around the block maybe, and now? Never...\" framed against dutch angle framing, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "dutch angle framing",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "dutch angle framing",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "Trapped__scene_1",
+      "movie_id": "Trapped_",
+      "scene_number": 1,
+      "start_timecode": "00:10:12",
+      "end_timecode": "00:10:29",
+      "start_seconds": 612.9,
+      "end_seconds": 629.1,
+      "duration_seconds": 16.19999999999999,
+      "video_filename": "Trapped__scene_1_16s_1080p.mp4",
+      "keyframe_filename": "Trapped__scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/Trapped__scene_1_16s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/Trapped__scene_1_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features an intimate close-up shot focusing on facial expression and shadow, accented by femme fatale, cigarette smoke.",
+      "synopsis": "An atmospheric 16-second sequence from 'Trapped' (1949) driven by femme fatale, cigarette smoke and a fatalistic tone.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "cigarette smoke",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "cigarette smoke",
+        "telephone / late-night call",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "Trapped__scene_2",
+      "movie_id": "Trapped_",
+      "scene_number": 2,
+      "start_timecode": "00:15:19",
+      "end_timecode": "00:16:11",
+      "start_seconds": 919.8,
+      "end_seconds": 971.5,
+      "duration_seconds": 51.69999999999999,
+      "video_filename": "Trapped__scene_2_51s_1080p.mp4",
+      "keyframe_filename": "Trapped__scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/Trapped__scene_2_51s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/Trapped__scene_2_thumb.jpg",
+      "transcription": "All right, welcome. Sing a message, please. I'll take the usual, Lauren. How you doing? Not bad, Mr. Hackett. I don't have the right change for this 10. I'll have to give you a lot of singles. Keep it. I don't like a lot of singles. Too bulky. Waze me down. You travel light, don't you, Mr. Hackett?",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by nightclub / jazz bar, interrogation / standoff.",
+      "synopsis": "In a paranoid exchange from 'Trapped' (1949), dialogue centers on \"All right, welcome. Sing a message, please. I'll take the usual, Lauren. How you doing? Not bad, Mr. Hackett. I don't have the right...\" framed against nightclub / jazz bar, interrogation / standoff.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "nightclub / jazz bar",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "nightclub / jazz bar",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "Trapped__scene_3",
+      "movie_id": "Trapped_",
+      "scene_number": 3,
+      "start_timecode": "00:21:44",
+      "end_timecode": "00:21:53",
+      "start_seconds": 1304.8,
+      "end_seconds": 1313.6,
+      "duration_seconds": 8.800000000000068,
+      "video_filename": "Trapped__scene_3_8s_1080p.mp4",
+      "keyframe_filename": "Trapped__scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/Trapped__scene_3_8s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/Trapped__scene_3_thumb.jpg",
+      "transcription": "Oh, but I don't think so far as she and everyone at the club's concerned. I'm just Johnny Hackett a very shady character Brother to look me",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, femme fatale.",
+      "synopsis": "In a fatalistic exchange from 'Trapped' (1949), dialogue centers on \"Oh, but I don't think so far as she and everyone at the club's concerned. I'm just Johnny Hackett a very shady character Brother to look me\" framed against interrogation / standoff, femme fatale.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "femme fatale",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "fatalistic"
       ]
     }
   ]
