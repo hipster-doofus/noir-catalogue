@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-21T11:32:20.008934+00:00",
-  "total_movies": 246,
-  "total_scenes": 961,
+  "updated_at": "2026-12-23T11:10:19.712094+00:00",
+  "total_movies": 249,
+  "total_scenes": 970,
   "genre": "film noir",
   "source": "Internet Archive",
   "category": "feature_films",
@@ -2471,6 +2471,36 @@
       "video_url": "https://archive.org/download/Trapped_/Trapped.mp4",
       "license": "Open Archive",
       "description": "The film tells the story of the U.S. Treasury Department who, with the aid of a counterfeiter, try to track down and stop of counterfeiting ring. The counterfeiter, Tris Stewart (Lloyd Bridges) serving time in prison, is released under the agreement that he will assist in the capture of the phoney money printers."
+    },
+    {
+      "title": "Gilda (1946)",
+      "year": 1946,
+      "director": "Charles Vidor",
+      "archive_id": "gilda-1080p",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/gilda-1080p/gilda-1080p.mp4",
+      "license": "Open Archive",
+      "description": "Gilda (1946) Elenco: Rita Hayworth, Glenn Ford, George Macready"
+    },
+    {
+      "title": "Deadline \u2013 U. S. A. (1952) Humphrey Bogart, Ethel Barrymore - Film Noir Full Movie",
+      "year": 1952,
+      "director": "Unknown Director",
+      "archive_id": "deadlineusa1952_202001",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/deadlineusa1952_202001/Deadline \u2013 U.S.A. (1952, USA) Featuring Humphrey Bogart, Ethel Barrymore - Film Noir Full Movie.mp4",
+      "license": "Open Archive",
+      "description": "\u00a0 Deadline \u2013 U.S.A. is a 1952 American film noir crime film starring Humphrey Bogart, Ethel Barrymore and Kim Hunter, written and directed by Richard Brooks. Wikipedia: https://en.wikipedia.org/wiki/Deadline_%E2%80%93_U.S.A. Suggested Film Noirs: http://bit.ly/2tLevkl The Internet Archive is an excellent choice for entire full length Netflix & YouTube style uploads of drama, mystery, thriller & crime noir movies from the UK & USA for free. Download complete online British & American classic black & white films from the 1940s & 1950s. \u00a0"
+    },
+    {
+      "title": "SCARLET STREET video quality upgrade",
+      "year": 1950,
+      "director": "Fritz Lang & Walter Wagner",
+      "archive_id": "ScarletStreetVideoQualityUpgrade",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/ScarletStreetVideoQualityUpgrade/ScarletStreetVideoQualityUpgrade.mp4",
+      "license": "Open Archive",
+      "description": "This print is much sharper and cleaner than the existing IA copies, and with a smaller download file. Fritz Lang's ironic film noir of a middle-age man's obsessive involvement with an alluring young woman. Strong performances by Bennett, Duryea and especially Edward G Robinson. Inspired by Jean Renoir's 1931 film \"La Chienne.\" (Not related to D W Griffith's 1919 film \"Scarlet Street.\") Directed by Fritz Lang. Released in 1945. Complete print. TRIVIA; The twelve paintings John Decker made for this film were later exhibited at the Museum of Modern Art."
     }
   ],
   "scenes": [
@@ -30059,6 +30089,276 @@
         "interrogation / standoff",
         "femme fatale",
         "fedora & trenchcoat",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "gilda-1080p_scene_1",
+      "movie_id": "gilda-1080p",
+      "scene_number": 1,
+      "start_timecode": "00:10:17",
+      "end_timecode": "00:10:37",
+      "start_seconds": 617.0,
+      "end_seconds": 637.517098,
+      "duration_seconds": 20.517098,
+      "video_filename": "gilda-1080p_scene_1_20s_1080p.mp4",
+      "keyframe_filename": "gilda-1080p_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/gilda-1080p_scene_1_20s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/gilda-1080p_scene_1_thumb.jpg",
+      "transcription": "Where is he? Don't worry, bug. He'll be here.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, femme fatale.",
+      "synopsis": "In a paranoid exchange from 'Gilda (1946)' (1946), dialogue centers on \"Where is he? Don't worry, bug. He'll be here.\" framed against interrogation / standoff, femme fatale.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "femme fatale",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "gilda-1080p_scene_2",
+      "movie_id": "gilda-1080p",
+      "scene_number": 2,
+      "start_timecode": "00:11:22",
+      "end_timecode": "00:11:39",
+      "start_seconds": 682.429525,
+      "end_seconds": 699.06839,
+      "duration_seconds": 16.638864999999996,
+      "video_filename": "gilda-1080p_scene_2_16s_1080p.mp4",
+      "keyframe_filename": "gilda-1080p_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/gilda-1080p_scene_2_16s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/gilda-1080p_scene_2_thumb.jpg",
+      "transcription": "Mine's Johnny Farrell. And I'm not the manager. I own the joint. And I don't like to be cheated. Oh, there isn't a dice table in there. Nobody wins that much money at 21, honestly. I had a lucky streak. A very deft way of cutting cards.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, femme fatale.",
+      "synopsis": "In a paranoid exchange from 'Gilda (1946)' (1946), dialogue centers on \"Mine's Johnny Farrell. And I'm not the manager. I own the joint. And I don't like to be cheated. Oh, there isn't a dice table in there....\" framed against interrogation / standoff, femme fatale.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "femme fatale",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "gilda-1080p_scene_3",
+      "movie_id": "gilda-1080p",
+      "scene_number": 3,
+      "start_timecode": "00:17:10",
+      "end_timecode": "00:17:50",
+      "start_seconds": 1030.719766,
+      "end_seconds": 1070.753128,
+      "duration_seconds": 40.03336200000001,
+      "video_filename": "gilda-1080p_scene_3_40s_1080p.mp4",
+      "keyframe_filename": "gilda-1080p_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/gilda-1080p_scene_3_40s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/gilda-1080p_scene_3_thumb.jpg",
+      "transcription": "Well, what are you crying about? I feel great, Johnny. You look foolish. I'll show you why. Where's the canary? How did you know? How did I know? So you don't know. Come, this is where the canary is, Johnny. Why not surprise the hero woman seeing you in my house, hey, Johnny? There's quite a...",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, femme fatale.",
+      "synopsis": "In a fatalistic exchange from 'Gilda (1946)' (1946), dialogue centers on \"Well, what are you crying about? I feel great, Johnny. You look foolish. I'll show you why. Where's the canary? How did you know? How...\" framed against interrogation / standoff, femme fatale.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "femme fatale",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "deadlineusa1952_202001_scene_1",
+      "movie_id": "deadlineusa1952_202001",
+      "scene_number": 1,
+      "start_timecode": "00:13:27",
+      "end_timecode": "00:14:17",
+      "start_seconds": 807.6485,
+      "end_seconds": 857.198,
+      "duration_seconds": 49.549499999999995,
+      "video_filename": "deadlineusa1952_202001_scene_1_49s_1080p.mp4",
+      "keyframe_filename": "deadlineusa1952_202001_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/deadlineusa1952_202001_scene_1_49s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/deadlineusa1952_202001_scene_1_thumb.jpg",
+      "transcription": "We're gathered here to bear a seizure. No! Brothers and sisters, we came to praise the day. Not very much. Brothers and sisters! From the clearest sinner of fourteen years standing, sitting or lying down, we'll let out the misery. My strong B flat of you, please. Flash, Scoop, Scoop, dee dee dee dee dee dee dee dee dee dee. I came over the river Jordan, from a weekly scandal sheet. And I asked old John Garrison for a job. Are you a journalist or a reporter, he said? What's the difference I said? A journalist makes himself the hero of the story. A reporter is only the witness. Sister $5.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, fedora & trenchcoat.",
+      "synopsis": "In a fatalistic exchange from 'Deadline \u2013 U. S. A. (1952) Humphrey Bogart, Ethel Barrymore - Film Noir Full Movie' (1952), dialogue centers on \"We're gathered here to bear a seizure. No! Brothers and sisters, we came to praise the day. Not very much. Brothers and sisters! From...\" framed against femme fatale, fedora & trenchcoat.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "fedora & trenchcoat",
+        "nightclub / jazz bar"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "nightclub / jazz bar",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "deadlineusa1952_202001_scene_2",
+      "movie_id": "deadlineusa1952_202001",
+      "scene_number": 2,
+      "start_timecode": "00:14:22",
+      "end_timecode": "00:14:57",
+      "start_seconds": 862.453256,
+      "end_seconds": 897.363122,
+      "duration_seconds": 34.909865999999994,
+      "video_filename": "deadlineusa1952_202001_scene_2_34s_1080p.mp4",
+      "keyframe_filename": "deadlineusa1952_202001_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/deadlineusa1952_202001_scene_2_34s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/deadlineusa1952_202001_scene_2_thumb.jpg",
+      "transcription": "The spirit's moved her, all right. Eleanor, you don't have to cast the collection box. Sister Willebrand. Come in through the ride, present, and then half a counter. Hey! Come on, honey. Give us this old talk. It's a lovely corpse. The last poor dear, I knew it well. And why not? I gave it the best 14 years of my life. Then what have I got to show for it, huh? $81 in the bank, two dead husbands, and...",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'Deadline \u2013 U. S. A. (1952) Humphrey Bogart, Ethel Barrymore - Film Noir Full Movie' (1952), dialogue centers on \"The spirit's moved her, all right. Eleanor, you don't have to cast the collection box. Sister Willebrand. Come in through the ride,...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "deadlineusa1952_202001_scene_3",
+      "movie_id": "deadlineusa1952_202001",
+      "scene_number": 3,
+      "start_timecode": "00:14:57",
+      "end_timecode": "00:15:05",
+      "start_seconds": 897.363122,
+      "end_seconds": 905.496256,
+      "duration_seconds": 8.133133999999984,
+      "video_filename": "deadlineusa1952_202001_scene_3_8s_1080p.mp4",
+      "keyframe_filename": "deadlineusa1952_202001_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/deadlineusa1952_202001_scene_3_8s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/deadlineusa1952_202001_scene_3_thumb.jpg",
+      "transcription": "And two or three kids, I always wanted, but never had. I've covered everything from electrocution!",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, fedora & trenchcoat.",
+      "synopsis": "In a fatalistic exchange from 'Deadline \u2013 U. S. A. (1952) Humphrey Bogart, Ethel Barrymore - Film Noir Full Movie' (1952), dialogue centers on \"And two or three kids, I always wanted, but never had. I've covered everything from electrocution!\" framed against femme fatale, fedora & trenchcoat.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "fedora & trenchcoat",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "ScarletStreetVideoQualityUpgrade_scene_1",
+      "movie_id": "ScarletStreetVideoQualityUpgrade",
+      "scene_number": 1,
+      "start_timecode": "00:27:59",
+      "end_timecode": "00:28:09",
+      "start_seconds": 1679.487,
+      "end_seconds": 1689.1967,
+      "duration_seconds": 9.709699999999998,
+      "video_filename": "ScarletStreetVideoQualityUpgrade_scene_1_9s_1080p.mp4",
+      "keyframe_filename": "ScarletStreetVideoQualityUpgrade_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/ScarletStreetVideoQualityUpgrade_scene_1_9s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/ScarletStreetVideoQualityUpgrade_scene_1_thumb.jpg",
+      "transcription": "It's like falling in love, I guess. You know, first you see someone and it keeps crying.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, fedora & trenchcoat.",
+      "synopsis": "In a fatalistic exchange from 'SCARLET STREET video quality upgrade' (1950), dialogue centers on \"It's like falling in love, I guess. You know, first you see someone and it keeps crying.\" framed against femme fatale, fedora & trenchcoat.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "fedora & trenchcoat",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "interrogation / standoff",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "ScarletStreetVideoQualityUpgrade_scene_2",
+      "movie_id": "ScarletStreetVideoQualityUpgrade",
+      "scene_number": 2,
+      "start_timecode": "00:28:14",
+      "end_timecode": "00:28:28",
+      "start_seconds": 1694.1016,
+      "end_seconds": 1708.6161,
+      "duration_seconds": 14.514499999999941,
+      "video_filename": "ScarletStreetVideoQualityUpgrade_scene_2_14s_1080p.mp4",
+      "keyframe_filename": "ScarletStreetVideoQualityUpgrade_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/ScarletStreetVideoQualityUpgrade_scene_2_14s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/ScarletStreetVideoQualityUpgrade_scene_2_thumb.jpg",
+      "transcription": "things that's all our days. Every painting, if it's any good, is a love of it. I never heard anyone talk like that before. Oh well, that on many people you can talk to this way.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'SCARLET STREET video quality upgrade' (1950), dialogue centers on \"things that's all our days. Every painting, if it's any good, is a love of it. I never heard anyone talk like that before. Oh well, that...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "nightclub / jazz bar"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "nightclub / jazz bar",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "ScarletStreetVideoQualityUpgrade_scene_3",
+      "movie_id": "ScarletStreetVideoQualityUpgrade",
+      "scene_number": 3,
+      "start_timecode": "00:30:06",
+      "end_timecode": "00:30:18",
+      "start_seconds": 1806.5139,
+      "end_seconds": 1818.0254,
+      "duration_seconds": 11.511499999999955,
+      "video_filename": "ScarletStreetVideoQualityUpgrade_scene_3_11s_1080p.mp4",
+      "keyframe_filename": "ScarletStreetVideoQualityUpgrade_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/ScarletStreetVideoQualityUpgrade_scene_3_11s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/ScarletStreetVideoQualityUpgrade_scene_3_thumb.jpg",
+      "transcription": "How you begin to like them, and you can't think about anybody else? You should have told me you had a wife, Chris. It's that I'm not in love with a kid.",
+      "visual_description": "Features an intimate close-up shot focusing on facial expression and shadow, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'SCARLET STREET video quality upgrade' (1950), dialogue centers on \"How you begin to like them, and you can't think about anybody else? You should have told me you had a wife, Chris. It's that I'm not in...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call",
         "fatalistic"
       ]
     }
