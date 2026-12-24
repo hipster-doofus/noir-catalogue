@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-23T11:10:19.712094+00:00",
-  "total_movies": 249,
-  "total_scenes": 970,
+  "updated_at": "2026-12-24T11:10:37.788408+00:00",
+  "total_movies": 250,
+  "total_scenes": 973,
   "genre": "film noir",
   "source": "Internet Archive",
   "category": "feature_films",
@@ -2501,6 +2501,16 @@
       "video_url": "https://archive.org/download/ScarletStreetVideoQualityUpgrade/ScarletStreetVideoQualityUpgrade.mp4",
       "license": "Open Archive",
       "description": "This print is much sharper and cleaner than the existing IA copies, and with a smaller download file. Fritz Lang's ironic film noir of a middle-age man's obsessive involvement with an alluring young woman. Strong performances by Bennett, Duryea and especially Edward G Robinson. Inspired by Jean Renoir's 1931 film \"La Chienne.\" (Not related to D W Griffith's 1919 film \"Scarlet Street.\") Directed by Fritz Lang. Released in 1945. Complete print. TRIVIA; The twelve paintings John Decker made for this film were later exhibited at the Museum of Modern Art."
+    },
+    {
+      "title": "House By The River (1950) |Fritz Lang| Louis Hayward, Jane Wyatt - Film Noir Full Movie",
+      "year": 1950,
+      "director": "Unknown Director",
+      "archive_id": "housebytheriver1950_202002",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/housebytheriver1950_202002/House by the River (1950, USA) Director Fritz Lang Starring Louis Hayward - Film Noir Full Movie.mp4",
+      "license": "Open Archive",
+      "description": "House by the River is a 1950 American crime film noir directed by Fritz Lang and starring Louis Hayward, Lee Bowman and Jane Wyatt. Wikipedia: https://en.wikipedia.org/wiki/House_by_the_River Suggested Film Noirs: http://bit.ly/2tLevkl The Internet Archive is an excellent choice for entire full length Netflix & YouTube style uploads of drama, mystery, thriller & crime noir movies from the UK & USA for free. Download complete online British & American classic black & white films from the 1940s & 1950s."
     }
   ],
   "scenes": [
@@ -30348,6 +30358,96 @@
       "transcription": "How you begin to like them, and you can't think about anybody else? You should have told me you had a wife, Chris. It's that I'm not in love with a kid.",
       "visual_description": "Features an intimate close-up shot focusing on facial expression and shadow, accented by femme fatale, interrogation / standoff.",
       "synopsis": "In a fatalistic exchange from 'SCARLET STREET video quality upgrade' (1950), dialogue centers on \"How you begin to like them, and you can't think about anybody else? You should have told me you had a wife, Chris. It's that I'm not in...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "housebytheriver1950_202002_scene_1",
+      "movie_id": "housebytheriver1950_202002",
+      "scene_number": 1,
+      "start_timecode": "00:27:13",
+      "end_timecode": "00:27:39",
+      "start_seconds": 1633.7015000000001,
+      "end_seconds": 1659.227,
+      "duration_seconds": 25.525499999999994,
+      "video_filename": "housebytheriver1950_202002_scene_1_25s_1080p.mp4",
+      "keyframe_filename": "housebytheriver1950_202002_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/housebytheriver1950_202002_scene_1_25s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/housebytheriver1950_202002_scene_1_thumb.jpg",
+      "transcription": "Wouldn't waste my time reading such trash if I were you, Mr. Buren. One is the disappearance of a human being considered trash in your estimation, Ms. Bannam. Since I found out with bad name that Emily Gaunt has given young women night myself in service. Bad name? Yeah. That Emily was a proper huzzy, getting about night after night. Young men saw...",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, telephone / late-night call.",
+      "synopsis": "In a fatalistic exchange from 'House By The River (1950) |Fritz Lang| Louis Hayward, Jane Wyatt - Film Noir Full Movie' (1950), dialogue centers on \"Wouldn't waste my time reading such trash if I were you, Mr. Buren. One is the disappearance of a human being considered trash in your...\" framed against femme fatale, telephone / late-night call.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "telephone / late-night call",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "telephone / late-night call",
+        "interrogation / standoff",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "housebytheriver1950_202002_scene_2",
+      "movie_id": "housebytheriver1950_202002",
+      "scene_number": 2,
+      "start_timecode": "00:30:43",
+      "end_timecode": "00:30:54",
+      "start_seconds": 1843.9115,
+      "end_seconds": 1854.422,
+      "duration_seconds": 10.510500000000036,
+      "video_filename": "housebytheriver1950_202002_scene_2_10s_1080p.mp4",
+      "keyframe_filename": "housebytheriver1950_202002_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/housebytheriver1950_202002_scene_2_10s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/housebytheriver1950_202002_scene_2_thumb.jpg",
+      "transcription": "that I know of.",
+      "visual_description": "Features a wide atmospheric establishing shot showing deep architectural shadows, accented by femme fatale, telephone / late-night call.",
+      "synopsis": "In a fatalistic exchange from 'House By The River (1950) |Fritz Lang| Louis Hayward, Jane Wyatt - Film Noir Full Movie' (1950), dialogue centers on \"that I know of.\" framed against femme fatale, telephone / late-night call.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "telephone / late-night call",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "telephone / late-night call",
+        "interrogation / standoff",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "housebytheriver1950_202002_scene_3",
+      "movie_id": "housebytheriver1950_202002",
+      "scene_number": 3,
+      "start_timecode": "00:36:13",
+      "end_timecode": "00:36:22",
+      "start_seconds": 2173.5407999999998,
+      "end_seconds": 2182.75,
+      "duration_seconds": 9.20920000000001,
+      "video_filename": "housebytheriver1950_202002_scene_3_9s_1080p.mp4",
+      "keyframe_filename": "housebytheriver1950_202002_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/housebytheriver1950_202002_scene_3_9s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/housebytheriver1950_202002_scene_3_thumb.jpg",
+      "transcription": "own within your ink. I'll go for it if you're busy. No, no. I'll stop by for it.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'House By The River (1950) |Fritz Lang| Louis Hayward, Jane Wyatt - Film Noir Full Movie' (1950), dialogue centers on \"own within your ink. I'll go for it if you're busy. No, no. I'll stop by for it.\" framed against femme fatale, interrogation / standoff.",
       "mood": "Fatalistic",
       "noir_tropes": [
         "femme fatale",
