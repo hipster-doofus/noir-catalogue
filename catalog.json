@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-24T11:10:37.788408+00:00",
-  "total_movies": 250,
-  "total_scenes": 973,
+  "updated_at": "2026-12-25T11:20:53.237285+00:00",
+  "total_movies": 253,
+  "total_scenes": 982,
   "genre": "film noir",
   "source": "Internet Archive",
   "category": "feature_films",
@@ -2511,6 +2511,36 @@
       "video_url": "https://archive.org/download/housebytheriver1950_202002/House by the River (1950, USA) Director Fritz Lang Starring Louis Hayward - Film Noir Full Movie.mp4",
       "license": "Open Archive",
       "description": "House by the River is a 1950 American crime film noir directed by Fritz Lang and starring Louis Hayward, Lee Bowman and Jane Wyatt. Wikipedia: https://en.wikipedia.org/wiki/House_by_the_River Suggested Film Noirs: http://bit.ly/2tLevkl The Internet Archive is an excellent choice for entire full length Netflix & YouTube style uploads of drama, mystery, thriller & crime noir movies from the UK & USA for free. Download complete online British & American classic black & white films from the 1940s & 1950s."
+    },
+    {
+      "title": "Dead Reckoning (1947) Humphrey Bogart, Lizabeth Scott, Morris Carnovsky",
+      "year": 1947,
+      "director": "Unknown Director",
+      "archive_id": "dead-reckoning-1947",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/dead-reckoning-1947/Dead Reckoning 1947 - Bogart, Lizabeth Scott_x264.ia.mp4",
+      "license": "Open Archive",
+      "description": "Dead Reckoning is a 1947 American FILM NOlR starring Humphrey Bogart and Lizabeth Scott and featuring Morris Carnovsky. The picture was directed by John Cromwell and written by Steve Fisher and Oliver H.P. Garrett based on a story by Gerald Drayson Adams and Sidney Biddell, adapted by Allen Rivkin. \u00a0 You can find out more about this movie from Wikipedia . A detailed article from Off Screen \u00a0may still be available.\u00a0"
+    },
+    {
+      "title": "The Woman In The Window (1944) |Fritz Lang| Edward G. Robinson, Joan Bennett, Dan Duryea - Film Noir Full Movie",
+      "year": 1944,
+      "director": "Unknown Director",
+      "archive_id": "thewomaninthewindow1944",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/thewomaninthewindow1944/The Woman in the Window (1944, USA) Director Fritz Lang Stars Joan Bennett - Film Noir Full Movie.mp4",
+      "license": "Open Archive",
+      "description": "The Woman in the Window is a 1944 American film noir directed by Fritz Lang and starring Edward G. Robinson, Joan Bennett, Raymond Massey, and Dan Duryea. It tells the story of psychology professor Richard Wanley (Edward G. Robinson) who meets and becomes enamored with a young femme fatale. Wikipedia: https://en.wikipedia.org/wiki/The_Woman_in_the_Window Suggested Film Noirs: http://bit.ly/2tLevkl The Internet Archive is an excellent choice for entire full length Netflix & YouTube style uploads of drama, mystery, thriller & crime noir movies from the UK & USA for free. Download complete online British & American classic black & white films from the 1940s & 1950s."
+    },
+    {
+      "title": "The Web (1947) Ella Raines, Edmond O' Brien, William Bendix, Vincent Price",
+      "year": 1947,
+      "director": "Unknown Director",
+      "archive_id": "the-web-1947_202105",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/the-web-1947_202105/The Web (1947) Ella Raines, Edmond O'Brien, William Bendix, Vincent Price.ia.mp4",
+      "license": "Open Archive",
+      "description": "The Web is a 1947 American film noir crime film directed by Michael Gordon and starring Ella Raines, Edmond O'Brien, William Bendix and Vincent Price \u00a0 You can find out more about this movie from Wikipedia and read an article from F ILM NOlR of the Week . There is also a good review of the movie here from the movie blog Where Danger Lives .\u00a0"
     }
   ],
   "scenes": [
@@ -30460,6 +30490,276 @@
         "interrogation / standoff",
         "telephone / late-night call",
         "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "dead-reckoning-1947_scene_1",
+      "movie_id": "dead-reckoning-1947",
+      "scene_number": 1,
+      "start_timecode": "00:19:18",
+      "end_timecode": "00:19:31",
+      "start_seconds": 1158.0,
+      "end_seconds": 1171.8,
+      "duration_seconds": 13.8,
+      "video_filename": "dead-reckoning-1947_scene_1_13s_1080p.mp4",
+      "keyframe_filename": "dead-reckoning-1947_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/dead-reckoning-1947_scene_1_13s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/dead-reckoning-1947_scene_1_thumb.jpg",
+      "transcription": "It looked like feeling time at the zoo. All you needed was money to start with and buy carbon and disorder to finish with. On the piece, sir. Ryan, water. Plain water? Yeah.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, femme fatale.",
+      "synopsis": "In a paranoid exchange from 'Dead Reckoning (1947) Humphrey Bogart, Lizabeth Scott, Morris Carnovsky' (1947), dialogue centers on \"It looked like feeling time at the zoo. All you needed was money to start with and buy carbon and disorder to finish with. On the piece,...\" framed against interrogation / standoff, femme fatale.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "femme fatale",
+        "nightclub / jazz bar"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "femme fatale",
+        "nightclub / jazz bar",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "dead-reckoning-1947_scene_2",
+      "movie_id": "dead-reckoning-1947",
+      "scene_number": 2,
+      "start_timecode": "00:21:11",
+      "end_timecode": "00:21:28",
+      "start_seconds": 1271.88,
+      "end_seconds": 1288.08,
+      "duration_seconds": 16.200000000000017,
+      "video_filename": "dead-reckoning-1947_scene_2_16s_1080p.mp4",
+      "keyframe_filename": "dead-reckoning-1947_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/dead-reckoning-1947_scene_2_16s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/dead-reckoning-1947_scene_2_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, cigarette smoke.",
+      "synopsis": "An atmospheric 16-second sequence from 'Dead Reckoning (1947) Humphrey Bogart, Lizabeth Scott, Morris Carnovsky' (1947) driven by femme fatale, cigarette smoke and a fatalistic tone.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "cigarette smoke",
+        "nightclub / jazz bar"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "cigarette smoke",
+        "nightclub / jazz bar",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "dead-reckoning-1947_scene_3",
+      "movie_id": "dead-reckoning-1947",
+      "scene_number": 3,
+      "start_timecode": "00:22:08",
+      "end_timecode": "00:22:17",
+      "start_seconds": 1328.28,
+      "end_seconds": 1337.88,
+      "duration_seconds": 9.599999999999994,
+      "video_filename": "dead-reckoning-1947_scene_3_9s_1080p.mp4",
+      "keyframe_filename": "dead-reckoning-1947_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/dead-reckoning-1947_scene_3_9s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/dead-reckoning-1947_scene_3_thumb.jpg",
+      "transcription": "All right, but just that one. I'll take that table now, Fran, for two.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, nightclub / jazz bar.",
+      "synopsis": "In a fatalistic exchange from 'Dead Reckoning (1947) Humphrey Bogart, Lizabeth Scott, Morris Carnovsky' (1947), dialogue centers on \"All right, but just that one. I'll take that table now, Fran, for two.\" framed against femme fatale, nightclub / jazz bar.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "nightclub / jazz bar",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "nightclub / jazz bar",
+        "interrogation / standoff",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "thewomaninthewindow1944_scene_1",
+      "movie_id": "thewomaninthewindow1944",
+      "scene_number": 1,
+      "start_timecode": "00:15:43",
+      "end_timecode": "00:16:00",
+      "start_seconds": 943.1648,
+      "end_seconds": 960.8824999999999,
+      "duration_seconds": 17.71769999999998,
+      "video_filename": "thewomaninthewindow1944_scene_1_17s_1080p.mp4",
+      "keyframe_filename": "thewomaninthewindow1944_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/thewomaninthewindow1944_scene_1_17s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/thewomaninthewindow1944_scene_1_thumb.jpg",
+      "transcription": "Oh, did you cut yourself? No, but the wire broke. Have you something to cut it with? Scissors are I? Yes, I think that'll do.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a melancholic exchange from 'The Woman In The Window (1944) |Fritz Lang| Edward G. Robinson, Joan Bennett, Dan Duryea - Film Noir Full Movie' (1944), dialogue centers on \"Oh, did you cut yourself? No, but the wire broke. Have you something to cut it with? Scissors are I? Yes, I think that'll do.\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "nightclub / jazz bar"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "nightclub / jazz bar",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "thewomaninthewindow1944_scene_2",
+      "movie_id": "thewomaninthewindow1944",
+      "scene_number": 2,
+      "start_timecode": "00:18:15",
+      "end_timecode": "00:18:46",
+      "start_seconds": 1095.517,
+      "end_seconds": 1126.4479000000001,
+      "duration_seconds": 30.93089999999995,
+      "video_filename": "thewomaninthewindow1944_scene_2_30s_1080p.mp4",
+      "keyframe_filename": "thewomaninthewindow1944_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/thewomaninthewindow1944_scene_2_30s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/thewomaninthewindow1944_scene_2_thumb.jpg",
+      "transcription": "What do you there's the telephone in the bedroom?",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, nightclub / jazz bar.",
+      "synopsis": "In a fatalistic exchange from 'The Woman In The Window (1944) |Fritz Lang| Edward G. Robinson, Joan Bennett, Dan Duryea - Film Noir Full Movie' (1944), dialogue centers on \"What do you there's the telephone in the bedroom?\" framed against femme fatale, nightclub / jazz bar.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "nightclub / jazz bar",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "nightclub / jazz bar",
+        "fedora & trenchcoat",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "thewomaninthewindow1944_scene_3",
+      "movie_id": "thewomaninthewindow1944",
+      "scene_number": 3,
+      "start_timecode": "00:21:27",
+      "end_timecode": "00:21:40",
+      "start_seconds": 1287.8091,
+      "end_seconds": 1300.6219,
+      "duration_seconds": 12.812800000000038,
+      "video_filename": "thewomaninthewindow1944_scene_3_12s_1080p.mp4",
+      "keyframe_filename": "thewomaninthewindow1944_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/thewomaninthewindow1944_scene_3_12s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/thewomaninthewindow1944_scene_3_thumb.jpg",
+      "transcription": "Well, it's this. If nobody knows about you, if nobody saw him coming in here tonight, how could either of us be connected with it if his body was turned miles and miles away from here?",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, femme fatale.",
+      "synopsis": "In a paranoid exchange from 'The Woman In The Window (1944) |Fritz Lang| Edward G. Robinson, Joan Bennett, Dan Duryea - Film Noir Full Movie' (1944), dialogue centers on \"Well, it's this. If nobody knows about you, if nobody saw him coming in here tonight, how could either of us be connected with it if his...\" framed against interrogation / standoff, femme fatale.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "femme fatale",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "the-web-1947_202105_scene_1",
+      "movie_id": "the-web-1947_202105",
+      "scene_number": 1,
+      "start_timecode": "00:31:14",
+      "end_timecode": "00:31:40",
+      "start_seconds": 1874.0,
+      "end_seconds": 1900.28,
+      "duration_seconds": 26.279999999999973,
+      "video_filename": "the-web-1947_202105_scene_1_26s_1080p.mp4",
+      "keyframe_filename": "the-web-1947_202105_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/the-web-1947_202105_scene_1_26s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/the-web-1947_202105_scene_1_thumb.jpg",
+      "transcription": "to blame for what happened I'm to blame for getting a spot like that in the first place I might be carrying a gun playing around with people's lives I don't have my head exam the last night while there was nothing else you could do I could have shot him in the shoulder couldn't I are in the leg could have kept my head and I have killed him now if he said at the police station what do you mean he seems so disturbed when you got back",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, nightclub / jazz bar.",
+      "synopsis": "In a fatalistic exchange from 'The Web (1947) Ella Raines, Edmond O' Brien, William Bendix, Vincent Price' (1947), dialogue centers on \"to blame for what happened I'm to blame for getting a spot like that in the first place I might be carrying a gun playing around with...\" framed against femme fatale, nightclub / jazz bar.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "nightclub / jazz bar",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "nightclub / jazz bar",
+        "interrogation / standoff",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "the-web-1947_202105_scene_2",
+      "movie_id": "the-web-1947_202105",
+      "scene_number": 2,
+      "start_timecode": "00:32:17",
+      "end_timecode": "00:32:38",
+      "start_seconds": 1937.72,
+      "end_seconds": 1958.3600000000001,
+      "duration_seconds": 20.639999999999986,
+      "video_filename": "the-web-1947_202105_scene_2_20s_1080p.mp4",
+      "keyframe_filename": "the-web-1947_202105_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/the-web-1947_202105_scene_2_20s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/the-web-1947_202105_scene_2_thumb.jpg",
+      "transcription": "Remember, if we ever go out again, I do what I want because I want to do it, now take me home. Good night, Regan.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, nightclub / jazz bar.",
+      "synopsis": "In a fatalistic exchange from 'The Web (1947) Ella Raines, Edmond O' Brien, William Bendix, Vincent Price' (1947), dialogue centers on \"Remember, if we ever go out again, I do what I want because I want to do it, now take me home. Good night, Regan.\" framed against femme fatale, nightclub / jazz bar.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "nightclub / jazz bar",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "nightclub / jazz bar",
+        "interrogation / standoff",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "the-web-1947_202105_scene_3",
+      "movie_id": "the-web-1947_202105",
+      "scene_number": 3,
+      "start_timecode": "00:36:36",
+      "end_timecode": "00:36:46",
+      "start_seconds": 2196.68,
+      "end_seconds": 2206.2799999999997,
+      "duration_seconds": 9.600000000000023,
+      "video_filename": "the-web-1947_202105_scene_3_9s_1080p.mp4",
+      "keyframe_filename": "the-web-1947_202105_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/the-web-1947_202105_scene_3_9s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/the-web-1947_202105_scene_3_thumb.jpg",
+      "transcription": "Well, it's Lieutenant Tomiko's plot. Let him worry about it. Of course.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a melancholic exchange from 'The Web (1947) Ella Raines, Edmond O' Brien, William Bendix, Vincent Price' (1947), dialogue centers on \"Well, it's Lieutenant Tomiko's plot. Let him worry about it. Of course.\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "fedora & trenchcoat",
+        "melancholic"
       ]
     }
   ]
