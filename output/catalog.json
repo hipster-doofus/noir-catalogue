@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25T11:20:53.237285+00:00",
-  "total_movies": 253,
-  "total_scenes": 982,
+  "updated_at": "2026-12-26T10:49:06.823655+00:00",
+  "total_movies": 254,
+  "total_scenes": 985,
   "genre": "film noir",
   "source": "Internet Archive",
   "category": "feature_films",
@@ -2541,6 +2541,16 @@
       "video_url": "https://archive.org/download/the-web-1947_202105/The Web (1947) Ella Raines, Edmond O'Brien, William Bendix, Vincent Price.ia.mp4",
       "license": "Open Archive",
       "description": "The Web is a 1947 American film noir crime film directed by Michael Gordon and starring Ella Raines, Edmond O'Brien, William Bendix and Vincent Price \u00a0 You can find out more about this movie from Wikipedia and read an article from F ILM NOlR of the Week . There is also a good review of the movie here from the movie blog Where Danger Lives .\u00a0"
+    },
+    {
+      "title": "D.O.A.",
+      "year": 1949,
+      "director": "Leo C. Popkin",
+      "archive_id": "doa_1949",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/doa_1949/doa_1949.mp4",
+      "license": "Open Archive",
+      "description": "D.O.A. (1950) is a film noir drama film directed by Rudolph Mat\u00e9, considered a classic of the stylistic genre. The frantically-paced plot revolves around a doomed man's quest to find out who has poisoned him \u2013 and why \u2013 before he dies. The film begins with a scene called \"perhaps one of cinema's most innovative opening sequences\" by a BBC reviewer. The scene is a long, behind-the-back tracking sequence featuring Frank Bigelow (O'Brien) walking through a hallway into a police station to report a murder: his own. Disconcertingly, the police almost seem to have been expecting him and already know who he is."
     }
   ],
   "scenes": [
@@ -30760,6 +30770,96 @@
         "interrogation / standoff",
         "fedora & trenchcoat",
         "melancholic"
+      ]
+    },
+    {
+      "scene_id": "doa_1949_scene_1",
+      "movie_id": "doa_1949",
+      "scene_number": 1,
+      "start_timecode": "00:19:56",
+      "end_timecode": "00:20:11",
+      "start_seconds": 1196.034,
+      "end_seconds": 1211.7497,
+      "duration_seconds": 15.715699999999998,
+      "video_filename": "doa_1949_scene_1_15s_1080p.mp4",
+      "keyframe_filename": "doa_1949_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/doa_1949_scene_1_15s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/doa_1949_scene_1_thumb.jpg",
+      "transcription": "Thanks, Frank. Excuse me. I'm on board. No, excuse me. Excuse me. I think you've had a...",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, nightclub / jazz bar.",
+      "synopsis": "In a fatalistic exchange from 'D.O.A.' (1949), dialogue centers on \"Thanks, Frank. Excuse me. I'm on board. No, excuse me. Excuse me. I think you've had a...\" framed against femme fatale, nightclub / jazz bar.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "nightclub / jazz bar",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "nightclub / jazz bar",
+        "interrogation / standoff",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "doa_1949_scene_2",
+      "movie_id": "doa_1949",
+      "scene_number": 2,
+      "start_timecode": "00:28:19",
+      "end_timecode": "00:28:42",
+      "start_seconds": 1699.4369000000002,
+      "end_seconds": 1722.9604,
+      "duration_seconds": 23.523500000000013,
+      "video_filename": "doa_1949_scene_2_23s_1080p.mp4",
+      "keyframe_filename": "doa_1949_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/doa_1949_scene_2_23s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/doa_1949_scene_2_thumb.jpg",
+      "transcription": "But my preliminary examination didn't reveal your true condition. You sound as if it's pretty serious, doctors. Extremely serious. I want you to understand that we wouldn't tell you something like this unless we were absolutely certain. Of course, of course. You must steal yourself for a shock, Mr. Bigelow. Go on, Doctor. What is it you're trying to tell me? A test to reveal the presence in your body of a luminous toxic matter. What is that exactly? A poison that attacks the vital organs.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, femme fatale.",
+      "synopsis": "In a fatalistic exchange from 'D.O.A.' (1949), dialogue centers on \"But my preliminary examination didn't reveal your true condition. You sound as if it's pretty serious, doctors. Extremely serious. I...\" framed against interrogation / standoff, femme fatale.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "femme fatale",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "doa_1949_scene_3",
+      "movie_id": "doa_1949",
+      "scene_number": 3,
+      "start_timecode": "00:33:40",
+      "end_timecode": "00:34:24",
+      "start_seconds": 2020.6578,
+      "end_seconds": 2064.067834,
+      "duration_seconds": 43.410033999999996,
+      "video_filename": "doa_1949_scene_3_43s_1080p.mp4",
+      "keyframe_filename": "doa_1949_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/doa_1949_scene_3_43s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/doa_1949_scene_3_thumb.jpg",
+      "transcription": "Hey",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, femme fatale.",
+      "synopsis": "In a fatalistic exchange from 'D.O.A.' (1949), dialogue centers on \"Hey\" framed against interrogation / standoff, femme fatale.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "femme fatale",
+        "fedora & trenchcoat"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "femme fatale",
+        "fedora & trenchcoat",
+        "fatalistic"
       ]
     }
   ]
