@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26T10:49:06.823655+00:00",
-  "total_movies": 254,
-  "total_scenes": 985,
+  "updated_at": "2026-12-27T10:55:54.589679+00:00",
+  "total_movies": 255,
+  "total_scenes": 988,
   "genre": "film noir",
   "source": "Internet Archive",
   "category": "feature_films",
@@ -2551,6 +2551,16 @@
       "video_url": "https://archive.org/download/doa_1949/doa_1949.mp4",
       "license": "Open Archive",
       "description": "D.O.A. (1950) is a film noir drama film directed by Rudolph Mat\u00e9, considered a classic of the stylistic genre. The frantically-paced plot revolves around a doomed man's quest to find out who has poisoned him \u2013 and why \u2013 before he dies. The film begins with a scene called \"perhaps one of cinema's most innovative opening sequences\" by a BBC reviewer. The scene is a long, behind-the-back tracking sequence featuring Frank Bigelow (O'Brien) walking through a hallway into a police station to report a murder: his own. Disconcertingly, the police almost seem to have been expecting him and already know who he is."
+    },
+    {
+      "title": "Pushover (1954) Kim Novak, Fred Mac Murray, Phil Carey - Film Noir",
+      "year": 1954,
+      "director": "Unknown Director",
+      "archive_id": "pushover1954_202001",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/pushover1954_202001/Pushover (1954, USA) Featuring  Kim Novak, Fred MacMurray, Phil Carey - Film Noir Full Movie.mp4",
+      "license": "Open Archive",
+      "description": "Pushover is a 1954 American film noir crime film directed by Richard Quine starring Fred MacMurray, Phil Carey, Dorothy Malone and Kim Novak in her first credited role. The motion picture was adapted from two novels, The Night Watch by Thomas Walsh and Rafferty by William S. Ballinger. Wikipedia: https://en.wikipedia.org/wiki/Pushover_(film) Suggested Film Noirs: http://bit.ly/2tLevkl The Internet Archive is an excellent choice for entire full length Netflix & YouTube style uploads of drama, mystery, thriller & crime noir movies from the UK & USA for free. Download complete online British & American classic black & white films from the 1940s & 1950s."
     }
   ],
   "scenes": [
@@ -30859,6 +30869,96 @@
         "interrogation / standoff",
         "femme fatale",
         "fedora & trenchcoat",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "pushover1954_202001_scene_1",
+      "movie_id": "pushover1954_202001",
+      "scene_number": 1,
+      "start_timecode": "00:28:17",
+      "end_timecode": "00:28:40",
+      "start_seconds": 1697.782625,
+      "end_seconds": 1720.6805,
+      "duration_seconds": 22.897875,
+      "video_filename": "pushover1954_202001_scene_1_22s_1080p.mp4",
+      "keyframe_filename": "pushover1954_202001_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/pushover1954_202001_scene_1_22s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/pushover1954_202001_scene_1_thumb.jpg",
+      "transcription": "You",
+      "visual_description": "Features a stark silhouette framed against a bright doorway or window, accented by femme fatale, venetian blind shadows.",
+      "synopsis": "In a melancholic exchange from 'Pushover (1954) Kim Novak, Fred Mac Murray, Phil Carey - Film Noir' (1954), dialogue centers on \"You\" framed against femme fatale, venetian blind shadows.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "venetian blind shadows",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "venetian blind shadows",
+        "interrogation / standoff",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "pushover1954_202001_scene_2",
+      "movie_id": "pushover1954_202001",
+      "scene_number": 2,
+      "start_timecode": "00:30:08",
+      "end_timecode": "00:30:17",
+      "start_seconds": 1808.01775,
+      "end_seconds": 1817.277,
+      "duration_seconds": 9.259250000000009,
+      "video_filename": "pushover1954_202001_scene_2_9s_1080p.mp4",
+      "keyframe_filename": "pushover1954_202001_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/pushover1954_202001_scene_2_9s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/pushover1954_202001_scene_2_thumb.jpg",
+      "transcription": "Right",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, femme fatale.",
+      "synopsis": "In a melancholic exchange from 'Pushover (1954) Kim Novak, Fred Mac Murray, Phil Carey - Film Noir' (1954), dialogue centers on \"Right\" framed against interrogation / standoff, femme fatale.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "femme fatale",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "femme fatale",
+        "telephone / late-night call",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "pushover1954_202001_scene_3",
+      "movie_id": "pushover1954_202001",
+      "scene_number": 3,
+      "start_timecode": "00:40:23",
+      "end_timecode": "00:40:36",
+      "start_seconds": 2423.3825,
+      "end_seconds": 2436.64575,
+      "duration_seconds": 13.263249999999971,
+      "video_filename": "pushover1954_202001_scene_3_13s_1080p.mp4",
+      "keyframe_filename": "pushover1954_202001_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/pushover1954_202001_scene_3_13s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/pushover1954_202001_scene_3_thumb.jpg",
+      "transcription": "[Instrumental soundtrack / ambient score]",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by fedora & trenchcoat, femme fatale.",
+      "synopsis": "An atmospheric 13-second sequence from 'Pushover (1954) Kim Novak, Fred Mac Murray, Phil Carey - Film Noir' (1954) driven by fedora & trenchcoat, femme fatale and a fatalistic tone.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "fedora & trenchcoat",
+        "femme fatale",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "fedora & trenchcoat",
+        "femme fatale",
+        "interrogation / standoff",
         "fatalistic"
       ]
     }
