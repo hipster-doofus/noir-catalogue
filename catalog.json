@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-28T12:56:40.894955+00:00",
-  "total_movies": 258,
-  "total_scenes": 998,
+  "updated_at": "2026-12-30T11:39:41.750381+00:00",
+  "total_movies": 261,
+  "total_scenes": 1007,
   "genre": "film noir",
   "source": "Internet Archive",
   "category": "feature_films",
@@ -2591,6 +2591,36 @@
       "video_url": "https://archive.org/download/sf445478442/sf445478442.mp4",
       "license": "Open Archive",
       "description": "Title: Sudden Fear Summary: After an ambitious actor insinuates himself into the life of a wealthy middle-aged playwright and marries her, he plots with his mistress to murder her. Directed by: David Miller Actors: Joan Crawford, Jack Palance, Gloria Grahame Production Company: Joseph Kaufman Productions Release Date: 24 October 1952 (Italy) Aspect Ratio: 1.37 : 1 Actor Lester Blaine has all but landed the lead in Myra Hudson's new play when Myra vetoes him because, to her, he doesn't look like a \"romantic leading man.\" On a train from New York to San Francisco, Blaine sets out to prove Myra wrong...by romancing her. Is he sincere, or does he have a dark ulterior motive? The answer brings on a game of cat and mouse; but who's the cat and who's the mouse?"
+    },
+    {
+      "title": "Sorry, Wrong Number (1948) Director: Michael Curtiz, Featuring Barbara Stanwyck, Burt Lancaster, Wendell Corey, Ed Begley, William Conrad",
+      "year": 1948,
+      "director": "Unknown Director",
+      "archive_id": "sorry.-wrong.-number-1948",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/sorry.-wrong.-number-1948/Sorry.Wrong.Number  (1948)   Barbara Stanwyck, Burt Lancaster, Ann Richards, Wendell Corey,_x264.ia.mp4",
+      "license": "Open Archive",
+      "description": "Sorry, Wrong Number is a 1948 American thriller FILM NOlR\u00a0 directed by Anatole Litvak and starring Barbara Stanwyck,\u00a0 Burt Lancaster, Wendell Corey, Ed Begley and William Conrad. It tells the story of a woman who overhears a murder plot. The film was adapted by Lucille Fletcher from her 1943 radio play. Stanwyck was nominated for the Academy Award for Best Actress. \u00a0 You can find out more about the movie from this Wikipedia page . \u00a0"
+    },
+    {
+      "title": "A Blueprint For Murder (1953) Joseph Cotten, Jean Peters, Gary Merrill",
+      "year": 1953,
+      "director": "Unknown Director",
+      "archive_id": "ablueprintformurder1953",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/ablueprintformurder1953/A Blueprint for Murder (1953, USA) Joseph Cotten, Jean Peters, Gary Merrill.ia.mp4",
+      "license": "Open Archive",
+      "description": "A Blueprint for Murder is a 1953 thriller film noir starring Joseph Cotten, Jean Peters, and Gary Merrill. Andrew L. Stone wrote and directed the film. \u00a0 Find out more about the movie here ."
+    },
+    {
+      "title": "The Prowler (1951) |Joseph Losey| Van Heflin, Evelyn Keyes - Film Noir Full Movie",
+      "year": 1951,
+      "director": "Unknown Director",
+      "archive_id": "theprowler1951usadirjosephloseyfeaturingvanheflinevelynkeyesfilmnoirfullmovie",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/theprowler1951usadirjosephloseyfeaturingvanheflinevelynkeyesfilmnoirfullmovie/The Prowler (1951, USA) Dir Joseph Losey Featuring Van Heflin, Evelyn Keyes - Film Noir Full Movie.mp4",
+      "license": "Open Archive",
+      "description": "The Prowler is a 1951 American film noir thriller film directed by Joseph Losey that stars Van Heflin and Evelyn Keyes. The film was produced by Sam Spiegel (as S.P. Eagle) and was written by Dalton Trumbo. Because Trumbo was blacklisted at the time, the screenplay was credited to his friend, screenwriter Hugo Butler, as a front. Wikipedia: https://en.wikipedia.org/wiki/The_Prowler_(1951_film) Suggested Film Noirs: http://bit.ly/36oLNCR The Internet Archive is an excellent choice for entire full length Netflix & YouTube style uploads of drama, mystery, thriller & crime noir movies from the UK & USA for free. Download complete online British & American classic black & white films from the 1940s & 1950s."
     }
   ],
   "scenes": [
@@ -31290,6 +31320,276 @@
         "dutch angle framing",
         "telephone / late-night call",
         "melancholic"
+      ]
+    },
+    {
+      "scene_id": "sorry.-wrong.-number-1948_scene_1",
+      "movie_id": "sorry.-wrong.-number-1948",
+      "scene_number": 1,
+      "start_timecode": "00:25:45",
+      "end_timecode": "00:26:23",
+      "start_seconds": 1545.125,
+      "end_seconds": 1583.75,
+      "duration_seconds": 38.625,
+      "video_filename": "sorry.-wrong.-number-1948_scene_1_38s_1080p.mp4",
+      "keyframe_filename": "sorry.-wrong.-number-1948_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/sorry.-wrong.-number-1948_scene_1_38s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/sorry.-wrong.-number-1948_scene_1_thumb.jpg",
+      "transcription": "Ed is coming to New York on business next weekend. I'm cutting my classes on Saturday. I ought to come with me. I don't quite know how to say it, you know. Well, say it and get it over with the heaven's sakes I'm leaving in a few minutes. You've been seeing a lot of Henry in the past few weeks, haven't you? Yes, what about it? Well, I just felt that I ought to warn you. Warn me? Henry's not the kind of man to play around with. Don't play around with him anymore, please. Who says I'm playing around with him? Well, he's just not your type.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a melancholic exchange from 'Sorry, Wrong Number (1948) Director: Michael Curtiz, Featuring Barbara Stanwyck, Burt Lancaster, Wendell Corey, Ed Begley, William Conrad' (1948), dialogue centers on \"Ed is coming to New York on business next weekend. I'm cutting my classes on Saturday. I ought to come with me. I don't quite know how...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "sorry.-wrong.-number-1948_scene_2",
+      "movie_id": "sorry.-wrong.-number-1948",
+      "scene_number": 2,
+      "start_timecode": "00:26:45",
+      "end_timecode": "00:27:06",
+      "start_seconds": 1605.25,
+      "end_seconds": 1626.25,
+      "duration_seconds": 21.0,
+      "video_filename": "sorry.-wrong.-number-1948_scene_2_21s_1080p.mp4",
+      "keyframe_filename": "sorry.-wrong.-number-1948_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/sorry.-wrong.-number-1948_scene_2_21s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/sorry.-wrong.-number-1948_scene_2_thumb.jpg",
+      "transcription": "Leona, don't charge his head, or you'll never be able to find himself again. You mean you can't stand the competition. Heaven's sake, that's not the point. Just in case you don't know what I happen to think a great deal of Mr. Henry Stevenson. Look, and I happen to think he's much too good for that town of Hill. I'd never said he was. And if I want to make something of him show him a good time, introduce him to people, that's my business. And if I want to...",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a melancholic exchange from 'Sorry, Wrong Number (1948) Director: Michael Curtiz, Featuring Barbara Stanwyck, Burt Lancaster, Wendell Corey, Ed Begley, William Conrad' (1948), dialogue centers on \"Leona, don't charge his head, or you'll never be able to find himself again. You mean you can't stand the competition. Heaven's sake,...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "dutch angle framing",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "sorry.-wrong.-number-1948_scene_3",
+      "movie_id": "sorry.-wrong.-number-1948",
+      "scene_number": 3,
+      "start_timecode": "00:28:22",
+      "end_timecode": "00:28:34",
+      "start_seconds": 1702.25,
+      "end_seconds": 1714.625,
+      "duration_seconds": 12.375,
+      "video_filename": "sorry.-wrong.-number-1948_scene_3_12s_1080p.mp4",
+      "keyframe_filename": "sorry.-wrong.-number-1948_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/sorry.-wrong.-number-1948_scene_3_12s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/sorry.-wrong.-number-1948_scene_3_thumb.jpg",
+      "transcription": "yourself wouldn't want to see some worthless tuck of a husband alone the owner don't care about me you're thinking only of yourself in your business you're hateful selfish and hateful liana don't please try and become you make yourself sick",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a melancholic exchange from 'Sorry, Wrong Number (1948) Director: Michael Curtiz, Featuring Barbara Stanwyck, Burt Lancaster, Wendell Corey, Ed Begley, William Conrad' (1948), dialogue centers on \"yourself wouldn't want to see some worthless tuck of a husband alone the owner don't care about me you're thinking only of yourself in...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "ablueprintformurder1953_scene_1",
+      "movie_id": "ablueprintformurder1953",
+      "scene_number": 1,
+      "start_timecode": "00:18:00",
+      "end_timecode": "00:18:58",
+      "start_seconds": 1080.48,
+      "end_seconds": 1138.92,
+      "duration_seconds": 58.43999999999994,
+      "video_filename": "ablueprintformurder1953_scene_1_58s_1080p.mp4",
+      "keyframe_filename": "ablueprintformurder1953_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/ablueprintformurder1953_scene_1_58s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/ablueprintformurder1953_scene_1_thumb.jpg",
+      "transcription": "I thought for out of it, Bill wouldn't avoid it. Don't see how we can avoid the issue. Polly could have been poisoned. There's no proof to the contrary, and Lynn could have done it. We can't dismiss this lightly, can't. If there is that, if Doug should be murdered, we never forgive ourselves. Fred's right. What do you suggest? There's only one thing to do. We'll have to try and get a court order for an autopsy. Well, look, I know how you feel, Cam, but we've just got to do it. We'll be all right. Get the court order. Get it over with. But Cardi tonight, Cam, or would you rather have a harbor? Cardi's fine, thank you. Ginger L. Doug? Thank you. Anna Wilen.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'A Blueprint For Murder (1953) Joseph Cotten, Jean Peters, Gary Merrill' (1953), dialogue centers on \"I thought for out of it, Bill wouldn't avoid it. Don't see how we can avoid the issue. Polly could have been poisoned. There's no proof...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "dutch angle framing",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "ablueprintformurder1953_scene_2",
+      "movie_id": "ablueprintformurder1953",
+      "scene_number": 2,
+      "start_timecode": "00:20:49",
+      "end_timecode": "00:21:02",
+      "start_seconds": 1249.56,
+      "end_seconds": 1262.28,
+      "duration_seconds": 12.720000000000027,
+      "video_filename": "ablueprintformurder1953_scene_2_12s_1080p.mp4",
+      "keyframe_filename": "ablueprintformurder1953_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/ablueprintformurder1953_scene_2_12s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/ablueprintformurder1953_scene_2_thumb.jpg",
+      "transcription": "What? It's true. It just couldn't be. There must be some mistake. I'm afraid not. But how? How could it have happened?",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a melancholic exchange from 'A Blueprint For Murder (1953) Joseph Cotten, Jean Peters, Gary Merrill' (1953), dialogue centers on \"What? It's true. It just couldn't be. There must be some mistake. I'm afraid not. But how? How could it have happened?\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Melancholic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "cigarette smoke"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "cigarette smoke",
+        "melancholic"
+      ]
+    },
+    {
+      "scene_id": "ablueprintformurder1953_scene_3",
+      "movie_id": "ablueprintformurder1953",
+      "scene_number": 3,
+      "start_timecode": "00:22:54",
+      "end_timecode": "00:23:02",
+      "start_seconds": 1374.6,
+      "end_seconds": 1382.88,
+      "duration_seconds": 8.279999999999973,
+      "video_filename": "ablueprintformurder1953_scene_3_8s_1080p.mp4",
+      "keyframe_filename": "ablueprintformurder1953_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/ablueprintformurder1953_scene_3_8s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/ablueprintformurder1953_scene_3_thumb.jpg",
+      "transcription": "This is Captain Pringle of homicide. How do you do? How do you do, Captain? Fellas, this is Whitney Cameron, his attorney.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by interrogation / standoff, femme fatale.",
+      "synopsis": "In a paranoid exchange from 'A Blueprint For Murder (1953) Joseph Cotten, Jean Peters, Gary Merrill' (1953), dialogue centers on \"This is Captain Pringle of homicide. How do you do? How do you do, Captain? Fellas, this is Whitney Cameron, his attorney.\" framed against interrogation / standoff, femme fatale.",
+      "mood": "Paranoid",
+      "noir_tropes": [
+        "interrogation / standoff",
+        "femme fatale",
+        "dutch angle framing"
+      ],
+      "tags": [
+        "film noir",
+        "interrogation / standoff",
+        "femme fatale",
+        "dutch angle framing",
+        "paranoid"
+      ]
+    },
+    {
+      "scene_id": "theprowler1951usadirjosephloseyfeaturingvanheflinevelynkeyesfilmnoirfullmovie_scene_1",
+      "movie_id": "theprowler1951usadirjosephloseyfeaturingvanheflinevelynkeyesfilmnoirfullmovie",
+      "scene_number": 1,
+      "start_timecode": "00:13:31",
+      "end_timecode": "00:14:25",
+      "start_seconds": 811.0,
+      "end_seconds": 865.054,
+      "duration_seconds": 54.054,
+      "video_filename": "theprowler1951usadirjosephloseyfeaturingvanheflinevelynkeyesfilmnoirfullmovie_scene_1_54s_1080p.mp4",
+      "keyframe_filename": "theprowler1951usadirjosephloseyfeaturingvanheflinevelynkeyesfilmnoirfullmovie_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/theprowler1951usadirjosephloseyfeaturingvanheflinevelynkeyesfilmnoirfullmovie_scene_1_54s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/theprowler1951usadirjosephloseyfeaturingvanheflinevelynkeyesfilmnoirfullmovie_scene_1_thumb.jpg",
+      "transcription": "Good news, folks. The cost of living is going down. Good night to everyone. I'll be seeing you, Susan. You got one of those, uh, businesses? They could only see me now. I'd be the envy of the force if they knew about this, huh? Those guys are nothing but hamburgers, night offworms, no night off. They don't mind those hamburgers. The only thing they're used to.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, telephone / late-night call.",
+      "synopsis": "In a fatalistic exchange from 'The Prowler (1951) |Joseph Losey| Van Heflin, Evelyn Keyes - Film Noir Full Movie' (1951), dialogue centers on \"Good news, folks. The cost of living is going down. Good night to everyone. I'll be seeing you, Susan. You got one of those, uh,...\" framed against femme fatale, telephone / late-night call.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "telephone / late-night call",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "telephone / late-night call",
+        "interrogation / standoff",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "theprowler1951usadirjosephloseyfeaturingvanheflinevelynkeyesfilmnoirfullmovie_scene_2",
+      "movie_id": "theprowler1951usadirjosephloseyfeaturingvanheflinevelynkeyesfilmnoirfullmovie",
+      "scene_number": 2,
+      "start_timecode": "00:17:39",
+      "end_timecode": "00:17:52",
+      "start_seconds": 1059.498256,
+      "end_seconds": 1072.7615,
+      "duration_seconds": 13.263244000000014,
+      "video_filename": "theprowler1951usadirjosephloseyfeaturingvanheflinevelynkeyesfilmnoirfullmovie_scene_2_13s_1080p.mp4",
+      "keyframe_filename": "theprowler1951usadirjosephloseyfeaturingvanheflinevelynkeyesfilmnoirfullmovie_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/theprowler1951usadirjosephloseyfeaturingvanheflinevelynkeyesfilmnoirfullmovie_scene_2_13s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/theprowler1951usadirjosephloseyfeaturingvanheflinevelynkeyesfilmnoirfullmovie_scene_2_thumb.jpg",
+      "transcription": "You don't make him sound very exciting. A lot of good things aren't exciting. That's what's good about them. Why did you marry him, Susan? Because I loved him. Try again. Why did you marry him?",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'The Prowler (1951) |Joseph Losey| Van Heflin, Evelyn Keyes - Film Noir Full Movie' (1951), dialogue centers on \"You don't make him sound very exciting. A lot of good things aren't exciting. That's what's good about them. Why did you marry him,...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "theprowler1951usadirjosephloseyfeaturingvanheflinevelynkeyesfilmnoirfullmovie_scene_3",
+      "movie_id": "theprowler1951usadirjosephloseyfeaturingvanheflinevelynkeyesfilmnoirfullmovie",
+      "scene_number": 3,
+      "start_timecode": "00:26:24",
+      "end_timecode": "00:26:38",
+      "start_seconds": 1584.022256,
+      "end_seconds": 1598.912122,
+      "duration_seconds": 14.889865999999984,
+      "video_filename": "theprowler1951usadirjosephloseyfeaturingvanheflinevelynkeyesfilmnoirfullmovie_scene_3_14s_1080p.mp4",
+      "keyframe_filename": "theprowler1951usadirjosephloseyfeaturingvanheflinevelynkeyesfilmnoirfullmovie_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/theprowler1951usadirjosephloseyfeaturingvanheflinevelynkeyesfilmnoirfullmovie_scene_3_14s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/theprowler1951usadirjosephloseyfeaturingvanheflinevelynkeyesfilmnoirfullmovie_scene_3_thumb.jpg",
+      "transcription": "I can't stand the oily sound of that guy's voice. Nowhere. I have to listen because he always asks me how he was. I wish he'd sign off and come home and walk in that door and find this.",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, interrogation / standoff.",
+      "synopsis": "In a fatalistic exchange from 'The Prowler (1951) |Joseph Losey| Van Heflin, Evelyn Keyes - Film Noir Full Movie' (1951), dialogue centers on \"I can't stand the oily sound of that guy's voice. Nowhere. I have to listen because he always asks me how he was. I wish he'd sign off...\" framed against femme fatale, interrogation / standoff.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "interrogation / standoff",
+        "telephone / late-night call",
+        "fatalistic"
       ]
     }
   ]
