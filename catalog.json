@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-30T11:39:41.750381+00:00",
-  "total_movies": 261,
-  "total_scenes": 1007,
+  "updated_at": "2027-01-02T11:05:25.080768+00:00",
+  "total_movies": 262,
+  "total_scenes": 1010,
   "genre": "film noir",
   "source": "Internet Archive",
   "category": "feature_films",
@@ -2621,6 +2621,16 @@
       "video_url": "https://archive.org/download/theprowler1951usadirjosephloseyfeaturingvanheflinevelynkeyesfilmnoirfullmovie/The Prowler (1951, USA) Dir Joseph Losey Featuring Van Heflin, Evelyn Keyes - Film Noir Full Movie.mp4",
       "license": "Open Archive",
       "description": "The Prowler is a 1951 American film noir thriller film directed by Joseph Losey that stars Van Heflin and Evelyn Keyes. The film was produced by Sam Spiegel (as S.P. Eagle) and was written by Dalton Trumbo. Because Trumbo was blacklisted at the time, the screenplay was credited to his friend, screenwriter Hugo Butler, as a front. Wikipedia: https://en.wikipedia.org/wiki/The_Prowler_(1951_film) Suggested Film Noirs: http://bit.ly/36oLNCR The Internet Archive is an excellent choice for entire full length Netflix & YouTube style uploads of drama, mystery, thriller & crime noir movies from the UK & USA for free. Download complete online British & American classic black & white films from the 1940s & 1950s."
+    },
+    {
+      "title": "Ladies in Retirement (1941 B/W Film 1:32:15)",
+      "year": 1950,
+      "director": "PLAY WRITERS: Reginald Denham & Edward Percy, DISTRIBUTION: Columbia Pictures, DIRECTOR: Charles Vidor, PRODUCER: Lester Cowan, SCREENPLAY: Garrett Fort & Reginald Denham, CINEMATOGRAPHY: George Barnes, EDITOR: Al Clark",
+      "archive_id": "LadiesInRetirement1941BwFilm13215",
+      "source_provider": "Internet Archive",
+      "video_url": "https://archive.org/download/LadiesInRetirement1941BwFilm13215/LadiesInRetirement1941.mp4",
+      "license": "Open Archive",
+      "description": "**PUBLIC DOMAIN** Ladies in Retirement (1941 B/W Film 1:32:15) (1941-09-18) Ladies in Retirement is an American 1941 film noir directed by Charles Vidor, and starring Ida Lupino and Louis Hayward. It is based on a 1940 Broadway play of the same title by Reginald Denham and Edward Percy which starred Flora Robson in the lead role. **PLOTLINE:: Ellen Creed, a proud spinster fallen on hard times, has been housekeeper/companion to her old friend Miss Leonora Fiske, a wealthy retiree who in her youth had been a chorus girl \"of easy virtue\", for about two years.One day when Ellen's away, a handsome young stranger called Albert Feather turns up, in need of money, and claiming to be Ellen's nephew. ** REVIEW: The New York Times reviewed the film favorably, \"For the film that opened yesterday at the Capitol is an exercise in slowly accumulating terror with all the psychological trappings of a Victorian thriller. It has been painstakingly done, beautifully photographed and tautly played, especially in its central role, and for the most part it catches all the script's nuances of horror quite as effectively as did the original play version ... Despite all its excellence, however, it must be added that Ladies in Retirement is a film for a proper and patient mood. It doesn't race through its story; it builds its terror step by step Academy Award nominations: 1) Best Art Direction-Interior Decoration, Black-and-White: Lionel Banks & George Montgomery. 2) Best Music, Scoring of a Dramatic Picture: Morris Stoloff and Ernst Toch 23-year-old Ida Lupino played the 40-year-old sinister Ellen to ice cold perfection, with no small help from her make-up. Though stage-bound, this Gothic melodrama is well-crafted and involving\". 1969 REMAKE as ''The Mad Room'' SOURCE: Wikipedia https://en.wikipedia.org/wiki/Ladies_in_Retirement *** I OWN NO RIGHTS TO ANY PART OF THIS MOVIE. I receive NO FINANCIAL GAIN, NOR GAIN IN ANY FORM, for this upload, nor any other item I upload to archive.org. I upload for educational purposes and for the enjoyment of all generations (present & future). I do so with the belief the item is now in the Public Domain. If anything I upload is found to not be in the Public Domain, I do understand that it (sadly) may be pulled from this educational and priceless website. ** Should you have any problems with downloading, please inform this volunteer up-loader (DEF GP or DEF GP ddh) by posting message below. **Public Domain**"
     }
   ],
   "scenes": [
@@ -31589,6 +31599,96 @@
         "femme fatale",
         "interrogation / standoff",
         "telephone / late-night call",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "LadiesInRetirement1941BwFilm13215_scene_1",
+      "movie_id": "LadiesInRetirement1941BwFilm13215",
+      "scene_number": 1,
+      "start_timecode": "00:07:28",
+      "end_timecode": "00:07:33",
+      "start_seconds": 448.0,
+      "end_seconds": 453.3,
+      "duration_seconds": 5.3,
+      "video_filename": "LadiesInRetirement1941BwFilm13215_scene_1_5s_1080p.mp4",
+      "keyframe_filename": "LadiesInRetirement1941BwFilm13215_scene_1_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/LadiesInRetirement1941BwFilm13215_scene_1_5s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/LadiesInRetirement1941BwFilm13215_scene_1_thumb.jpg",
+      "transcription": "And I said to him to give her, why do you sit?",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, telephone / late-night call.",
+      "synopsis": "In a fatalistic exchange from 'Ladies in Retirement (1941 B/W Film 1:32:15)' (1950), dialogue centers on \"And I said to him to give her, why do you sit?\" framed against femme fatale, telephone / late-night call.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "telephone / late-night call",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "telephone / late-night call",
+        "interrogation / standoff",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "LadiesInRetirement1941BwFilm13215_scene_2",
+      "movie_id": "LadiesInRetirement1941BwFilm13215",
+      "scene_number": 2,
+      "start_timecode": "00:07:33",
+      "end_timecode": "00:07:40",
+      "start_seconds": 453.3,
+      "end_seconds": 460.4,
+      "duration_seconds": 7.1000000000000005,
+      "video_filename": "LadiesInRetirement1941BwFilm13215_scene_2_7s_1080p.mp4",
+      "keyframe_filename": "LadiesInRetirement1941BwFilm13215_scene_2_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/LadiesInRetirement1941BwFilm13215_scene_2_7s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/LadiesInRetirement1941BwFilm13215_scene_2_thumb.jpg",
+      "transcription": "Singing Will-O-Tit-Will-O-Tit-Will-O",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, telephone / late-night call.",
+      "synopsis": "In a fatalistic exchange from 'Ladies in Retirement (1941 B/W Film 1:32:15)' (1950), dialogue centers on \"Singing Will-O-Tit-Will-O-Tit-Will-O\" framed against femme fatale, telephone / late-night call.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "telephone / late-night call",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "telephone / late-night call",
+        "interrogation / standoff",
+        "fatalistic"
+      ]
+    },
+    {
+      "scene_id": "LadiesInRetirement1941BwFilm13215_scene_3",
+      "movie_id": "LadiesInRetirement1941BwFilm13215",
+      "scene_number": 3,
+      "start_timecode": "00:07:40",
+      "end_timecode": "00:07:46",
+      "start_seconds": 460.4,
+      "end_seconds": 466.5,
+      "duration_seconds": 6.1,
+      "video_filename": "LadiesInRetirement1941BwFilm13215_scene_3_6s_1080p.mp4",
+      "keyframe_filename": "LadiesInRetirement1941BwFilm13215_scene_3_thumb.jpg",
+      "download_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/clips/LadiesInRetirement1941BwFilm13215_scene_3_6s_1080p.mp4",
+      "thumbnail_url": "https://pub-c80e5d07a97c459b9753b73dc9d693ea.r2.dev/thumbs/LadiesInRetirement1941BwFilm13215_scene_3_thumb.jpg",
+      "transcription": "Go on don't stop for you. What are you doing here listening very nice, too?",
+      "visual_description": "Features a dramatic medium two-shot of characters in tense conversation, accented by femme fatale, telephone / late-night call.",
+      "synopsis": "In a fatalistic exchange from 'Ladies in Retirement (1941 B/W Film 1:32:15)' (1950), dialogue centers on \"Go on don't stop for you. What are you doing here listening very nice, too?\" framed against femme fatale, telephone / late-night call.",
+      "mood": "Fatalistic",
+      "noir_tropes": [
+        "femme fatale",
+        "telephone / late-night call",
+        "interrogation / standoff"
+      ],
+      "tags": [
+        "film noir",
+        "femme fatale",
+        "telephone / late-night call",
+        "interrogation / standoff",
         "fatalistic"
       ]
     }
